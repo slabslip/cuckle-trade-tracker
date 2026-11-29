@@ -1,6 +1,6 @@
 {
   "as_of": "2026-11-29",
-  "n": 84,
+  "n": 87,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -109,7 +109,7 @@
     },
     "6801": {
       "name": "Tee Higgins",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "CIN",
       "pos": "WR"
@@ -324,13 +324,6 @@
       "team": "GB",
       "pos": "WR"
     },
-    "10226": {
-      "name": "Andrei Iosivas",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CIN",
-      "pos": "WR"
-    },
     "10232": {
       "name": "Michael Wilson",
       "injury_status": "IR",
@@ -372,6 +365,13 @@
       "status": "Inactive",
       "team": "ARI",
       "pos": "RB"
+    },
+    "11597": {
+      "name": "Theo Johnson",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "NYG",
+      "pos": "TE"
     },
     "11604": {
       "name": "Brock Bowers",
@@ -485,6 +485,13 @@
       "team": "SF",
       "pos": "WR"
     },
+    "13268": {
+      "name": "Elijah Sarratt",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "BAL",
+      "pos": "WR"
+    },
     "13272": {
       "name": "Carson Beck",
       "injury_status": "Out",
@@ -519,6 +526,13 @@
       "status": "Active",
       "team": "PIT",
       "pos": "QB"
+    },
+    "13302": {
+      "name": "Adam Randall",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "BAL",
+      "pos": "RB"
     },
     "13320": {
       "name": "Zachariah Branch",
@@ -589,6 +603,13 @@
       "status": "Active",
       "team": "IND",
       "pos": "RB"
+    },
+    "13602": {
+      "name": "Jack Strand",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "ATL",
+      "pos": "QB"
     }
   }
 }

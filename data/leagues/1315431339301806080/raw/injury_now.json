@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-11-28",
-  "n": 87,
+  "as_of": "2026-11-29",
+  "n": 84,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -15,13 +15,6 @@
       "status": "Active",
       "team": "SF",
       "pos": "WR"
-    },
-    "2505": {
-      "name": "Darren Waller",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CAR",
-      "pos": "TE"
     },
     "3271": {
       "name": "Tyler Higbee",
@@ -95,8 +88,8 @@
     },
     "5859": {
       "name": "A.J. Brown",
-      "injury_status": "Out",
-      "status": "Active",
+      "injury_status": "IR",
+      "status": "Inactive",
       "team": "NE",
       "pos": "WR"
     },
@@ -162,13 +155,6 @@
       "status": "Active",
       "team": "PHI",
       "pos": "WR"
-    },
-    "7694": {
-      "name": "Tommy Tremble",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CAR",
-      "pos": "TE"
     },
     "8110": {
       "name": "Jake Ferguson",
@@ -340,8 +326,8 @@
     },
     "10226": {
       "name": "Andrei Iosivas",
-      "injury_status": "IR",
-      "status": "Inactive",
+      "injury_status": "Questionable",
+      "status": "Active",
       "team": "CIN",
       "pos": "WR"
     },
@@ -477,13 +463,6 @@
       "status": "Inactive",
       "team": "SEA",
       "pos": "TE"
-    },
-    "12526": {
-      "name": "Tetairoa McMillan",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CAR",
-      "pos": "WR"
     },
     "12529": {
       "name": "TreVeyon Henderson",

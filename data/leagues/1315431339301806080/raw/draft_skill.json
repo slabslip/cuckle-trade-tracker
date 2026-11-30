@@ -7425,8 +7425,8 @@
       "drafted_by": "ChiefGumby",
       "startup": true,
       "pick_cost": 1548,
-      "player_today": 620,
-      "surplus": -928,
+      "player_today": 0,
+      "surplus": -1548,
       "flag": "priced_as_2021r5"
     },
     {
@@ -10779,24 +10779,6 @@
       }
     },
     {
-      "user_id": "457945712932417536",
-      "name": "ChiefGumby",
-      "used": 28,
-      "graded": 28,
-      "player_today": 9204,
-      "per_pick": 328.7142857142857,
-      "best": {
-        "player": "Travis Kelce",
-        "season": "2019",
-        "value": 2557
-      },
-      "worst": {
-        "player": "Ezekiel Elliott",
-        "season": "2019",
-        "value": 0
-      }
-    },
-    {
       "user_id": "458723431387492352",
       "name": "BubbaCuckShremp",
       "used": 28,
@@ -10810,6 +10792,24 @@
       },
       "worst": {
         "player": "Michael Thomas",
+        "season": "2019",
+        "value": 0
+      }
+    },
+    {
+      "user_id": "457945712932417536",
+      "name": "ChiefGumby",
+      "used": 28,
+      "graded": 28,
+      "player_today": 8584,
+      "per_pick": 306.57142857142856,
+      "best": {
+        "player": "Travis Kelce",
+        "season": "2019",
+        "value": 2557
+      },
+      "worst": {
+        "player": "Ezekiel Elliott",
         "season": "2019",
         "value": 0
       }

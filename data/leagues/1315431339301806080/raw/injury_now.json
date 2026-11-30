@@ -1,19 +1,12 @@
 {
-  "as_of": "2026-11-29",
-  "n": 87,
+  "as_of": "2026-11-30",
+  "n": 102,
   "players": {
     "2133": {
       "name": "Davante Adams",
       "injury_status": "IR",
       "status": "Inactive",
       "team": "LAR",
-      "pos": "WR"
-    },
-    "2216": {
-      "name": "Mike Evans",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "SF",
       "pos": "WR"
     },
     "3271": {
@@ -30,19 +23,19 @@
       "team": null,
       "pos": "WR"
     },
-    "4033": {
-      "name": "David Njoku",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "LAC",
-      "pos": "TE"
-    },
     "4137": {
       "name": "James Conner",
       "injury_status": "IR",
       "status": "Inactive",
       "team": "ARI",
       "pos": "RB"
+    },
+    "4177": {
+      "name": "Mack Hollins",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "NE",
+      "pos": "WR"
     },
     "4454": {
       "name": "Kendrick Bourne",
@@ -100,6 +93,13 @@
       "team": "WAS",
       "pos": "WR"
     },
+    "6770": {
+      "name": "Joe Burrow",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "CIN",
+      "pos": "QB"
+    },
     "6797": {
       "name": "Justin Herbert",
       "injury_status": "Out",
@@ -156,6 +156,13 @@
       "team": "PHI",
       "pos": "WR"
     },
+    "7571": {
+      "name": "Rashod Bateman",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "BAL",
+      "pos": "WR"
+    },
     "8110": {
       "name": "Jake Ferguson",
       "injury_status": "Out",
@@ -177,6 +184,13 @@
       "team": "NE",
       "pos": "WR"
     },
+    "8122": {
+      "name": "Zonovan Knight",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "ARI",
+      "pos": "RB"
+    },
     "8125": {
       "name": "Calvin Austin III",
       "injury_status": "IR",
@@ -189,6 +203,13 @@
       "injury_status": "IR",
       "status": "Inactive",
       "team": "TEN",
+      "pos": "WR"
+    },
+    "8135": {
+      "name": "Treylon Burks",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "WAS",
       "pos": "WR"
     },
     "8142": {
@@ -268,6 +289,13 @@
       "team": "MIA",
       "pos": "RB"
     },
+    "9480": {
+      "name": "Brenton Strange",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "JAX",
+      "pos": "TE"
+    },
     "9486": {
       "name": "Dontayvion Wicks",
       "injury_status": "IR",
@@ -310,6 +338,13 @@
       "team": "LAC",
       "pos": "RB"
     },
+    "9753": {
+      "name": "Zach Charbonnet",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "SEA",
+      "pos": "RB"
+    },
     "9756": {
       "name": "Jordan Addison",
       "injury_status": "Out",
@@ -336,6 +371,13 @@
       "injury_status": "Out",
       "status": "Active",
       "team": "CHI",
+      "pos": "RB"
+    },
+    "11435": {
+      "name": "Emanuel Wilson",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "SEA",
       "pos": "RB"
     },
     "11560": {
@@ -375,10 +417,17 @@
     },
     "11604": {
       "name": "Brock Bowers",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "LV",
       "pos": "TE"
+    },
+    "11610": {
+      "name": "Malik Washington",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "MIA",
+      "pos": "WR"
     },
     "11618": {
       "name": "Jalen McMillan",
@@ -394,11 +443,25 @@
       "team": "SF",
       "pos": "WR"
     },
+    "11647": {
+      "name": "Kimani Vidal",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "LAC",
+      "pos": "RB"
+    },
     "12048": {
       "name": "George Holani",
       "injury_status": "IR",
       "status": "Inactive",
       "team": "SEA",
+      "pos": "RB"
+    },
+    "12481": {
+      "name": "Cam Skattebo",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "NYG",
       "pos": "RB"
     },
     "12484": {
@@ -414,6 +477,13 @@
       "status": "Active",
       "team": "TB",
       "pos": "WR"
+    },
+    "12486": {
+      "name": "Dillon Gabriel",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "CLE",
+      "pos": "QB"
     },
     "12487": {
       "name": "Terrance Ferguson",
@@ -434,6 +504,13 @@
       "injury_status": "Out",
       "status": "Active",
       "team": "JAX",
+      "pos": "RB"
+    },
+    "12495": {
+      "name": "Ollie Gordon II",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "MIA",
       "pos": "RB"
     },
     "12505": {
@@ -477,6 +554,20 @@
       "status": "Inactive",
       "team": "HOU",
       "pos": "WR"
+    },
+    "12541": {
+      "name": "Dont'e Thornton Jr.",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "LV",
+      "pos": "WR"
+    },
+    "12545": {
+      "name": "Tyler Shough",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "NO",
+      "pos": "QB"
     },
     "12634": {
       "name": "Jordan Watkins",
@@ -527,12 +618,26 @@
       "team": "PIT",
       "pos": "QB"
     },
+    "13301": {
+      "name": "Antonio Williams",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "WAS",
+      "pos": "WR"
+    },
     "13302": {
       "name": "Adam Randall",
       "injury_status": "Out",
       "status": "Active",
       "team": "BAL",
       "pos": "RB"
+    },
+    "13306": {
+      "name": "Taylen Green",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "CLE",
+      "pos": "QB"
     },
     "13320": {
       "name": "Zachariah Branch",
@@ -543,7 +648,7 @@
     },
     "13346": {
       "name": "Denzel Boston",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "CLE",
       "pos": "WR"
@@ -564,7 +669,7 @@
     },
     "13380": {
       "name": "Brenen Thompson",
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "status": "Active",
       "team": "LAC",
       "pos": "WR"

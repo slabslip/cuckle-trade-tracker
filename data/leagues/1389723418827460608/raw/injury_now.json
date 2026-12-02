@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-01",
-  "n": 41,
+  "as_of": "2026-12-02",
+  "n": 39,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -8,13 +8,6 @@
       "status": "Inactive",
       "team": "LAR",
       "pos": "WR"
-    },
-    "4017": {
-      "name": "Deshaun Watson",
-      "injury_status": "Out",
-      "status": "Active",
-      "team": "CLE",
-      "pos": "QB"
     },
     "4866": {
       "name": "Saquon Barkley",
@@ -128,13 +121,6 @@
       "team": "KC",
       "pos": "RB"
     },
-    "8154": {
-      "name": "Brian Robinson Jr.",
-      "injury_status": "IR",
-      "status": "Inactive",
-      "team": "ATL",
-      "pos": "RB"
-    },
     "8167": {
       "name": "Christian Watson",
       "injury_status": "Out",
@@ -214,8 +200,8 @@
     },
     "11610": {
       "name": "Malik Washington",
-      "injury_status": "Out",
-      "status": "Active",
+      "injury_status": "IR",
+      "status": "Inactive",
       "team": "MIA",
       "pos": "WR"
     },
@@ -256,8 +242,8 @@
     },
     "12545": {
       "name": "Tyler Shough",
-      "injury_status": "Questionable",
-      "status": "Active",
+      "injury_status": "Out",
+      "status": "Inactive",
       "team": "NO",
       "pos": "QB"
     },

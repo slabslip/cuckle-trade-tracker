@@ -5601,8 +5601,8 @@
       "drafted_by": "sbzy11",
       "startup": false,
       "pick_cost": 997,
-      "player_today": 2021,
-      "surplus": 1024,
+      "player_today": 0,
+      "surplus": -997,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6969,24 +6969,6 @@
       }
     },
     {
-      "user_id": "1131056110791880704",
-      "name": "sbzy11",
-      "used": 30,
-      "graded": 28,
-      "surplus": 66362,
-      "per_pick": 2370.0714285714284,
-      "best": {
-        "player": "James Cook",
-        "season": "2025",
-        "surplus": 5609
-      },
-      "worst": {
-        "player": "Tyreek Hill",
-        "season": "2025",
-        "surplus": -1309
-      }
-    },
-    {
       "user_id": "719995760556478464",
       "name": "TaylorJohnson16",
       "used": 30,
@@ -7020,6 +7002,24 @@
         "player": "Denver Broncos",
         "season": "2026",
         "surplus": -997
+      }
+    },
+    {
+      "user_id": "1131056110791880704",
+      "name": "sbzy11",
+      "used": 30,
+      "graded": 28,
+      "surplus": 64341,
+      "per_pick": 2297.8928571428573,
+      "best": {
+        "player": "James Cook",
+        "season": "2025",
+        "surplus": 5609
+      },
+      "worst": {
+        "player": "Tyreek Hill",
+        "season": "2025",
+        "surplus": -1309
       }
     },
     {

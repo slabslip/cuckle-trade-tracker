@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "n": 106,
   "players": {
     "2133": {
@@ -25,8 +25,8 @@
     },
     "4017": {
       "name": "Deshaun Watson",
-      "injury_status": "Out",
-      "status": "Active",
+      "injury_status": "IR",
+      "status": "Inactive",
       "team": "CLE",
       "pos": "QB"
     },
@@ -452,8 +452,8 @@
     },
     "11610": {
       "name": "Malik Washington",
-      "injury_status": "Out",
-      "status": "Active",
+      "injury_status": "IR",
+      "status": "Inactive",
       "team": "MIA",
       "pos": "WR"
     },
@@ -585,8 +585,8 @@
     },
     "12545": {
       "name": "Tyler Shough",
-      "injury_status": "Questionable",
-      "status": "Active",
+      "injury_status": "Out",
+      "status": "Inactive",
       "team": "NO",
       "pos": "QB"
     },

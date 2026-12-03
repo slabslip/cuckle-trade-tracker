@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-03",
-  "n": 40,
+  "n": 43,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -43,6 +43,13 @@
       "status": "Active",
       "team": "PHI",
       "pos": "TE"
+    },
+    "5846": {
+      "name": "DK Metcalf",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "PIT",
+      "pos": "WR"
     },
     "5850": {
       "name": "Josh Jacobs",
@@ -107,6 +114,13 @@
       "team": "NE",
       "pos": "WR"
     },
+    "8138": {
+      "name": "James Cook III",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "BUF",
+      "pos": "RB"
+    },
     "8167": {
       "name": "Christian Watson",
       "injury_status": "Questionable",
@@ -120,6 +134,13 @@
       "status": "Active",
       "team": "SF",
       "pos": "QB"
+    },
+    "9225": {
+      "name": "Tank Bigsby",
+      "injury_status": "IR",
+      "status": "Inactive",
+      "team": "PHI",
+      "pos": "RB"
     },
     "9487": {
       "name": "Parker Washington",
@@ -163,19 +184,19 @@
       "team": "LV",
       "pos": "TE"
     },
-    "11610": {
-      "name": "Malik Washington",
-      "injury_status": "IR",
-      "status": "Inactive",
-      "team": "MIA",
-      "pos": "WR"
-    },
     "11632": {
       "name": "Malik Nabers",
       "injury_status": "Questionable",
       "status": "Active",
       "team": "NYG",
       "pos": "WR"
+    },
+    "11655": {
+      "name": "Tyrone Tracy Jr.",
+      "injury_status": "IR",
+      "status": "Inactive",
+      "team": "NYG",
+      "pos": "RB"
     },
     "12481": {
       "name": "Cam Skattebo",
@@ -236,7 +257,7 @@
     "12545": {
       "name": "Tyler Shough",
       "injury_status": "Out",
-      "status": "Inactive",
+      "status": "Active",
       "team": "NO",
       "pos": "QB"
     },

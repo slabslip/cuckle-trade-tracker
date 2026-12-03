@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-03",
-  "n": 107,
+  "n": 113,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -107,6 +107,13 @@
       "team": "PHI",
       "pos": "TE"
     },
+    "5846": {
+      "name": "DK Metcalf",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "PIT",
+      "pos": "WR"
+    },
     "5850": {
       "name": "Josh Jacobs",
       "injury_status": "Questionable",
@@ -177,6 +184,13 @@
       "team": "CIN",
       "pos": "WR"
     },
+    "6819": {
+      "name": "Michael Pittman Jr.",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "PIT",
+      "pos": "WR"
+    },
     "6826": {
       "name": "Cole Kmet",
       "injury_status": "IR",
@@ -233,6 +247,20 @@
       "team": "BAL",
       "pos": "WR"
     },
+    "7600": {
+      "name": "Pat Freiermuth",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "PIT",
+      "pos": "TE"
+    },
+    "7694": {
+      "name": "Tommy Tremble",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "CAR",
+      "pos": "TE"
+    },
     "8110": {
       "name": "Jake Ferguson",
       "injury_status": "Questionable",
@@ -281,6 +309,13 @@
       "status": "Active",
       "team": "WAS",
       "pos": "WR"
+    },
+    "8138": {
+      "name": "James Cook III",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "BUF",
+      "pos": "RB"
     },
     "8142": {
       "name": "Alec Pierce",
@@ -642,7 +677,7 @@
     "12545": {
       "name": "Tyler Shough",
       "injury_status": "Out",
-      "status": "Inactive",
+      "status": "Active",
       "team": "NO",
       "pos": "QB"
     },
@@ -708,6 +743,13 @@
       "status": "Active",
       "team": "BAL",
       "pos": "RB"
+    },
+    "13320": {
+      "name": "Zachariah Branch",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "ATL",
+      "pos": "WR"
     },
     "13346": {
       "name": "Denzel Boston",

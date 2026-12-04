@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-04",
-  "n": 42,
+  "n": 40,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -232,20 +232,6 @@
       "status": "Active",
       "team": "CHI",
       "pos": "TE"
-    },
-    "12540": {
-      "name": "Chimere Dike",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "TEN",
-      "pos": "WR"
-    },
-    "12545": {
-      "name": "Tyler Shough",
-      "injury_status": "Out",
-      "status": "Active",
-      "team": "NO",
-      "pos": "QB"
     },
     "13276": {
       "name": "Omar Cooper Jr.",

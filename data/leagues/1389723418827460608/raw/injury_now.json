@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-03",
-  "n": 43,
+  "as_of": "2026-12-04",
+  "n": 42,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -36,13 +36,6 @@
       "status": "Inactive",
       "team": "BAL",
       "pos": "QB"
-    },
-    "5022": {
-      "name": "Dallas Goedert",
-      "injury_status": "Doubtful",
-      "status": "Active",
-      "team": "PHI",
-      "pos": "TE"
     },
     "5846": {
       "name": "DK Metcalf",
@@ -85,13 +78,6 @@
       "status": "Active",
       "team": "JAX",
       "pos": "WR"
-    },
-    "6770": {
-      "name": "Joe Burrow",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CIN",
-      "pos": "QB"
     },
     "6801": {
       "name": "Tee Higgins",
@@ -141,6 +127,13 @@
       "status": "Inactive",
       "team": "PHI",
       "pos": "RB"
+    },
+    "9480": {
+      "name": "Brenton Strange",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "JAX",
+      "pos": "TE"
     },
     "9487": {
       "name": "Parker Washington",
@@ -219,13 +212,6 @@
       "team": "JAX",
       "pos": "RB"
     },
-    "12495": {
-      "name": "Ollie Gordon II",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "MIA",
-      "pos": "RB"
-    },
     "12501": {
       "name": "Matthew Golden",
       "injury_status": "Questionable",
@@ -274,6 +260,13 @@
       "status": "Active",
       "team": "TEN",
       "pos": "WR"
+    },
+    "13286": {
+      "name": "Jadarian Price",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "SEA",
+      "pos": "RB"
     },
     "13287": {
       "name": "Jeremiyah Love",

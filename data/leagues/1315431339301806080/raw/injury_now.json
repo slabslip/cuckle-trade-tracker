@@ -1,7 +1,14 @@
 {
-  "as_of": "2026-12-03",
-  "n": 113,
+  "as_of": "2026-12-04",
+  "n": 118,
   "players": {
+    "421": {
+      "name": "Matthew Stafford",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "LAR",
+      "pos": "QB"
+    },
     "2133": {
       "name": "Davante Adams",
       "injury_status": "IR",
@@ -51,12 +58,26 @@
       "team": "LAC",
       "pos": "TE"
     },
+    "4039": {
+      "name": "Cooper Kupp",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "SEA",
+      "pos": "WR"
+    },
     "4137": {
       "name": "James Conner",
       "injury_status": "IR",
       "status": "Inactive",
       "team": "ARI",
       "pos": "RB"
+    },
+    "4144": {
+      "name": "Jonnu Smith",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "GB",
+      "pos": "TE"
     },
     "4177": {
       "name": "Mack Hollins",
@@ -155,13 +176,6 @@
       "status": "Active",
       "team": "JAX",
       "pos": "WR"
-    },
-    "6770": {
-      "name": "Joe Burrow",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CIN",
-      "pos": "QB"
     },
     "6783": {
       "name": "Jerry Jeudy",
@@ -380,6 +394,13 @@
       "team": "SF",
       "pos": "TE"
     },
+    "8917": {
+      "name": "KaVontae Turpin",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "DAL",
+      "pos": "WR"
+    },
     "9225": {
       "name": "Tank Bigsby",
       "injury_status": "IR",
@@ -590,13 +611,6 @@
       "team": "JAX",
       "pos": "RB"
     },
-    "12495": {
-      "name": "Ollie Gordon II",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "MIA",
-      "pos": "RB"
-    },
     "12501": {
       "name": "Matthew Golden",
       "injury_status": "Questionable",
@@ -702,6 +716,13 @@
       "team": "ARI",
       "pos": "QB"
     },
+    "13275": {
+      "name": "Ty Simpson",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "LAR",
+      "pos": "QB"
+    },
     "13276": {
       "name": "Omar Cooper Jr.",
       "injury_status": "Out",
@@ -715,6 +736,13 @@
       "status": "Active",
       "team": "TEN",
       "pos": "WR"
+    },
+    "13286": {
+      "name": "Jadarian Price",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "SEA",
+      "pos": "RB"
     },
     "13287": {
       "name": "Jeremiyah Love",
@@ -778,6 +806,13 @@
       "status": "Active",
       "team": "LAC",
       "pos": "WR"
+    },
+    "13404": {
+      "name": "Garrett Nussmeier",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "KC",
+      "pos": "QB"
     },
     "13417": {
       "name": "De'Zhaun Stribling",

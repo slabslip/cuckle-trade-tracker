@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-04",
-  "n": 40,
+  "as_of": "2026-12-05",
+  "n": 35,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -16,33 +16,12 @@
       "team": "SF",
       "pos": "WR"
     },
-    "2505": {
-      "name": "Darren Waller",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CAR",
-      "pos": "TE"
-    },
-    "4866": {
-      "name": "Saquon Barkley",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "PHI",
-      "pos": "RB"
-    },
     "4881": {
       "name": "Lamar Jackson",
       "injury_status": "IR",
       "status": "Inactive",
       "team": "BAL",
       "pos": "QB"
-    },
-    "5846": {
-      "name": "DK Metcalf",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "PIT",
-      "pos": "WR"
     },
     "5850": {
       "name": "Josh Jacobs",
@@ -60,24 +39,17 @@
     },
     "5872": {
       "name": "Deebo Samuel Sr.",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "SF",
       "pos": "WR"
     },
-    "5892": {
-      "name": "David Montgomery",
+    "6770": {
+      "name": "Joe Burrow",
       "injury_status": "Questionable",
       "status": "Active",
-      "team": "HOU",
-      "pos": "RB"
-    },
-    "5947": {
-      "name": "Jakobi Meyers",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "JAX",
-      "pos": "WR"
+      "team": "CIN",
+      "pos": "QB"
     },
     "6801": {
       "name": "Tee Higgins",
@@ -99,13 +71,6 @@
       "status": "Inactive",
       "team": "NE",
       "pos": "WR"
-    },
-    "8138": {
-      "name": "James Cook III",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "BUF",
-      "pos": "RB"
     },
     "8167": {
       "name": "Christian Watson",
@@ -130,14 +95,14 @@
     },
     "9480": {
       "name": "Brenton Strange",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "JAX",
       "pos": "TE"
     },
     "9487": {
       "name": "Parker Washington",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "JAX",
       "pos": "WR"
@@ -149,6 +114,13 @@
       "team": "LAR",
       "pos": "WR"
     },
+    "9502": {
+      "name": "Tank Dell",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "HOU",
+      "pos": "WR"
+    },
     "9756": {
       "name": "Jordan Addison",
       "injury_status": "Questionable",
@@ -156,19 +128,19 @@
       "team": "MIN",
       "pos": "WR"
     },
+    "11559": {
+      "name": "Michael Penix Jr.",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "ATL",
+      "pos": "QB"
+    },
     "11564": {
       "name": "Drake Maye",
       "injury_status": "Out",
       "status": "Active",
       "team": "NE",
       "pos": "QB"
-    },
-    "11577": {
-      "name": "Will Shipley",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "PHI",
-      "pos": "RB"
     },
     "11604": {
       "name": "Brock Bowers",
@@ -193,7 +165,7 @@
     },
     "12481": {
       "name": "Cam Skattebo",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "NYG",
       "pos": "RB"
@@ -207,7 +179,7 @@
     },
     "12490": {
       "name": "Bhayshul Tuten",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "JAX",
       "pos": "RB"
@@ -260,13 +232,6 @@
       "status": "Inactive",
       "team": "ARI",
       "pos": "RB"
-    },
-    "13298": {
-      "name": "KC Concepcion Jr.",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CLE",
-      "pos": "WR"
     },
     "13301": {
       "name": "Antonio Williams",

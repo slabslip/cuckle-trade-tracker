@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-05",
-  "n": 103,
+  "as_of": "2026-12-06",
+  "n": 100,
   "players": {
     "421": {
       "name": "Matthew Stafford",
@@ -43,13 +43,6 @@
       "status": "Active",
       "team": "LAC",
       "pos": "TE"
-    },
-    "4039": {
-      "name": "Cooper Kupp",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "SEA",
-      "pos": "WR"
     },
     "4137": {
       "name": "James Conner",
@@ -207,7 +200,7 @@
     },
     "8110": {
       "name": "Jake Ferguson",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "DAL",
       "pos": "TE"
@@ -221,8 +214,8 @@
     },
     "8121": {
       "name": "Romeo Doubs",
-      "injury_status": "IR",
-      "status": "Inactive",
+      "injury_status": "Questionable",
+      "status": "Active",
       "team": "NE",
       "pos": "WR"
     },
@@ -274,13 +267,6 @@
       "status": "Active",
       "team": "GB",
       "pos": "WR"
-    },
-    "8183": {
-      "name": "Brock Purdy",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "SF",
-      "pos": "QB"
     },
     "8188": {
       "name": "Tyquan Thornton",
@@ -431,8 +417,8 @@
     },
     "11618": {
       "name": "Jalen McMillan",
-      "injury_status": "IR",
-      "status": "Inactive",
+      "injury_status": "Questionable",
+      "status": "Active",
       "team": "TB",
       "pos": "WR"
     },
@@ -508,8 +494,8 @@
     },
     "12489": {
       "name": "RJ Harvey",
-      "injury_status": "IR",
-      "status": "Inactive",
+      "injury_status": "Questionable",
+      "status": "Active",
       "team": "DEN",
       "pos": "RB"
     },
@@ -533,13 +519,6 @@
       "status": "Inactive",
       "team": "KC",
       "pos": "WR"
-    },
-    "12506": {
-      "name": "Harold Fannin Jr.",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CLE",
-      "pos": "TE"
     },
     "12508": {
       "name": "Jaxson Dart",
@@ -585,8 +564,8 @@
     },
     "12540": {
       "name": "Chimere Dike",
-      "injury_status": "Out",
-      "status": "Active",
+      "injury_status": "IR",
+      "status": "Inactive",
       "team": "TEN",
       "pos": "WR"
     },
@@ -641,7 +620,7 @@
     },
     "13286": {
       "name": "Jadarian Price",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "SEA",
       "pos": "RB"
@@ -697,8 +676,8 @@
     },
     "13380": {
       "name": "Brenen Thompson",
-      "injury_status": "Out",
-      "status": "Active",
+      "injury_status": "IR",
+      "status": "Inactive",
       "team": "LAC",
       "pos": "WR"
     },

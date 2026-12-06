@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-05",
-  "n": 35,
+  "as_of": "2026-12-06",
+  "n": 30,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -65,13 +65,6 @@
       "team": "PHI",
       "pos": "WR"
     },
-    "8121": {
-      "name": "Romeo Doubs",
-      "injury_status": "IR",
-      "status": "Inactive",
-      "team": "NE",
-      "pos": "WR"
-    },
     "8167": {
       "name": "Christian Watson",
       "injury_status": "Questionable",
@@ -79,26 +72,12 @@
       "team": "GB",
       "pos": "WR"
     },
-    "8183": {
-      "name": "Brock Purdy",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "SF",
-      "pos": "QB"
-    },
     "9225": {
       "name": "Tank Bigsby",
       "injury_status": "IR",
       "status": "Inactive",
       "team": "PHI",
       "pos": "RB"
-    },
-    "9480": {
-      "name": "Brenton Strange",
-      "injury_status": "Out",
-      "status": "Active",
-      "team": "JAX",
-      "pos": "TE"
     },
     "9487": {
       "name": "Parker Washington",
@@ -172,8 +151,8 @@
     },
     "12489": {
       "name": "RJ Harvey",
-      "injury_status": "IR",
-      "status": "Inactive",
+      "injury_status": "Questionable",
+      "status": "Active",
       "team": "DEN",
       "pos": "RB"
     },
@@ -190,13 +169,6 @@
       "status": "Active",
       "team": "GB",
       "pos": "WR"
-    },
-    "12506": {
-      "name": "Harold Fannin Jr.",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CLE",
-      "pos": "TE"
     },
     "12517": {
       "name": "Colston Loveland",
@@ -218,13 +190,6 @@
       "status": "Active",
       "team": "TEN",
       "pos": "WR"
-    },
-    "13286": {
-      "name": "Jadarian Price",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "SEA",
-      "pos": "RB"
     },
     "13287": {
       "name": "Jeremiyah Love",

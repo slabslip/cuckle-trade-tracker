@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-06",
-  "n": 30,
+  "n": 21,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -9,26 +9,12 @@
       "team": "LAR",
       "pos": "WR"
     },
-    "2216": {
-      "name": "Mike Evans",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "SF",
-      "pos": "WR"
-    },
     "4881": {
       "name": "Lamar Jackson",
       "injury_status": "IR",
       "status": "Inactive",
       "team": "BAL",
       "pos": "QB"
-    },
-    "5850": {
-      "name": "Josh Jacobs",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "GB",
-      "pos": "RB"
     },
     "5859": {
       "name": "A.J. Brown",
@@ -44,16 +30,9 @@
       "team": "SF",
       "pos": "WR"
     },
-    "6770": {
-      "name": "Joe Burrow",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CIN",
-      "pos": "QB"
-    },
     "6801": {
       "name": "Tee Higgins",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "CIN",
       "pos": "WR"
@@ -63,13 +42,6 @@
       "injury_status": "Questionable",
       "status": "Active",
       "team": "PHI",
-      "pos": "WR"
-    },
-    "8167": {
-      "name": "Christian Watson",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "GB",
       "pos": "WR"
     },
     "9225": {
@@ -107,13 +79,6 @@
       "team": "MIN",
       "pos": "WR"
     },
-    "11559": {
-      "name": "Michael Penix Jr.",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "ATL",
-      "pos": "QB"
-    },
     "11564": {
       "name": "Drake Maye",
       "injury_status": "Out",
@@ -127,13 +92,6 @@
       "status": "Active",
       "team": "LV",
       "pos": "TE"
-    },
-    "11632": {
-      "name": "Malik Nabers",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "NYG",
-      "pos": "WR"
     },
     "11655": {
       "name": "Tyrone Tracy Jr.",
@@ -163,13 +121,6 @@
       "team": "JAX",
       "pos": "RB"
     },
-    "12501": {
-      "name": "Matthew Golden",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "GB",
-      "pos": "WR"
-    },
     "12517": {
       "name": "Colston Loveland",
       "injury_status": "Out",
@@ -184,13 +135,6 @@
       "team": "NYJ",
       "pos": "WR"
     },
-    "13279": {
-      "name": "Carnell Tate",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "TEN",
-      "pos": "WR"
-    },
     "13287": {
       "name": "Jeremiyah Love",
       "injury_status": "IR",
@@ -203,13 +147,6 @@
       "injury_status": "Out",
       "status": "Active",
       "team": "WAS",
-      "pos": "WR"
-    },
-    "13346": {
-      "name": "Denzel Boston",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CLE",
       "pos": "WR"
     }
   }

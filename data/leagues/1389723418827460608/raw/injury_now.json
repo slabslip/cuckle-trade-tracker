@@ -1,7 +1,14 @@
 {
-  "as_of": "2026-12-06",
-  "n": 21,
+  "as_of": "2026-12-07",
+  "n": 29,
   "players": {
+    "1479": {
+      "name": "Keenan Allen",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "SF",
+      "pos": "WR"
+    },
     "2133": {
       "name": "Davante Adams",
       "injury_status": "IR",
@@ -37,12 +44,33 @@
       "team": "CIN",
       "pos": "WR"
     },
-    "7525": {
-      "name": "DeVonta Smith",
+    "7021": {
+      "name": "Rico Dowdle",
       "injury_status": "Questionable",
       "status": "Active",
-      "team": "PHI",
+      "team": "PIT",
+      "pos": "RB"
+    },
+    "8112": {
+      "name": "Drake London",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "ATL",
       "pos": "WR"
+    },
+    "8148": {
+      "name": "Jameson Williams",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "DET",
+      "pos": "WR"
+    },
+    "9221": {
+      "name": "Jahmyr Gibbs",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "DET",
+      "pos": "RB"
     },
     "9225": {
       "name": "Tank Bigsby",
@@ -72,18 +100,32 @@
       "team": "HOU",
       "pos": "WR"
     },
-    "9756": {
-      "name": "Jordan Addison",
+    "11559": {
+      "name": "Michael Penix Jr.",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "ATL",
+      "pos": "QB"
+    },
+    "11560": {
+      "name": "Caleb Williams",
       "injury_status": "Questionable",
       "status": "Active",
-      "team": "MIN",
-      "pos": "WR"
+      "team": "CHI",
+      "pos": "QB"
     },
     "11564": {
       "name": "Drake Maye",
       "injury_status": "Out",
       "status": "Active",
       "team": "NE",
+      "pos": "QB"
+    },
+    "11566": {
+      "name": "Jayden Daniels",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "WAS",
       "pos": "QB"
     },
     "11604": {
@@ -107,18 +149,32 @@
       "team": "NYG",
       "pos": "RB"
     },
-    "12489": {
-      "name": "RJ Harvey",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "DEN",
-      "pos": "RB"
-    },
     "12490": {
       "name": "Bhayshul Tuten",
       "injury_status": "Out",
       "status": "Active",
       "team": "JAX",
+      "pos": "RB"
+    },
+    "12495": {
+      "name": "Ollie Gordon II",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "MIA",
+      "pos": "RB"
+    },
+    "12501": {
+      "name": "Matthew Golden",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "GB",
+      "pos": "WR"
+    },
+    "12512": {
+      "name": "Quinshon Judkins",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "CLE",
       "pos": "RB"
     },
     "12517": {

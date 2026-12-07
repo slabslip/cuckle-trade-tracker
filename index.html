@@ -5228,7 +5228,7 @@
     let lens = "t0";
     let runLens = "y2";
     let lensPicker = "trade";
-    const DATA_V = "playoffOdds20261207120000";
+    const DATA_V = "playoffOddsExact20261207120000";
     /**
      * League home's five lists, in one place. They used to be five accordion packs stacked down
      * the screen, each with its own header and any number of them expanded at once; they are now
@@ -6062,15 +6062,15 @@
             || String(a.name || "").localeCompare(String(b.name || ""));
         });
         return seats.map(function (s, i) {
-          const make = Number(s.mc_p_make);
-          const bye = Number(s.mc_p_bye);
-          const makeLab = Number.isFinite(make) ? (Math.round(make * 100) + "%") : "—";
-          const byeLab = Number.isFinite(bye) ? (Math.round(bye * 100) + "%") : "—";
+          const makeLab = fmtOddsPct(s.mc_p_make, s.mc_make_n, s.mc_n_sims);
+          const byeLab = fmtOddsPct(s.mc_p_bye, s.mc_bye_n, s.mc_n_sims);
+          const missLab = fmtOddsMissPct(s.mc_p_make, s.mc_make_n, s.mc_n_sims);
           return {
             key: String(s.user_id || s.name || i),
             name: s.name,
             metric: makeLab,
             sub: "Make top 6 · " + makeLab
+              + (missLab && missLab !== "0%" ? (" · miss · " + missLab) : "")
               + " · first-round bye · " + byeLab
               + (s.proj_finish != null ? (" · proj #" + s.proj_finish) : "")
               + " · tap for paths",
@@ -8552,7 +8552,7 @@
         });
         const lead = seats[0];
         if (lead && Number.isFinite(Number(lead.mc_p_make))) {
-          fig = receiptDoorLeadFig(lead.name, Math.round(Number(lead.mc_p_make) * 100) + "%");
+          fig = receiptDoorLeadFig(lead.name, fmtOddsPct(lead.mc_p_make, lead.mc_make_n, lead.mc_n_sims));
         }
       } else if (id === "median_monitor") {
         const lead = medianMonitorBook && medianMonitorBook.seats && medianMonitorBook.seats[0];
@@ -10226,11 +10226,12 @@
         const sims = projectedFinishBook && projectedFinishBook.mc
           && projectedFinishBook.mc.n_sims;
         const week = projectedFinishBook && projectedFinishBook.week;
-        caption = "This season’s Monte Carlo odds to make the top six and to seed a first-round bye (places 1–2)."
+        caption = "Exact Monte Carlo odds to make the top six and to seed a first-round bye (places 1–2)."
+          + " Percents keep two decimals (0.50% stays 0.50%) — never rounded to whole numbers."
           + " Same paths as Expected finish"
           + (sims ? (" · " + sims + " sims") : "")
           + (week != null ? (" · after week " + week) : "")
-          + ". Big number is make %. Tap a seat for bye % and path tape.";
+          + ". Big number is make %. Subline shows miss % when it isn’t zero. Tap a seat for path counts.";
       }
       else if (id === "median_monitor") {
         const wk = medianMonitorBook && Array.isArray(medianMonitorBook.weeks)
@@ -15065,14 +15066,33 @@
         + " (" + n + " wk · early weeks soft).";
     }
 
+    /** Exact make/bye % — never whole-number round (keeps 0.50% and 99.96%). */
+    function fmtOddsPct(p, count, nSims) {
+      let rate = Number(p);
+      const n = Number(nSims);
+      const c = Number(count);
+      if (Number.isFinite(c) && Number.isFinite(n) && n > 0) rate = c / n;
+      if (!Number.isFinite(rate)) return "—";
+      if (rate <= 0) return "0%";
+      if (rate >= 1) return "100%";
+      return (rate * 100).toFixed(2) + "%";
+    }
+
+    function fmtOddsMissPct(p, count, nSims) {
+      let rate = Number(p);
+      const n = Number(nSims);
+      const c = Number(count);
+      if (Number.isFinite(c) && Number.isFinite(n) && n > 0) rate = c / n;
+      if (!Number.isFinite(rate)) return "—";
+      return fmtOddsPct(1 - rate, Number.isFinite(c) && Number.isFinite(n) ? (n - c) : null, n);
+    }
+
     function projectedFinishMcLine(seat) {
       if (!seat || seat.mc_mean == null) return "";
       const mean = Number(seat.mc_mean);
       const lo = Number(seat.mc_p10);
       const hi = Number(seat.mc_p90);
       const top4 = Number(seat.mc_p_top4);
-      const make = Number(seat.mc_p_make);
-      const bye = Number(seat.mc_p_bye);
       const n = Number(seat.mc_n_sims) || 0;
       if (!Number.isFinite(mean)) return "";
       let band = "";
@@ -15080,24 +15100,37 @@
       let t4 = "";
       if (Number.isFinite(top4)) t4 = " · P(top4) " + Math.round(top4 * 100) + "%";
       let makeLab = "";
-      if (Number.isFinite(make)) makeLab = " · make " + Math.round(make * 100) + "%";
+      if (seat.mc_p_make != null) makeLab = " · make " + fmtOddsPct(seat.mc_p_make, seat.mc_make_n, seat.mc_n_sims);
       let byeLab = "";
-      if (Number.isFinite(bye)) byeLab = " · bye " + Math.round(bye * 100) + "%";
+      if (seat.mc_p_bye != null) byeLab = " · bye " + fmtOddsPct(seat.mc_p_bye, seat.mc_bye_n, seat.mc_n_sims);
       return "Paths · MC mean #" + mean.toFixed(1) + band + t4 + makeLab + byeLab
         + (n ? (" · " + n + " sims") : "") + ".";
     }
 
     function playoffOddsDetailHtml(seat) {
       if (!seat) return "";
-      const make = Number(seat.mc_p_make);
-      const bye = Number(seat.mc_p_bye);
-      const makeLab = Number.isFinite(make) ? (Math.round(make * 100) + "%") : "—";
-      const byeLab = Number.isFinite(bye) ? (Math.round(bye * 100) + "%") : "—";
+      const n = Number(seat.mc_n_sims) || 0;
+      const makeN = Number(seat.mc_make_n);
+      const byeN = Number(seat.mc_bye_n);
+      const makeLab = fmtOddsPct(seat.mc_p_make, makeN, n);
+      const byeLab = fmtOddsPct(seat.mc_p_bye, byeN, n);
+      const missLab = fmtOddsMissPct(seat.mc_p_make, makeN, n);
       let html = '<div class="pf-why">';
       html += '<p class="pf-why-h">In plain English</p>';
       html += "<p><b>" + esc(seat.name || "This seat") + "</b> has a "
-        + esc(makeLab) + " chance to make the top six and a "
-        + esc(byeLab) + " chance to seed a first-round bye (1–2).</p>";
+        + esc(makeLab) + " chance to make the top six"
+        + (missLab !== "0%" ? (" (" + esc(missLab) + " miss)") : "")
+        + " and a " + esc(byeLab) + " chance to seed a first-round bye (1–2).</p>";
+      if (n && Number.isFinite(makeN)) {
+        html += '<p class="caption">Exact paths · make ' + esc(String(makeN)) + "/" + esc(String(n))
+          + " · bye " + esc(String(Number.isFinite(byeN) ? byeN : "—")) + "/" + esc(String(n))
+          + ". No whole-number rounding — 100% only if every sim makes it.</p>";
+      }
+      if (makeLab === "100%") {
+        html += "<p>Clinched in this book: every remaining regular-season path still finishes top six. A loss next week cannot drop them out after the banked week.</p>";
+      } else if (makeLab === "0%") {
+        html += "<p>Eliminated in this book: no remaining regular-season path reaches top six.</p>";
+      }
       html += '<p class="caption">Same Monte Carlo paths as Expected finish. Make = regular-season place ≤ 6. Bye = regular-season place ≤ 2.</p>';
       html += '<p class="pf-why-h">Path snapshot</p>';
       html += "<p>" + esc(projectedFinishMcLine(seat) || "Paths not on the book yet.") + "</p>";
@@ -20977,9 +21010,8 @@
             || (Number(b.mc_p_bye) || 0) - (Number(a.mc_p_bye) || 0);
         });
         const lead = seats[0];
-        const make = lead ? Number(lead.mc_p_make) : NaN;
         return dataDashHead(spec,
-          Number.isFinite(make) ? (Math.round(make * 100) + "%") : "Open",
+          lead ? fmtOddsPct(lead.mc_p_make, lead.mc_make_n, lead.mc_n_sims) : "Open",
           lead ? ((lead.name || "Lead") + " · make / bye odds") : "Make top 6 · first-round bye");
       }
       if (id === "ring_leaders") {

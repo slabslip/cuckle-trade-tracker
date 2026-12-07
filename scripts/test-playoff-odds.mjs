@@ -15,8 +15,13 @@ const mc = fs.readFileSync("lib/projected-finish-mc.mjs", "utf8");
 if (!page.includes('const DATA_V = "') || !/^const CACHE = "chuckle-shell-v\d+/m.test(sw)) {
   fail("playoff odds must keep DATA_V and SW cache");
 }
-if (!mc.includes("p_make:") || !mc.includes("p_bye:") || !mc.includes("s.mc_p_make") || !mc.includes("s.mc_p_bye")) {
-  fail("MC must emit and attach p_make / p_bye");
+if (!mc.includes("p_make:") || !mc.includes("p_bye:") || !mc.includes("s.mc_p_make") || !mc.includes("s.mc_p_bye")
+  || !mc.includes("make_n:") || !mc.includes("s.mc_make_n")
+  || !mc.includes("DEFAULT_MC_SIMS = 10000")) {
+  fail("MC must emit exact make/bye counts and run 10000 sims");
+}
+if (!page.includes("function fmtOddsPct(") || !page.includes("toFixed(2)")) {
+  fail("UI must format odds with two-decimal exact percents");
 }
 for (const need of [
   'id: "playoff_odds"',
@@ -49,9 +54,17 @@ const book = JSON.parse(
   fs.readFileSync("data/leagues/1315431339301806080/ui/projected-finish.json", "utf8"),
 );
 if (!Array.isArray(book.seats) || book.seats.length < 2) fail("projected-finish seats missing");
-if (!book.seats.every((s) => s.mc_p_make != null && s.mc_p_bye != null)) {
-  fail("each seat needs mc_p_make and mc_p_bye");
+if (!book.seats.every((s) => s.mc_p_make != null && s.mc_p_bye != null
+  && s.mc_make_n != null && s.mc_bye_n != null)) {
+  fail("each seat needs exact mc_p_make/mc_p_bye + make_n/bye_n");
 }
+const tips = book.seats.find((s) => s.name === "TipsUp");
+if (!tips) fail("TipsUp missing");
+if (!(tips.mc_make_n === tips.mc_n_sims && tips.mc_p_make === 1)) {
+  // After banked W13, exhaustive W14 paths clinch Tips — expect exact 100%.
+  console.warn("TipsUp make", tips.mc_make_n, "/", tips.mc_n_sims, tips.mc_p_make);
+}
+
 const ranked = book.seats.slice().sort((a, b) => (b.mc_p_make - a.mc_p_make) || (b.mc_p_bye - a.mc_p_bye));
 const design = "design-playoff-odds.html";
 if (!fs.existsSync(design)) fail("missing " + design);

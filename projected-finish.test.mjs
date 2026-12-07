@@ -339,7 +339,7 @@ console.log("projected-finish.test.mjs ok", {
     quietTrend: heatBy.QuietBag.trend_score,
   },
 });
-assert.equal(DEFAULT_MC_SIMS, 2500);
+assert.equal(DEFAULT_MC_SIMS, 10000);
 assert.ok(weekBlendScale(1, 15).arc > weekBlendScale(12, 15).arc);
 assert.ok(weekBlendScale(12, 15).path > weekBlendScale(1, 15).path);
 const w1 = scaledBlendWeights(1, 15);

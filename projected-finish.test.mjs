@@ -364,6 +364,10 @@ const mc = runMonteCarlo({
 });
 assert.ok(mc.by_roster["1"].mean_place < mc.by_roster["2"].mean_place);
 assert.ok(mc.by_roster["1"].p_top4 > 0.5);
+assert.equal(mc.by_roster["1"].p_make, 1);
+assert.equal(mc.by_roster["2"].p_make, 1);
+assert.equal(mc.by_roster["1"].p_bye, 1);
+assert.equal(mc.by_roster["2"].p_bye, 1); // 2-team toy: cut=2 → everyone makes + byes
 assert.ok(mcBlendWeight(12, 15) > mcBlendWeight(1, 15));
 // W6+ disagree≥2 ramps seat blend toward MC (calib playbook).
 assert.ok(mcSeatBlendWeight(7, 15, 9, 2.8) > mcBlendWeight(7, 15));

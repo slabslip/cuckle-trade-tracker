@@ -5194,6 +5194,7 @@ const html = `<!DOCTYPE html>
     let mostSharedOpenKey = "";
     let dayTradedOpenKey = "";
     let assDenominatorOpenKey = "";
+    let playoffOddsOpenKey = "";
     let ringLeadersOpenKey = "";
     let tradeWebQ = "";
     let tradeWebPickKey = "";
@@ -5235,7 +5236,7 @@ const html = `<!DOCTYPE html>
     let lens = "t0";
     let runLens = "y2";
     let lensPicker = "trade";
-    const DATA_V = "news20261207154417";
+    const DATA_V = "playoffOdds20261207120000";
     /**
      * League home's five lists, in one place. They used to be five accordion packs stacked down
      * the screen, each with its own header and any number of them expanded at once; they are now
@@ -5302,14 +5303,14 @@ const html = `<!DOCTYPE html>
     let seatDirection = null;
     let seatTradeBlocks = {};
     const DATA_DASH_MIN = 6;
-    const DATA_DASH_MAX = 26;
+    const DATA_DASH_MAX = 27;
     const DATA_DOORS = [
       "projected_finish", "my_draft", "manager_archetypes", "season_arcs",
       "my_trades", "trade_helper", "league_trades", "league_draft",
       "profit_loss", "biggest_choker", "waiver_winners", "cornerstone_trades",
       "season_place", "week_scores", "best_ball_hype", "pipeline",
       "closest_games", "hardest_schedule", "ring_leaders", "trade_web",
-      "past_champions", "median_monitor", "most_shared", "day_traded", "ass_denominator", "trade_firsts",
+      "past_champions", "median_monitor", "most_shared", "day_traded", "ass_denominator", "trade_firsts", "playoff_odds",
     ];
     const DATA_BLOCK_MAX = 8;
     const DATA_BANDS = [
@@ -5325,14 +5326,14 @@ const html = `<!DOCTYPE html>
       "profit_loss", "biggest_choker", "waiver_winners", "cornerstone_trades",
       "season_place", "week_scores", "best_ball_hype", "pipeline",
       "closest_games", "hardest_schedule", "ring_leaders", "trade_web",
-      "past_champions", "median_monitor", "most_shared", "day_traded", "ass_denominator", "trade_firsts",
+      "past_champions", "median_monitor", "most_shared", "day_traded", "ass_denominator", "trade_firsts", "playoff_odds",
     ];
     const DATA_DASH_RESEARCH = [
       "manager_archetypes", "season_arcs", "biggest_choker", "week_scores",
       "best_ball_hype", "projected_finish", "my_trades", "head_to_head",
       "past_champions", "draft_board", "waiver_winners", "my_draft",
       "cornerstone_trades", "pipeline", "closest_games", "hardest_schedule", "ring_leaders", "trade_web",
-      "median_monitor", "most_shared", "day_traded", "ass_denominator", "trade_firsts",
+      "median_monitor", "most_shared", "day_traded", "ass_denominator", "trade_firsts", "playoff_odds",
     ];
     const DATA_DASH_REDRAFT = [
       "rs_avg", "playoff_n", "playoff_avg", "pot_net",
@@ -5350,7 +5351,7 @@ const html = `<!DOCTYPE html>
       "fill_holes", "move_extras", "trade_helper", "my_block", "league_block", "block_fits",
       "vs_you", "head_to_head", "waiver_winners", "cornerstone_trades", "pipeline",
       "closest_games", "hardest_schedule", "ring_leaders", "trade_web",
-      "median_monitor", "most_shared", "day_traded", "ass_denominator", "trade_firsts",
+      "median_monitor", "most_shared", "day_traded", "ass_denominator", "trade_firsts", "playoff_odds",
       "book_top", "seat_manners",
     ];
     const DATA_REPORT_REDRAFT_LABS = {
@@ -5396,6 +5397,7 @@ const html = `<!DOCTYPE html>
       { id: "day_traded", lab: "Day traded", desk: "lists", group: "memory", size: "full", why: "Players most added and dropped on the wire. Ranked by adds + drops. Tap for the recent tape." },
       { id: "ass_denominator", lab: "Ass denominator", desk: "lists", group: "memory", size: "full", why: "Players held longest on the worst rosters — weighted days on bottom-half and sacko seats. Tap for the seat tape." },
       { id: "trade_firsts", lab: "Trade FIRSTS", desk: "lists", group: "memory", size: "full", why: "Pick a seat, then every deal where they sent a first-round draft pick." },
+      { id: "playoff_odds", lab: "Playoff odds", desk: "lists", group: "who", size: "full", why: "This season’s Monte Carlo odds to make the top six and to seed a first-round bye (1–2). Same paths as Expected finish." },
       { id: "head_to_head", lab: "Head to head", desk: "lists", group: "who", size: "full", why: "All-time W-L between two seats. Pick both teams — regular season and playoffs, every year on the book." },
       { id: "draft_board", lab: "Draft capital", desk: "draft", size: "full", why: "Who still holds future firsts." },
       { id: "cuffs_board", lab: "Depth cuffs", desk: "cuffs", size: "full", why: "Who insures starters, and who does not." },
@@ -5995,7 +5997,7 @@ const html = `<!DOCTYPE html>
         || canon === "best_ball_hype" || canon === "biggest_choker"
         || canon === "waiver_winners" || canon === "cornerstone_trades" || canon === "pipeline"
         || canon === "closest_games" || canon === "hardest_schedule" || canon === "median_monitor"
-        || canon === "most_shared" || canon === "day_traded" || canon === "ass_denominator" || canon === "trade_firsts"
+        || canon === "most_shared" || canon === "day_traded" || canon === "ass_denominator" || canon === "trade_firsts" || canon === "playoff_odds"
         || canon === "ring_leaders"
         || canon === "trade_web"
         || canon === "head_to_head";
@@ -6055,6 +6057,33 @@ const html = `<!DOCTYPE html>
             seat: s,
             // pickBand only — Early/Mid/Late pick tier (not list top/bot share slice).
             pickBand: String(s.band || "Mid"),
+          };
+        });
+      }
+      if (canon === "playoff_odds") {
+        const seats = (projectedFinishBook && Array.isArray(projectedFinishBook.seats))
+          ? projectedFinishBook.seats.slice() : [];
+        seats.sort(function (a, b) {
+          return (Number(b.mc_p_make) || 0) - (Number(a.mc_p_make) || 0)
+            || (Number(b.mc_p_bye) || 0) - (Number(a.mc_p_bye) || 0)
+            || (Number(a.proj_finish) || 99) - (Number(b.proj_finish) || 99)
+            || String(a.name || "").localeCompare(String(b.name || ""));
+        });
+        return seats.map(function (s, i) {
+          const make = Number(s.mc_p_make);
+          const bye = Number(s.mc_p_bye);
+          const makeLab = Number.isFinite(make) ? (Math.round(make * 100) + "%") : "—";
+          const byeLab = Number.isFinite(bye) ? (Math.round(bye * 100) + "%") : "—";
+          return {
+            key: String(s.user_id || s.name || i),
+            name: s.name,
+            metric: makeLab,
+            sub: "Make top 6 · " + makeLab
+              + " · first-round bye · " + byeLab
+              + (s.proj_finish != null ? (" · proj #" + s.proj_finish) : "")
+              + " · tap for paths",
+            rank: i + 1,
+            seat: s,
           };
         });
       }
@@ -6643,11 +6672,13 @@ const html = `<!DOCTYPE html>
         && receiptDoorCanon(id) === "median_monitor")) {
         return picked.map(wrap).join("");
       }
-      // Most shared / Day traded: flat top boards.
+      // Most shared / Day traded / Playoff odds: flat top boards.
       if (id === "most_shared" || id === "day_traded" || id === "ass_denominator"
+        || id === "playoff_odds"
         || (typeof receiptDoorCanon === "function"
           && (receiptDoorCanon(id) === "most_shared" || receiptDoorCanon(id) === "day_traded"
-            || receiptDoorCanon(id) === "ass_denominator"))) {
+            || receiptDoorCanon(id) === "ass_denominator"
+            || receiptDoorCanon(id) === "playoff_odds"))) {
         return picked.map(wrap).join("");
       }
       // Ring leaders: flat top-25 by championship rings.
@@ -8280,7 +8311,7 @@ const html = `<!DOCTYPE html>
         || id === "biggest_choker" || id === "waiver_winners"
         || id === "cornerstone_trades" || id === "pipeline" || id === "closest_games"
         || id === "hardest_schedule" || id === "median_monitor" || id === "most_shared"
-        || id === "day_traded" || id === "ass_denominator" || id === "trade_firsts" || id === "ring_leaders"
+        || id === "day_traded" || id === "ass_denominator" || id === "trade_firsts" || id === "playoff_odds" || id === "ring_leaders"
         || id === "trade_web"
         || id === "head_to_head") return "memory";
       if (id === "fill_holes" || id === "move_extras" || id === "uninsured"
@@ -8346,6 +8377,7 @@ const html = `<!DOCTYPE html>
         || key === "waiver_winners" || key === "cornerstone_trades" || key === "pipeline"
         || key === "closest_games" || key === "hardest_schedule" || key === "median_monitor"
         || key === "most_shared" || key === "day_traded" || key === "ass_denominator"
+        || key === "playoff_odds"
         || key === "ring_leaders"
         || key === "trade_web"
         || key === "head_to_head") return false;
@@ -8366,7 +8398,7 @@ const html = `<!DOCTYPE html>
         || canon === "waiver_winners" || canon === "cornerstone_trades"
         || canon === "pipeline" || canon === "closest_games"
         || canon === "hardest_schedule" || canon === "median_monitor"
-        || canon === "most_shared" || canon === "day_traded" || canon === "ass_denominator" || canon === "trade_firsts"
+        || canon === "most_shared" || canon === "day_traded" || canon === "ass_denominator" || canon === "trade_firsts" || canon === "playoff_odds"
         || canon === "ring_leaders" || canon === "trade_web"
         || canon === "head_to_head") return true;
       return DATA_DOORS.indexOf(canon) >= 0 || DATA_DOORS.indexOf(id) >= 0;
@@ -8426,6 +8458,7 @@ const html = `<!DOCTYPE html>
         day_traded: '<path d="M7 7h10v10H7z"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/>',
         ass_denominator: '<path d="M12 3v18"/><path d="M5 8h14"/><path d="M7 16h10"/>',
         trade_firsts: '<path d="M7 8h10v8H7z"/><path d="M12 4v4M9 12h6"/>',
+        playoff_odds: '<path d="M4 16l4-8 4 4 4-8 4 8"/><path d="M4 19h16"/>',
         ring_leaders: '<path d="M8 6h8v2.5l-1.2.8V11H9.2V9.3L8 8.5V6z"/><path d="M7 18h10"/><path d="M9 11v7M15 11v7M12 11v7"/>',
         trade_web: '<circle cx="6" cy="12" r="2"/><circle cx="12" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><circle cx="18" cy="12" r="2"/><path d="M8 12h2M12 8v2M12 14v2M14 12h2"/>',
         head_to_head: '<circle cx="8" cy="12" r="3"/><circle cx="16" cy="12" r="3"/><path d="M11 12h2"/>',
@@ -8518,6 +8551,17 @@ const html = `<!DOCTYPE html>
       } else if (id === "trade_firsts") {
         const lead = tradeFirstsBook && tradeFirstsBook.seats && tradeFirstsBook.seats[0];
         if (lead) fig = receiptDoorLeadFig(lead.name, String(lead.n_firsts != null ? lead.n_firsts : ""));
+      } else if (id === "playoff_odds") {
+        const seats = (projectedFinishBook && Array.isArray(projectedFinishBook.seats))
+          ? projectedFinishBook.seats.slice() : [];
+        seats.sort(function (a, b) {
+          return (Number(b.mc_p_make) || 0) - (Number(a.mc_p_make) || 0)
+            || (Number(b.mc_p_bye) || 0) - (Number(a.mc_p_bye) || 0);
+        });
+        const lead = seats[0];
+        if (lead && Number.isFinite(Number(lead.mc_p_make))) {
+          fig = receiptDoorLeadFig(lead.name, Math.round(Number(lead.mc_p_make) * 100) + "%");
+        }
       } else if (id === "median_monitor") {
         const lead = medianMonitorBook && medianMonitorBook.seats && medianMonitorBook.seats[0];
         if (lead) {
@@ -9744,7 +9788,7 @@ const html = `<!DOCTYPE html>
         || id === "best_ball_hype" || id === "biggest_choker" || id === "waiver_winners"
         || id === "cornerstone_trades" || id === "pipeline" || id === "closest_games"
         || id === "hardest_schedule" || id === "median_monitor" || id === "most_shared"
-        || id === "day_traded" || id === "ass_denominator" || id === "trade_firsts" || id === "ring_leaders") {
+        || id === "day_traded" || id === "ass_denominator" || id === "trade_firsts" || id === "playoff_odds" || id === "ring_leaders") {
         const items = dataListItems(id).filter(function (r) {
           return hit([r.name, r.metric, r.sub, r.rank,
             r.seat && r.seat.picker, r.seat && r.seat.player,
@@ -9755,6 +9799,9 @@ const html = `<!DOCTYPE html>
             r.seat && r.seat.team_lab, r.seat && (r.seat.teams || []).join(" ")]);
         });
         if (!items.length) {
+          if (id === "playoff_odds" && !projectedFinishBook) {
+            return '<p class="caption">Playoff odds need the Expected finish book.</p>';
+          }
           if (id === "projected_finish" && !projectedFinishBook) {
             return '<p class="caption">Expected finish book not loaded yet.</p>';
           }
@@ -9941,6 +9988,24 @@ const html = `<!DOCTYPE html>
               + "</button>"
               + (open
                 ? ('<div class="detail">' + medianMonitorDetailHtml(r.seat) + "</div>")
+                : "")
+              + "</div>";
+          }
+          if (id === "playoff_odds") {
+            const open = String(playoffOddsOpenKey || "") === String(r.key || "")
+              || (!!receiptListWho && String(receiptListWho) === String(r.key || ""));
+            const head = '<div class="row-top"><div><div class="names">'
+              + esc((r.rank || "") + ". ") + seatLabel(r.name, { link: false }) + "</div>"
+              + (r.sub ? '<div class="date">' + esc(r.sub) + "</div>" : "")
+              + "</div>"
+              + '<div class="margin">' + esc(r.metric || "—") + "</div></div>";
+            return '<div class="row-x' + (open ? " open" : "") + '">'
+              + '<button type="button" class="row-x-btn" data-playoff-odds-open="'
+              + esc(String(r.key || "")) + '" aria-expanded="' + (open ? "true" : "false") + '">'
+              + head
+              + "</button>"
+              + (open
+                ? ('<div class="detail">' + playoffOddsDetailHtml(r.seat) + "</div>")
                 : "")
               + "</div>";
           }
@@ -10164,6 +10229,16 @@ const html = `<!DOCTYPE html>
       }
       else if (id === "trade_firsts") {
         caption = "Pick a seat. Big number is first-round picks they have sent in trades. Tap a seat for the deal list.";
+      }
+      else if (id === "playoff_odds") {
+        const sims = projectedFinishBook && projectedFinishBook.mc
+          && projectedFinishBook.mc.n_sims;
+        const week = projectedFinishBook && projectedFinishBook.week;
+        caption = "This season’s Monte Carlo odds to make the top six and to seed a first-round bye (places 1–2)."
+          + " Same paths as Expected finish"
+          + (sims ? (" · " + sims + " sims") : "")
+          + (week != null ? (" · after week " + week) : "")
+          + ". Big number is make %. Tap a seat for bye % and path tape.";
       }
       else if (id === "median_monitor") {
         const wk = medianMonitorBook && Array.isArray(medianMonitorBook.weeks)
@@ -12613,6 +12688,7 @@ const html = `<!DOCTYPE html>
       closestGamesOpenKey = "";
       hardestScheduleOpenKey = "";
       medianMonitorOpenKey = "";
+      playoffOddsOpenKey = "";
       mostSharedOpenKey = "";
       dayTradedOpenKey = "";
       assDenominatorOpenKey = "";
@@ -14084,6 +14160,7 @@ const html = `<!DOCTYPE html>
       closestGamesOpenKey = "";
       hardestScheduleOpenKey = "";
       medianMonitorOpenKey = "";
+      playoffOddsOpenKey = "";
       mostSharedOpenKey = "";
       dayTradedOpenKey = "";
       assDenominatorOpenKey = "";
@@ -14452,6 +14529,13 @@ const html = `<!DOCTYPE html>
         const after = src.indexOf("ass_denominator");
         if (after >= 0) src.splice(after + 1, 0, "trade_firsts");
         else src.push("trade_firsts");
+      }
+      // Dynasty: add Playoff odds after Trade FIRSTS — never replace a tile.
+      if (dynasty && src.indexOf("playoff_odds") < 0 && dataDashById("playoff_odds")
+        && src.length < DATA_DASH_MAX) {
+        const after = src.indexOf("trade_firsts");
+        if (after >= 0) src.splice(after + 1, 0, "playoff_odds");
+        else src.push("playoff_odds");
       }
       if (dynasty && src.indexOf("trade_helper") < 0 && dataDashById("trade_helper")) {
         const vs = src.indexOf("vs_you");
@@ -14995,14 +15079,44 @@ const html = `<!DOCTYPE html>
       const lo = Number(seat.mc_p10);
       const hi = Number(seat.mc_p90);
       const top4 = Number(seat.mc_p_top4);
+      const make = Number(seat.mc_p_make);
+      const bye = Number(seat.mc_p_bye);
       const n = Number(seat.mc_n_sims) || 0;
       if (!Number.isFinite(mean)) return "";
       let band = "";
       if (Number.isFinite(lo) && Number.isFinite(hi)) band = " · band #" + lo + "–#" + hi;
       let t4 = "";
       if (Number.isFinite(top4)) t4 = " · P(top4) " + Math.round(top4 * 100) + "%";
-      return "Paths · MC mean #" + mean.toFixed(1) + band + t4
+      let makeLab = "";
+      if (Number.isFinite(make)) makeLab = " · make " + Math.round(make * 100) + "%";
+      let byeLab = "";
+      if (Number.isFinite(bye)) byeLab = " · bye " + Math.round(bye * 100) + "%";
+      return "Paths · MC mean #" + mean.toFixed(1) + band + t4 + makeLab + byeLab
         + (n ? (" · " + n + " sims") : "") + ".";
+    }
+
+    function playoffOddsDetailHtml(seat) {
+      if (!seat) return "";
+      const make = Number(seat.mc_p_make);
+      const bye = Number(seat.mc_p_bye);
+      const makeLab = Number.isFinite(make) ? (Math.round(make * 100) + "%") : "—";
+      const byeLab = Number.isFinite(bye) ? (Math.round(bye * 100) + "%") : "—";
+      let html = '<div class="pf-why">';
+      html += '<p class="pf-why-h">In plain English</p>';
+      html += "<p><b>" + esc(seat.name || "This seat") + "</b> has a "
+        + esc(makeLab) + " chance to make the top six and a "
+        + esc(byeLab) + " chance to seed a first-round bye (1–2).</p>";
+      html += '<p class="caption">Same Monte Carlo paths as Expected finish. Make = regular-season place ≤ 6. Bye = regular-season place ≤ 2.</p>';
+      html += '<p class="pf-why-h">Path snapshot</p>';
+      html += "<p>" + esc(projectedFinishMcLine(seat) || "Paths not on the book yet.") + "</p>";
+      if (seat.proj_finish != null || seat.place_now != null) {
+        html += "<p>Now #" + esc(String(seat.place_now != null ? seat.place_now : "—"))
+          + " · projected #" + esc(String(seat.proj_finish != null ? seat.proj_finish : "—"))
+          + (seat.record ? (" · " + esc(seat.record)) : "")
+          + "</p>";
+      }
+      html += "</div>";
+      return html;
     }
 
     function projectedFinishTrendLine(seat) {
@@ -20863,6 +20977,19 @@ const html = `<!DOCTYPE html>
           lead && lead.n_firsts != null ? String(lead.n_firsts) : "Open",
           lead ? ((lead.name || "Lead") + " · firsts sent") : "Pick a seat · firsts sent");
       }
+      if (id === "playoff_odds") {
+        const seats = (projectedFinishBook && Array.isArray(projectedFinishBook.seats))
+          ? projectedFinishBook.seats.slice() : [];
+        seats.sort(function (a, b) {
+          return (Number(b.mc_p_make) || 0) - (Number(a.mc_p_make) || 0)
+            || (Number(b.mc_p_bye) || 0) - (Number(a.mc_p_bye) || 0);
+        });
+        const lead = seats[0];
+        const make = lead ? Number(lead.mc_p_make) : NaN;
+        return dataDashHead(spec,
+          Number.isFinite(make) ? (Math.round(make * 100) + "%") : "Open",
+          lead ? ((lead.name || "Lead") + " · make / bye odds") : "Make top 6 · first-round bye");
+      }
       if (id === "ring_leaders") {
         const lead = ringLeadersBook && ringLeadersBook.players && ringLeadersBook.players[0];
         return dataDashHead(spec,
@@ -21154,6 +21281,7 @@ const html = `<!DOCTYPE html>
         closestGamesOpenKey = "";
         hardestScheduleOpenKey = "";
         medianMonitorOpenKey = "";
+        playoffOddsOpenKey = "";
         mostSharedOpenKey = "";
         dayTradedOpenKey = "";
         assDenominatorOpenKey = "";
@@ -27301,6 +27429,7 @@ const html = `<!DOCTYPE html>
         closestGamesOpenKey = "";
         hardestScheduleOpenKey = "";
         medianMonitorOpenKey = "";
+        playoffOddsOpenKey = "";
         mostSharedOpenKey = "";
         dayTradedOpenKey = "";
         assDenominatorOpenKey = "";
@@ -39698,6 +39827,15 @@ const html = `<!DOCTYPE html>
         if (typeof render === "function") render();
         return;
       }
+      const playoffOddsOpenBtn = e.target.closest("[data-playoff-odds-open]");
+      if (playoffOddsOpenBtn) {
+        e.preventDefault();
+        e.stopPropagation();
+        const key = playoffOddsOpenBtn.getAttribute("data-playoff-odds-open") || "";
+        playoffOddsOpenKey = (String(playoffOddsOpenKey) === String(key)) ? "" : key;
+        if (typeof render === "function") render();
+        return;
+      }
       const mostSharedOpenBtn = e.target.closest("[data-most-shared-open]");
       if (mostSharedOpenBtn) {
         e.preventDefault();
@@ -40079,6 +40217,7 @@ const html = `<!DOCTYPE html>
         closestGamesOpenKey = "";
         hardestScheduleOpenKey = "";
         medianMonitorOpenKey = "";
+        playoffOddsOpenKey = "";
         mostSharedOpenKey = "";
         dayTradedOpenKey = "";
         assDenominatorOpenKey = "";
@@ -44168,8 +44307,8 @@ if (!inline.includes("function dataDashHtml(")
   const reportBlock = inline.slice(reportStart, reportEnd);
   const reportIds = [...reportBlock.matchAll(/id: "([a-z0-9_]+)"/g)].map((m) => m[1]);
   const uniq = new Set(reportIds);
-  if (reportIds.length !== 58 || uniq.size !== 58) {
-    throw new Error("DATA_REPORTS must hold exactly 58 unique reports, found " + reportIds.length);
+  if (reportIds.length !== 59 || uniq.size !== 59) {
+    throw new Error("DATA_REPORTS must hold exactly 59 unique reports, found " + reportIds.length);
   }
   if (uniq.has("firsts_held") || inline.includes('lab: "Who has firsts"')
     || inline.includes('data-dash-open="firsts_held"')) {
@@ -44182,9 +44321,9 @@ if (!inline.includes("function dataDashHtml(")
     || !uniq.has("best_ball_hype") || !uniq.has("biggest_choker") || !uniq.has("waiver_winners")
     || !uniq.has("closest_games") || !uniq.has("hardest_schedule") || !uniq.has("ring_leaders")
     || !uniq.has("trade_web") || !uniq.has("median_monitor")
-    || !uniq.has("most_shared") || !uniq.has("day_traded") || !uniq.has("ass_denominator") || !uniq.has("trade_firsts")
+    || !uniq.has("most_shared") || !uniq.has("day_traded") || !uniq.has("ass_denominator") || !uniq.has("trade_firsts") || !uniq.has("playoff_odds")
     || !uniq.has("head_to_head")) {
-    throw new Error("DATA_REPORTS must include career, RS/playoff, pot, Manager avg finish, Projected finish, Season arcs, Manager type, Trade helper, Best Ball Hype, Biggest choker, Waiver winners, Closest games, Toughest schedule, Ring leaders, Trade web, Median monitor, Most shared, Day traded, Ass denominator, Trade FIRSTS, and Head to head");
+    throw new Error("DATA_REPORTS must include career, RS/playoff, pot, Manager avg finish, Projected finish, Season arcs, Manager type, Trade helper, Best Ball Hype, Biggest choker, Waiver winners, Closest games, Toughest schedule, Ring leaders, Trade web, Median monitor, Most shared, Day traded, Ass denominator, Trade FIRSTS, Playoff odds, and Head to head");
   }
   const needIds = ["trade_helper", "fill_holes", "move_extras", "poach_cuffs", "stash_young",
     "my_block", "league_block", "block_fits"];
@@ -44198,7 +44337,7 @@ if (!inline.includes("function dataDashHtml(")
   const defStart = inline.indexOf("    const DATA_DASH_DEFAULT = [");
   const defEnd = inline.indexOf("];", defStart);
   const defIds = [...inline.slice(defStart, defEnd).matchAll(/"([a-z0-9_]+)"/g)].map((m) => m[1]);
-  if (defIds.length !== 26 || defIds.some((id) => !uniq.has(id))
+  if (defIds.length !== 27 || defIds.some((id) => !uniq.has(id))
     || defIds[0] !== "projected_finish" || defIds[1] !== "my_draft"
     || defIds[2] !== "manager_archetypes" || defIds[3] !== "season_arcs"
     || defIds[4] !== "my_trades"
@@ -44209,27 +44348,28 @@ if (!inline.includes("function dataDashHtml(")
     || defIds.indexOf("day_traded") < 0
     || defIds.indexOf("ass_denominator") < 0
     || defIds.indexOf("trade_firsts") < 0
+    || defIds.indexOf("playoff_odds") < 0
     || defIds.indexOf("firsts_held") >= 0) {
-    throw new Error("DATA_DASH_DEFAULT must be the 26 door tiles without Who has firsts");
+    throw new Error("DATA_DASH_DEFAULT must be the 27 door tiles without Who has firsts");
   }
   const doorStart = inline.indexOf("    const DATA_DOORS = [");
   const doorEnd = inline.indexOf("];", doorStart);
   const doorIds = [...inline.slice(doorStart, doorEnd).matchAll(/"([a-z0-9_]+)"/g)].map((m) => m[1]);
-  if (doorIds.length !== 26 || doorIds.join(",") !== defIds.join(",")) {
-    throw new Error("DATA_DOORS must match the 26 default door tiles");
+  if (doorIds.length !== 27 || doorIds.join(",") !== defIds.join(",")) {
+    throw new Error("DATA_DOORS must match the 27 default door tiles");
   }
   const resStart = inline.indexOf("    const DATA_DASH_RESEARCH = [");
   const resEnd = inline.indexOf("];", resStart);
   const resIds = [...inline.slice(resStart, resEnd).matchAll(/"([a-z0-9_]+)"/g)].map((m) => m[1]);
-  if (resIds.length !== 23 || resIds.some((id) => !uniq.has(id))) {
-    throw new Error("DATA_DASH_RESEARCH must be 23 catalog ids");
+  if (resIds.length !== 24 || resIds.some((id) => !uniq.has(id))) {
+    throw new Error("DATA_DASH_RESEARCH must be 24 catalog ids");
   }
   if (!resIds.includes("draft_board") || !resIds.includes("cornerstone_trades") || !resIds.includes("pipeline")
     || !resIds.includes("closest_games") || !resIds.includes("hardest_schedule")
     || !resIds.includes("ring_leaders") || !resIds.includes("trade_web")
     || !resIds.includes("median_monitor")
-    || !resIds.includes("most_shared") || !resIds.includes("day_traded") || !resIds.includes("ass_denominator") || !resIds.includes("trade_firsts")) {
-    throw new Error("DATA_DASH_RESEARCH must keep draft_board, cornerstone_trades, pipeline, closest_games, hardest_schedule, ring_leaders, trade_web, median_monitor, most_shared, day_traded, ass_denominator, trade_firsts");
+    || !resIds.includes("most_shared") || !resIds.includes("day_traded") || !resIds.includes("ass_denominator") || !resIds.includes("trade_firsts") || !resIds.includes("playoff_odds")) {
+    throw new Error("DATA_DASH_RESEARCH must keep draft_board, cornerstone_trades, pipeline, closest_games, hardest_schedule, ring_leaders, trade_web, median_monitor, most_shared, day_traded, ass_denominator, trade_firsts, playoff_odds");
   }
   const banned = ["best10", "worst10", "bag_total", "realized", "win_now", "investor"];
   if (reportIds.some((id) => banned.includes(id))) {
@@ -44289,6 +44429,9 @@ if (!inline.includes("function dataDashHtml(")
   }
   if (!uniq.has("trade_firsts") || defIds[25] !== "trade_firsts" || doorIds[25] !== "trade_firsts") {
     throw new Error("Trade FIRSTS must be default board tile 26 (League Data door)");
+  }
+  if (!uniq.has("playoff_odds") || defIds[26] !== "playoff_odds" || doorIds[26] !== "playoff_odds") {
+    throw new Error("Playoff odds must be default board tile 27 (League Data door)");
   }
   if (!inline.includes('id: "closest_games"')
     || !inline.includes('lab: "Closest games"')
@@ -44365,6 +44508,18 @@ if (!inline.includes("function dataDashHtml(")
     || !fnSrc("dataDashMigrateMyPicks").includes('src.splice(after + 1, 0, "trade_firsts")')
     || fnSrc("dataDashMigrateMyPicks").includes('src[at] = "trade_firsts"')) {
     throw new Error("Trade FIRSTS door must ship book load, seat picker, and add-only dynasty migrate");
+  }
+  if (!inline.includes('id: "playoff_odds"')
+    || !inline.includes('lab: "Playoff odds"')
+    || !inline.includes("function playoffOddsDetailHtml(")
+    || !inline.includes('data-playoff-odds-open="')
+    || !inline.includes("playoffOddsOpenKey")
+    || !inline.includes('canon === "playoff_odds"')
+    || !inline.includes("mc_p_make")
+    || !inline.includes("mc_p_bye")
+    || !fnSrc("dataDashMigrateMyPicks").includes('src.splice(after + 1, 0, "playoff_odds")')
+    || fnSrc("dataDashMigrateMyPicks").includes('src[at] = "playoff_odds"')) {
+    throw new Error("Playoff odds door must ship make/bye MC fields, expand detail, and add-only dynasty migrate");
   }
   if (!inline.includes('id: "trade_web"')
     || !inline.includes('lab: "Trade web"')
@@ -45368,7 +45523,7 @@ if (!inline.includes('id: "waiver_winners"')
   || !inline.includes('"waiver_winners", "my_draft"')
   || !inline.includes('"waiver_winners", "cornerstone_trades"')
   || !fnSrc("receiptDoorCanon").includes('best_waiver_pickups')
-  || !inline.includes("const DATA_DASH_MAX = 26")) {
+  || !inline.includes("const DATA_DASH_MAX = 27")) {
   throw new Error("Waiver winners must stay on League Data with three top-10 bands");
 }
 if (!inline.includes('id: "cornerstone_trades"')

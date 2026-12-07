@@ -1649,8 +1649,8 @@
       "drafted_by": "Biff34",
       "startup": false,
       "pick_cost": 997,
-      "player_today": 0,
-      "surplus": -997,
+      "player_today": 2698,
+      "surplus": 1701,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5221,8 +5221,8 @@
       "drafted_by": "ztrain123",
       "startup": false,
       "pick_cost": 997,
-      "player_today": 0,
-      "surplus": -997,
+      "player_today": 2698,
+      "surplus": 1701,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6883,15 +6883,33 @@
       "name": "Biff34",
       "used": 30,
       "graded": 29,
-      "surplus": 77026,
-      "per_pick": 2656.0689655172414,
+      "surplus": 79724,
+      "per_pick": 2749.103448275862,
       "best": {
         "player": "Chris Olave",
         "season": "2025",
         "surplus": 6007
       },
       "worst": {
-        "player": "J.K. Dobbins",
+        "player": "Minnesota Vikings",
+        "season": "2026",
+        "surplus": -997
+      }
+    },
+    {
+      "user_id": "1132151320410140672",
+      "name": "ztrain123",
+      "used": 30,
+      "graded": 28,
+      "surplus": 74131,
+      "per_pick": 2647.535714285714,
+      "best": {
+        "player": "Emeka Egbuka",
+        "season": "2025",
+        "surplus": 5462
+      },
+      "worst": {
+        "player": "Los Angeles Chargers",
         "season": "2026",
         "surplus": -997
       }
@@ -6928,24 +6946,6 @@
       },
       "worst": {
         "player": "Philadelphia Eagles",
-        "season": "2026",
-        "surplus": -997
-      }
-    },
-    {
-      "user_id": "1132151320410140672",
-      "name": "ztrain123",
-      "used": 30,
-      "graded": 28,
-      "surplus": 71433,
-      "per_pick": 2551.1785714285716,
-      "best": {
-        "player": "Emeka Egbuka",
-        "season": "2025",
-        "surplus": 5462
-      },
-      "worst": {
-        "player": "Los Angeles Chargers",
         "season": "2026",
         "surplus": -997
       }

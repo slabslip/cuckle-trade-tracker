@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-07",
-  "n": 99,
+  "n": 100,
   "players": {
     "421": {
       "name": "Matthew Stafford",
@@ -123,7 +123,7 @@
     },
     "7021": {
       "name": "Rico Dowdle",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "PIT",
       "pos": "RB"
@@ -204,6 +204,13 @@
       "status": "Active",
       "team": "DET",
       "pos": "WR"
+    },
+    "8150": {
+      "name": "Kyren Williams",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "LAR",
+      "pos": "RB"
     },
     "8154": {
       "name": "Brian Robinson Jr.",

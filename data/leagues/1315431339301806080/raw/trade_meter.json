@@ -41796,6 +41796,1351 @@
     "incomplete": false
   },
   {
+    "transaction_id": "1435710521281114112",
+    "date": "2026-12-07",
+    "season": "2026",
+    "week": 13,
+    "user_ids": [
+      "458715702119886848",
+      "458342725222133760"
+    ],
+    "names": [
+      "KingHenryXXVI",
+      "TrumanCooper"
+    ],
+    "lenses": {
+      "realized": {
+        "sides": {
+          "458715702119886848": {
+            "name": "KingHenryXXVI",
+            "today": 4389,
+            "sent_today": 3695,
+            "today_delta": 694,
+            "t0": 4389,
+            "t0_delta": 694,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "t0_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "Tony Pollard",
+                "kind": "player",
+                "asset_key": "player:5967",
+                "value": 283,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "DeVonta Smith",
+                "kind": "player",
+                "asset_key": "player:7525",
+                "value": 3587,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "Brenton Strange",
+                "kind": "player",
+                "asset_key": "player:9480",
+                "value": 480,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2028 3rd (DarkWingDucks2023)",
+                "kind": "pick",
+                "asset_key": "pick:2028:3:9",
+                "value": 39,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "sent": [
+              {
+                "label": "Harold Fannin Jr.",
+                "kind": "player",
+                "asset_key": "player:12506",
+                "value": 1929,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2029 1st (KingHenryXXVI)",
+                "kind": "pick",
+                "asset_key": "pick:2029:1:5",
+                "value": 1766,
+                "flag": "priced_as_2028",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "t0_legs": [
+              {
+                "label": "Tony Pollard",
+                "kind": "player",
+                "asset_key": "player:5967",
+                "value": 283,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "DeVonta Smith",
+                "kind": "player",
+                "asset_key": "player:7525",
+                "value": 3587,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "Brenton Strange",
+                "kind": "player",
+                "asset_key": "player:9480",
+                "value": 480,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2028 3rd (DarkWingDucks2023)",
+                "kind": "pick",
+                "asset_key": "pick:2028:3:9",
+                "value": 39,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ]
+          },
+          "458342725222133760": {
+            "name": "TrumanCooper",
+            "today": 3695,
+            "sent_today": 4389,
+            "today_delta": -694,
+            "t0": 3695,
+            "t0_delta": -694,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "t0_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "Harold Fannin Jr.",
+                "kind": "player",
+                "asset_key": "player:12506",
+                "value": 1929,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2029 1st (KingHenryXXVI)",
+                "kind": "pick",
+                "asset_key": "pick:2029:1:5",
+                "value": 1766,
+                "flag": "priced_as_2028",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "sent": [
+              {
+                "label": "Tony Pollard",
+                "kind": "player",
+                "asset_key": "player:5967",
+                "value": 283,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "DeVonta Smith",
+                "kind": "player",
+                "asset_key": "player:7525",
+                "value": 3587,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "Brenton Strange",
+                "kind": "player",
+                "asset_key": "player:9480",
+                "value": 480,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2028 3rd (DarkWingDucks2023)",
+                "kind": "pick",
+                "asset_key": "pick:2028:3:9",
+                "value": 39,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "t0_legs": [
+              {
+                "label": "Harold Fannin Jr.",
+                "kind": "player",
+                "asset_key": "player:12506",
+                "value": 1929,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2029 1st (KingHenryXXVI)",
+                "kind": "pick",
+                "asset_key": "pick:2029:1:5",
+                "value": 1766,
+                "flag": "priced_as_2028",
+                "became": null,
+                "drafted_by": null
+              }
+            ]
+          }
+        },
+        "year_ends": [
+          {
+            "as_of": "2026-11-05",
+            "points": {
+              "KingHenryXXVI": 4389,
+              "TrumanCooper": 3695
+            }
+          }
+        ],
+        "t0_priced": true,
+        "incomplete": false
+      },
+      "pick": {
+        "sides": {
+          "458715702119886848": {
+            "name": "KingHenryXXVI",
+            "today": 4389,
+            "sent_today": 3695,
+            "today_delta": 694,
+            "t0": 4389,
+            "t0_delta": 694,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "t0_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "Tony Pollard",
+                "kind": "player",
+                "asset_key": "player:5967",
+                "value": 283,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "DeVonta Smith",
+                "kind": "player",
+                "asset_key": "player:7525",
+                "value": 3587,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "Brenton Strange",
+                "kind": "player",
+                "asset_key": "player:9480",
+                "value": 480,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2028 3rd (DarkWingDucks2023)",
+                "kind": "pick",
+                "asset_key": "pick:2028:3:9",
+                "value": 39,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "sent": [
+              {
+                "label": "Harold Fannin Jr.",
+                "kind": "player",
+                "asset_key": "player:12506",
+                "value": 1929,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2029 1st (KingHenryXXVI)",
+                "kind": "pick",
+                "asset_key": "pick:2029:1:5",
+                "value": 1766,
+                "flag": "priced_as_2028",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "t0_legs": [
+              {
+                "label": "Tony Pollard",
+                "kind": "player",
+                "asset_key": "player:5967",
+                "value": 283,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "DeVonta Smith",
+                "kind": "player",
+                "asset_key": "player:7525",
+                "value": 3587,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "Brenton Strange",
+                "kind": "player",
+                "asset_key": "player:9480",
+                "value": 480,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2028 3rd (DarkWingDucks2023)",
+                "kind": "pick",
+                "asset_key": "pick:2028:3:9",
+                "value": 39,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ]
+          },
+          "458342725222133760": {
+            "name": "TrumanCooper",
+            "today": 3695,
+            "sent_today": 4389,
+            "today_delta": -694,
+            "t0": 3695,
+            "t0_delta": -694,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "t0_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "Harold Fannin Jr.",
+                "kind": "player",
+                "asset_key": "player:12506",
+                "value": 1929,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2029 1st (KingHenryXXVI)",
+                "kind": "pick",
+                "asset_key": "pick:2029:1:5",
+                "value": 1766,
+                "flag": "priced_as_2028",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "sent": [
+              {
+                "label": "Tony Pollard",
+                "kind": "player",
+                "asset_key": "player:5967",
+                "value": 283,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "DeVonta Smith",
+                "kind": "player",
+                "asset_key": "player:7525",
+                "value": 3587,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "Brenton Strange",
+                "kind": "player",
+                "asset_key": "player:9480",
+                "value": 480,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2028 3rd (DarkWingDucks2023)",
+                "kind": "pick",
+                "asset_key": "pick:2028:3:9",
+                "value": 39,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "t0_legs": [
+              {
+                "label": "Harold Fannin Jr.",
+                "kind": "player",
+                "asset_key": "player:12506",
+                "value": 1929,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2029 1st (KingHenryXXVI)",
+                "kind": "pick",
+                "asset_key": "pick:2029:1:5",
+                "value": 1766,
+                "flag": "priced_as_2028",
+                "became": null,
+                "drafted_by": null
+              }
+            ]
+          }
+        },
+        "year_ends": [
+          {
+            "as_of": "2026-11-05",
+            "points": {
+              "KingHenryXXVI": 4389,
+              "TrumanCooper": 3695
+            }
+          }
+        ],
+        "t0_priced": true,
+        "incomplete": false
+      },
+      "even": {
+        "sides": {
+          "458715702119886848": {
+            "name": "KingHenryXXVI",
+            "today": 11963,
+            "sent_today": 9139.599955506117,
+            "today_delta": 2823.400044493883,
+            "t0": 12939,
+            "t0_delta": 3451.8383062920457,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "Tony Pollard",
+                "kind": "player",
+                "asset_key": "player:5967",
+                "value": 2828,
+                "flag": null,
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 2888
+              },
+              {
+                "label": "DeVonta Smith",
+                "kind": "player",
+                "asset_key": "player:7525",
+                "value": 4495,
+                "flag": null,
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 5054
+              },
+              {
+                "label": "Brenton Strange",
+                "kind": "player",
+                "asset_key": "player:9480",
+                "value": 2920,
+                "flag": null,
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 3230
+              },
+              {
+                "label": "2028 3rd (DarkWingDucks2023)",
+                "kind": "pick",
+                "asset_key": "pick:2028:3:9",
+                "value": 1720,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 1767
+              }
+            ],
+            "sent": [
+              {
+                "label": "Harold Fannin Jr.",
+                "kind": "player",
+                "asset_key": "player:12506",
+                "value": 4266,
+                "flag": null,
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 4248
+              },
+              {
+                "label": "2029 1st (KingHenryXXVI)",
+                "kind": "pick",
+                "asset_key": "pick:2029:1:5",
+                "value": 3659,
+                "flag": "priced_as_2028",
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 4168
+              }
+            ],
+            "value_adjust": 0,
+            "value_adjust_sent": 1214.5999555061178,
+            "t0_value_adjust": 0
+          },
+          "458342725222133760": {
+            "name": "TrumanCooper",
+            "today": 9139.599955506117,
+            "sent_today": 11963,
+            "today_delta": -2823.400044493883,
+            "t0": 9487.161693707954,
+            "t0_delta": -3451.8383062920457,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "Harold Fannin Jr.",
+                "kind": "player",
+                "asset_key": "player:12506",
+                "value": 4266,
+                "flag": null,
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 4248
+              },
+              {
+                "label": "2029 1st (KingHenryXXVI)",
+                "kind": "pick",
+                "asset_key": "pick:2029:1:5",
+                "value": 3659,
+                "flag": "priced_as_2028",
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 4168
+              }
+            ],
+            "sent": [
+              {
+                "label": "Tony Pollard",
+                "kind": "player",
+                "asset_key": "player:5967",
+                "value": 2828,
+                "flag": null,
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 2888
+              },
+              {
+                "label": "DeVonta Smith",
+                "kind": "player",
+                "asset_key": "player:7525",
+                "value": 4495,
+                "flag": null,
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 5054
+              },
+              {
+                "label": "Brenton Strange",
+                "kind": "player",
+                "asset_key": "player:9480",
+                "value": 2920,
+                "flag": null,
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 3230
+              },
+              {
+                "label": "2028 3rd (DarkWingDucks2023)",
+                "kind": "pick",
+                "asset_key": "pick:2028:3:9",
+                "value": 1720,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 1767
+              }
+            ],
+            "value_adjust": 1214.5999555061178,
+            "value_adjust_sent": 0,
+            "t0_value_adjust": 1071.1616937079539
+          }
+        },
+        "year_ends": [
+          {
+            "as_of": "2026-11-05",
+            "points": {
+              "KingHenryXXVI": 12939,
+              "TrumanCooper": 8416
+            }
+          }
+        ],
+        "incomplete": false
+      },
+      "windows": {
+        "t0": {
+          "sides": {
+            "458715702119886848": {
+              "name": "KingHenryXXVI",
+              "today": 12939,
+              "sent_today": 9487.161693707954,
+              "today_delta": 3451.8383062920457,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Tony Pollard",
+                  "kind": "player",
+                  "asset_key": "player:5967",
+                  "value": 2888,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "DeVonta Smith",
+                  "kind": "player",
+                  "asset_key": "player:7525",
+                  "value": 5054,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Brenton Strange",
+                  "kind": "player",
+                  "asset_key": "player:9480",
+                  "value": 3230,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 3rd (DarkWingDucks2023)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:3:9",
+                  "value": 1767,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Harold Fannin Jr.",
+                  "kind": "player",
+                  "asset_key": "player:12506",
+                  "value": 4248,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2029 1st (KingHenryXXVI)",
+                  "kind": "pick",
+                  "asset_key": "pick:2029:1:5",
+                  "value": 4168,
+                  "flag": "priced_as_2028",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 1071.1616937079539
+            },
+            "458342725222133760": {
+              "name": "TrumanCooper",
+              "today": 9487.161693707954,
+              "sent_today": 12939,
+              "today_delta": -3451.8383062920457,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Harold Fannin Jr.",
+                  "kind": "player",
+                  "asset_key": "player:12506",
+                  "value": 4248,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2029 1st (KingHenryXXVI)",
+                  "kind": "pick",
+                  "asset_key": "pick:2029:1:5",
+                  "value": 4168,
+                  "flag": "priced_as_2028",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Tony Pollard",
+                  "kind": "player",
+                  "asset_key": "player:5967",
+                  "value": 2888,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "DeVonta Smith",
+                  "kind": "player",
+                  "asset_key": "player:7525",
+                  "value": 5054,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Brenton Strange",
+                  "kind": "player",
+                  "asset_key": "player:9480",
+                  "value": 3230,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 3rd (DarkWingDucks2023)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:3:9",
+                  "value": 1767,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 1071.1616937079539,
+              "value_adjust_sent": 0
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        },
+        "y1": {
+          "sides": {
+            "458715702119886848": {
+              "name": "KingHenryXXVI",
+              "today": 12939,
+              "sent_today": 9487.161693707954,
+              "today_delta": 3451.8383062920457,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Tony Pollard",
+                  "kind": "player",
+                  "asset_key": "player:5967",
+                  "value": 2888,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "DeVonta Smith",
+                  "kind": "player",
+                  "asset_key": "player:7525",
+                  "value": 5054,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Brenton Strange",
+                  "kind": "player",
+                  "asset_key": "player:9480",
+                  "value": 3230,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 3rd (DarkWingDucks2023)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:3:9",
+                  "value": 1767,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Harold Fannin Jr.",
+                  "kind": "player",
+                  "asset_key": "player:12506",
+                  "value": 4248,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2029 1st (KingHenryXXVI)",
+                  "kind": "pick",
+                  "asset_key": "pick:2029:1:5",
+                  "value": 4168,
+                  "flag": "priced_as_2028",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 1071.1616937079539
+            },
+            "458342725222133760": {
+              "name": "TrumanCooper",
+              "today": 9487.161693707954,
+              "sent_today": 12939,
+              "today_delta": -3451.8383062920457,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Harold Fannin Jr.",
+                  "kind": "player",
+                  "asset_key": "player:12506",
+                  "value": 4248,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2029 1st (KingHenryXXVI)",
+                  "kind": "pick",
+                  "asset_key": "pick:2029:1:5",
+                  "value": 4168,
+                  "flag": "priced_as_2028",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Tony Pollard",
+                  "kind": "player",
+                  "asset_key": "player:5967",
+                  "value": 2888,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "DeVonta Smith",
+                  "kind": "player",
+                  "asset_key": "player:7525",
+                  "value": 5054,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Brenton Strange",
+                  "kind": "player",
+                  "asset_key": "player:9480",
+                  "value": 3230,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 3rd (DarkWingDucks2023)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:3:9",
+                  "value": 1767,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 1071.1616937079539,
+              "value_adjust_sent": 0
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        },
+        "y2": {
+          "sides": {
+            "458715702119886848": {
+              "name": "KingHenryXXVI",
+              "today": 12939,
+              "sent_today": 9487.161693707954,
+              "today_delta": 3451.8383062920457,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Tony Pollard",
+                  "kind": "player",
+                  "asset_key": "player:5967",
+                  "value": 2888,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "DeVonta Smith",
+                  "kind": "player",
+                  "asset_key": "player:7525",
+                  "value": 5054,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Brenton Strange",
+                  "kind": "player",
+                  "asset_key": "player:9480",
+                  "value": 3230,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 3rd (DarkWingDucks2023)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:3:9",
+                  "value": 1767,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Harold Fannin Jr.",
+                  "kind": "player",
+                  "asset_key": "player:12506",
+                  "value": 4248,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2029 1st (KingHenryXXVI)",
+                  "kind": "pick",
+                  "asset_key": "pick:2029:1:5",
+                  "value": 4168,
+                  "flag": "priced_as_2028",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 1071.1616937079539
+            },
+            "458342725222133760": {
+              "name": "TrumanCooper",
+              "today": 9487.161693707954,
+              "sent_today": 12939,
+              "today_delta": -3451.8383062920457,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Harold Fannin Jr.",
+                  "kind": "player",
+                  "asset_key": "player:12506",
+                  "value": 4248,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2029 1st (KingHenryXXVI)",
+                  "kind": "pick",
+                  "asset_key": "pick:2029:1:5",
+                  "value": 4168,
+                  "flag": "priced_as_2028",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Tony Pollard",
+                  "kind": "player",
+                  "asset_key": "player:5967",
+                  "value": 2888,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "DeVonta Smith",
+                  "kind": "player",
+                  "asset_key": "player:7525",
+                  "value": 5054,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Brenton Strange",
+                  "kind": "player",
+                  "asset_key": "player:9480",
+                  "value": 3230,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 3rd (DarkWingDucks2023)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:3:9",
+                  "value": 1767,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 1071.1616937079539,
+              "value_adjust_sent": 0
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        },
+        "y3": {
+          "sides": {
+            "458715702119886848": {
+              "name": "KingHenryXXVI",
+              "today": 12939,
+              "sent_today": 9487.161693707954,
+              "today_delta": 3451.8383062920457,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Tony Pollard",
+                  "kind": "player",
+                  "asset_key": "player:5967",
+                  "value": 2888,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "DeVonta Smith",
+                  "kind": "player",
+                  "asset_key": "player:7525",
+                  "value": 5054,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Brenton Strange",
+                  "kind": "player",
+                  "asset_key": "player:9480",
+                  "value": 3230,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 3rd (DarkWingDucks2023)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:3:9",
+                  "value": 1767,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Harold Fannin Jr.",
+                  "kind": "player",
+                  "asset_key": "player:12506",
+                  "value": 4248,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2029 1st (KingHenryXXVI)",
+                  "kind": "pick",
+                  "asset_key": "pick:2029:1:5",
+                  "value": 4168,
+                  "flag": "priced_as_2028",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 1071.1616937079539
+            },
+            "458342725222133760": {
+              "name": "TrumanCooper",
+              "today": 9487.161693707954,
+              "sent_today": 12939,
+              "today_delta": -3451.8383062920457,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Harold Fannin Jr.",
+                  "kind": "player",
+                  "asset_key": "player:12506",
+                  "value": 4248,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2029 1st (KingHenryXXVI)",
+                  "kind": "pick",
+                  "asset_key": "pick:2029:1:5",
+                  "value": 4168,
+                  "flag": "priced_as_2028",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Tony Pollard",
+                  "kind": "player",
+                  "asset_key": "player:5967",
+                  "value": 2888,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "DeVonta Smith",
+                  "kind": "player",
+                  "asset_key": "player:7525",
+                  "value": 5054,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Brenton Strange",
+                  "kind": "player",
+                  "asset_key": "player:9480",
+                  "value": 3230,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 3rd (DarkWingDucks2023)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:3:9",
+                  "value": 1767,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 1071.1616937079539,
+              "value_adjust_sent": 0
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        },
+        "all": {
+          "sides": {
+            "458715702119886848": {
+              "name": "KingHenryXXVI",
+              "today": 12939,
+              "sent_today": 9487.161693707954,
+              "today_delta": 3451.8383062920457,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Tony Pollard",
+                  "kind": "player",
+                  "asset_key": "player:5967",
+                  "value": 2888,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "DeVonta Smith",
+                  "kind": "player",
+                  "asset_key": "player:7525",
+                  "value": 5054,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Brenton Strange",
+                  "kind": "player",
+                  "asset_key": "player:9480",
+                  "value": 3230,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 3rd (DarkWingDucks2023)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:3:9",
+                  "value": 1767,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Harold Fannin Jr.",
+                  "kind": "player",
+                  "asset_key": "player:12506",
+                  "value": 4248,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2029 1st (KingHenryXXVI)",
+                  "kind": "pick",
+                  "asset_key": "pick:2029:1:5",
+                  "value": 4168,
+                  "flag": "priced_as_2028",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 1071.1616937079539
+            },
+            "458342725222133760": {
+              "name": "TrumanCooper",
+              "today": 9487.161693707954,
+              "sent_today": 12939,
+              "today_delta": -3451.8383062920457,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Harold Fannin Jr.",
+                  "kind": "player",
+                  "asset_key": "player:12506",
+                  "value": 4248,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2029 1st (KingHenryXXVI)",
+                  "kind": "pick",
+                  "asset_key": "pick:2029:1:5",
+                  "value": 4168,
+                  "flag": "priced_as_2028",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Tony Pollard",
+                  "kind": "player",
+                  "asset_key": "player:5967",
+                  "value": 2888,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "DeVonta Smith",
+                  "kind": "player",
+                  "asset_key": "player:7525",
+                  "value": 5054,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Brenton Strange",
+                  "kind": "player",
+                  "asset_key": "player:9480",
+                  "value": 3230,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 3rd (DarkWingDucks2023)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:3:9",
+                  "value": 1767,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 1071.1616937079539,
+              "value_adjust_sent": 0
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        }
+      }
+    },
+    "incomplete": false
+  },
+  {
     "transaction_id": "1270932897498419200",
     "date": "2025-09-09",
     "season": "2025",

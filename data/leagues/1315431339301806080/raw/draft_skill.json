@@ -5088,8 +5088,8 @@
       "drafted_by": "bigjberg",
       "startup": false,
       "pick_cost": 2076,
-      "player_today": 0,
-      "surplus": -2076,
+      "player_today": 359,
+      "surplus": -1717,
       "flag": null
     },
     {
@@ -10583,8 +10583,8 @@
       "name": "bigjberg",
       "used": 25,
       "graded": 25,
-      "surplus": -23599,
-      "per_pick": -943.96,
+      "surplus": -23240,
+      "per_pick": -929.6,
       "best": {
         "player": "Jaxson Dart",
         "season": "2025",

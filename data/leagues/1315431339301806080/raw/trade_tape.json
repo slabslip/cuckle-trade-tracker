@@ -9016,5 +9016,37 @@
         "out": []
       }
     }
+  },
+  {
+    "date": "2026-12-07",
+    "season": "2026",
+    "week": 13,
+    "transaction_id": "1435710521281114112",
+    "sides": {
+      "KingHenryXXVI": {
+        "in": [
+          "Tony Pollard",
+          "DeVonta Smith",
+          "Brenton Strange",
+          "2028 R3 (orig roster 9)"
+        ],
+        "out": [
+          "Harold Fannin Jr.",
+          "2029 R1 (orig roster 5)"
+        ]
+      },
+      "TrumanCooper": {
+        "in": [
+          "Harold Fannin Jr.",
+          "2029 R1 (orig roster 5)"
+        ],
+        "out": [
+          "Tony Pollard",
+          "DeVonta Smith",
+          "Brenton Strange",
+          "2028 R3 (orig roster 9)"
+        ]
+      }
+    }
   }
 ]

@@ -5228,7 +5228,7 @@
     let lens = "t0";
     let runLens = "y2";
     let lensPicker = "trade";
-    const DATA_V = "playoffOddsExact20261207120000";
+    const DATA_V = "playoffOddsLive20261207130000";
     /**
      * League home's five lists, in one place. They used to be five accordion packs stacked down
      * the screen, each with its own header and any number of them expanded at once; they are now
@@ -10226,12 +10226,21 @@
         const sims = projectedFinishBook && projectedFinishBook.mc
           && projectedFinishBook.mc.n_sims;
         const week = projectedFinishBook && projectedFinishBook.week;
+        const inFlight = !!(projectedFinishBook && projectedFinishBook.in_flight);
+        const openN = projectedFinishBook && projectedFinishBook.live_open_n;
+        const lockedN = projectedFinishBook && projectedFinishBook.live_locked_n;
         caption = "Exact Monte Carlo odds to make the top six and to seed a first-round bye (places 1–2)."
           + " Percents keep two decimals (0.50% stays 0.50%) — never rounded to whole numbers."
           + " Same paths as Expected finish"
           + (sims ? (" · " + sims + " sims") : "")
-          + (week != null ? (" · after week " + week) : "")
-          + ". Big number is make %. Subline shows miss % when it isn’t zero. Tap a seat for path counts.";
+          + (week != null ? (" · week " + week) : "")
+          + (inFlight
+            ? (" · in flight · "
+              + (lockedN != null ? lockedN + " locked" : "locked")
+              + (openN != null ? (" · " + openN + " live with yet-to-play") : " · live residual"))
+            : "")
+          + ". Mid-week games use the score as it stands plus remaining starter projections."
+          + " Big number is make %. Subline shows miss % when it isn’t zero. Tap a seat for path counts.";
       }
       else if (id === "median_monitor") {
         const wk = medianMonitorBook && Array.isArray(medianMonitorBook.weeks)

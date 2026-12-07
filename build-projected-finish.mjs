@@ -32,6 +32,10 @@ import {
   DEFAULT_MC_SIMS,
   attachMonteCarloToBook,
 } from "./lib/projected-finish-mc.mjs";
+import {
+  applyInFlightWeekResults,
+  buildLivePairStates,
+} from "./lib/live-matchup-progress.mjs";
 import { optimalProjectedLineup } from "./lib/best-ball-lineup.mjs";
 import { resolveTrumanFourOfSix } from "./lib/finish-scenario.mjs";
 
@@ -244,60 +248,37 @@ function matchupsHavePoints(matchups) {
   return (matchups || []).some((m) => Number(m && m.points) > 0);
 }
 
-/**
- * Fold live matchup points into roster W/L + PF/PA when banking an in-flight
- * NFL week (same path as scripts/review-projected-finish-week.mjs).
- */
-function applyWeekResults(rosters, matchups) {
-  const byRid = Object.fromEntries(
-    (rosters || []).map((r) => [Number(r.roster_id), structuredClone(r)]),
-  );
-  const byM = new Map();
-  for (const row of matchups || []) {
-    if (row.matchup_id == null) continue;
-    if (!byM.has(row.matchup_id)) byM.set(row.matchup_id, []);
-    byM.get(row.matchup_id).push(row);
+async function loadWeekStatsByPid(season, week) {
+  const url = `https://api.sleeper.app/stats/nfl/${season}/${week}?season_type=regular`;
+  const rows = await fetch(url).then((r) => (r.ok ? r.json() : []));
+  const by = Object.create(null);
+  for (const row of rows || []) {
+    if (row && row.player_id != null) by[String(row.player_id)] = row;
   }
-  const livePtsByRid = Object.create(null);
-  for (const [, group] of byM) {
-    if (group.length < 2) continue;
-    const a = group[0];
-    const b = group[1];
-    const ap = Number(a.points) || 0;
-    const bp = Number(b.points) || 0;
-    livePtsByRid[Number(a.roster_id)] = ap;
-    livePtsByRid[Number(b.roster_id)] = bp;
-    const A = byRid[Number(a.roster_id)];
-    const B = byRid[Number(b.roster_id)];
-    if (!A || !B) continue;
-    const as = A.settings || (A.settings = {});
-    const bs = B.settings || (B.settings = {});
-    const aBase = fptsOf(as);
-    const bBase = fptsOf(bs);
-    const aPf = Math.round((aBase.pf + ap) * 100) / 100;
-    const bPf = Math.round((bBase.pf + bp) * 100) / 100;
-    const aPa = Math.round((aBase.pa + bp) * 100) / 100;
-    const bPa = Math.round((bBase.pa + ap) * 100) / 100;
-    as.fpts = Math.floor(aPf);
-    as.fpts_decimal = Math.round((aPf - Math.floor(aPf)) * 100);
-    as.fpts_against = Math.floor(aPa);
-    as.fpts_against_decimal = Math.round((aPa - Math.floor(aPa)) * 100);
-    bs.fpts = Math.floor(bPf);
-    bs.fpts_decimal = Math.round((bPf - Math.floor(bPf)) * 100);
-    bs.fpts_against = Math.floor(bPa);
-    bs.fpts_against_decimal = Math.round((bPa - Math.floor(bPa)) * 100);
-    if (ap > bp) {
-      as.wins = (as.wins || 0) + 1;
-      bs.losses = (bs.losses || 0) + 1;
-    } else if (bp > ap) {
-      bs.wins = (bs.wins || 0) + 1;
-      as.losses = (as.losses || 0) + 1;
-    } else {
-      as.ties = (as.ties || 0) + 1;
-      bs.ties = (bs.ties || 0) + 1;
-    }
+  return by;
+}
+
+async function loadWeekProjByPid(season, week, ptsKey) {
+  const positions = ["QB", "RB", "WR", "TE", "K", "DEF"];
+  const qs = positions.map((p) => "position[]=" + p).join("&");
+  const url = `https://api.sleeper.app/projections/nfl/${season}/${week}`
+    + `?season_type=regular&${qs}`;
+  const rows = await fetch(url).then((r) => (r.ok ? r.json() : []));
+  const by = Object.create(null);
+  for (const p of rows || []) {
+    if (!p || p.player_id == null) continue;
+    const st = p.stats || {};
+    by[String(p.player_id)] = Number(
+      st[ptsKey] || st.pts_ppr || st.pts_half_ppr || st.pts_std || 0,
+    );
   }
-  return { rosters: Object.values(byRid), livePtsByRid };
+  return by;
+}
+
+function pairKey(week, a, b) {
+  const lo = Math.min(Number(a), Number(b));
+  const hi = Math.max(Number(a), Number(b));
+  return `${Number(week) || ""}|${lo}|${hi}`;
 }
 
 async function main() {
@@ -326,13 +307,15 @@ async function main() {
   const teams = Number(live.total_rosters) || Number(settings.num_teams) || 10;
   const season = Number(live.season) || live.season;
 
-  // Bank the in-flight NFL week when matchups already have points — same as
-  // the weekly review loop. Nightly used to rebuild from last_scored_leg only
-  // and wipe a mid-week W7 race-intent board back to W6 (Truman #10 regression).
+  // In-flight NFL week: lock finished games, keep live games in the MC with
+  // current points + yet-to-play projection residual (do not pretend the whole
+  // slate is final just because some matchups have points).
   const state = await sleeperGet("/state/nfl");
   const nflWeek = Number(state && state.week) || 0;
   let bankWeek = Math.max(lastOfficial, nflWeek > 0 ? nflWeek : lastOfficial);
   let liveMatchups = null;
+  let livePairStates = [];
+  let livePairsForMc = [];
   if (bankWeek > lastOfficial) {
     liveMatchups = await sleeperGet(`/league/${leagueId}/matchups/${bankWeek}`);
     if (!matchupsHavePoints(liveMatchups)) bankWeek = lastOfficial;
@@ -345,21 +328,58 @@ async function main() {
 
   let rosters = rosters0 || [];
   let livePtsByRid = null;
+  const ptsKey = ptsKeyFromLeague(live);
   if (bankWeek > lastOfficial && liveMatchups) {
-    const applied = applyWeekResults(rosters0, liveMatchups);
+    const [statsByPid, projByPid] = await Promise.all([
+      loadWeekStatsByPid(season, bankWeek),
+      loadWeekProjByPid(season, bankWeek, ptsKey),
+    ]);
+    livePairStates = buildLivePairStates(
+      liveMatchups,
+      statsByPid,
+      projByPid,
+      bankWeek,
+    );
+    livePairsForMc = livePairStates.filter((s) => !s.locked);
+    const applied = applyInFlightWeekResults(
+      rosters0,
+      liveMatchups,
+      livePairStates,
+    );
     rosters = applied.rosters;
     livePtsByRid = applied.livePtsByRid;
   }
 
-  const [rem, formByRoster] = await Promise.all([
-    remainingPairs(leagueId, bankWeek, playoffStart),
+  // Remaining slate starts after last official week. Locked in-flight games are
+  // already folded into W/L; unlocked ones stay here with livePairsForMc.
+  const remBaseWeek = bankWeek > lastOfficial ? lastOfficial : bankWeek;
+  const [remRaw, formByRoster] = await Promise.all([
+    remainingPairs(leagueId, remBaseWeek, playoffStart),
     scoredFormByRoster(
       leagueId,
       season,
       bankWeek,
-      ptsKeyFromLeague(live),
+      ptsKey,
     ),
   ]);
+  const lockedKeys = new Set(
+    livePairStates.filter((s) => s.locked).map((s) => pairKey(s.week, s.a, s.b)),
+  );
+  const rem = {
+    pairs: (remRaw.pairs || []).filter((p) => {
+      const w = p.length >= 3 ? Number(p[2]) : null;
+      if (w !== bankWeek || bankWeek <= lastOfficial) return true;
+      return !lockedKeys.has(pairKey(w, p[0], p[1]));
+    }),
+    weeks: [],
+  };
+  {
+    const weekSet = new Set();
+    for (const p of rem.pairs) {
+      if (p.length >= 3 && Number(p[2])) weekSet.add(Number(p[2]));
+    }
+    rem.weeks = [...weekSet].sort((a, b) => a - b);
+  }
 
   const ownerByRoster = {};
   for (const r of rosters || []) {
@@ -502,10 +522,11 @@ async function main() {
     }
   }
 
-  if (bankWeek >= 1 && rem.pairs.length) {
+  if (bankWeek >= 1 && (rem.pairs.length || livePairsForMc.length)) {
     attachMonteCarloToBook(book, {
       seats: mcSeats,
       remainingPairs: rem.pairs,
+      livePairs: livePairsForMc,
       week: bankWeek,
       playoffWeekStart: playoffStart,
       nSims: DEFAULT_MC_SIMS,
@@ -516,14 +537,37 @@ async function main() {
   book.as_of = today;
   book.league_id = String(leagueId);
   book.status = live.status || "in_season";
+  book.official_week = lastOfficial;
   book.remaining_weeks = rem.weeks;
   book.remaining_week_count = rem.weeks.length;
   book.remaining_games = rem.pairs.length;
   if (bankWeek > lastOfficial) {
-    book.note = `W${bankWeek} banked from live Sleeper matchup points`
-      + ` + race intent v6 (official last_scored_leg=${lastOfficial}).`
-      + " Remaining weeks blend best projected lineups (OUT/IR → bench).";
+    const liveN = livePairsForMc.length;
+    const lockedN = livePairStates.length - liveN;
+    book.in_flight = true;
+    book.live_pairs = livePairsForMc.map((s) => ({
+      a: s.a,
+      b: s.b,
+      week: s.week,
+      live_a: s.live_a,
+      live_b: s.live_b,
+      rem_mu_a: s.rem_mu_a,
+      rem_mu_b: s.rem_mu_b,
+      locked: false,
+    }));
+    book.live_locked_n = lockedN;
+    book.live_open_n = liveN;
+    book.note = `W${bankWeek} in flight (official last_scored_leg=${lastOfficial}): `
+      + `${lockedN} matchup${lockedN === 1 ? "" : "s"} locked from live points, `
+      + `${liveN} still open with current score + yet-to-play projection residual.`
+      + " Race intent v6. Remaining weeks blend best projected lineups (OUT/IR → bench).";
+    if (book.mc && typeof book.mc === "object") {
+      book.mc.in_flight = true;
+      book.mc.live_open_n = liveN;
+      book.mc.live_locked_n = lockedN;
+    }
   } else {
+    book.in_flight = false;
     book.note = (book.note ? book.note + " " : "")
       + `Official through W${bankWeek}.`
       + " Remaining weeks blend best projected lineups (OUT/IR → bench).";
@@ -553,7 +597,9 @@ async function main() {
     "projected-finish",
     book.season,
     "w" + book.week,
-    bankWeek > lastOfficial ? `(banked; official ${lastOfficial})` : "",
+    bankWeek > lastOfficial
+      ? `(in-flight; official ${lastOfficial}; locked ${book.live_locked_n || 0}; open ${book.live_open_n || 0})`
+      : "",
     book.seats.length + " seats",
     rem.weeks.length + " weeks left",
     "mc",

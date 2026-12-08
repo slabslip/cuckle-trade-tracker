@@ -26,13 +26,16 @@ for (const need of [
 for (const ban of [
   "Tap a row for scorecard, week leans, both brackets",
   "Schedule scale: Cupcake",
-  "Rest of regular season</p>",
 ]) {
   if (page.includes(ban)) fail("stale expand copy still present: " + ban);
 }
-// Share text must stay short.
-const share = (gen.match(/function projectedFinishShareText\\([\\s\\S]*?^    \\}/m) || [])[0] || "";
-if (share.includes("Cupcake") || share.includes("Toilet:")) {
+const shareStart = gen.indexOf("function projectedFinishShareText(");
+const shareEnd = gen.indexOf("\n    function ", shareStart + 10);
+const share = shareStart >= 0 ? gen.slice(shareStart, shareEnd > 0 ? shareEnd : shareStart + 1200) : "";
+if (!share || share.includes("Cupcake") || share.includes("Toilet:")) {
   fail("share text still dumps the old long digest");
+}
+if (!share.includes("Finish  ") || !share.includes("Title   ")) {
+  fail("share text must keep finish/range/odds lines");
 }
 console.log(JSON.stringify({ ok: true, card: "finish+range+make/bye/title" }, null, 2));

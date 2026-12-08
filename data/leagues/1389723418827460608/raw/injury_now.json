@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-07",
-  "n": 30,
+  "as_of": "2026-12-08",
+  "n": 32,
   "players": {
     "1479": {
       "name": "Keenan Allen",
@@ -100,11 +100,25 @@
       "team": "LAR",
       "pos": "WR"
     },
+    "9501": {
+      "name": "DeMario Douglas",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "NE",
+      "pos": "WR"
+    },
     "9502": {
       "name": "Tank Dell",
       "injury_status": "Questionable",
       "status": "Active",
       "team": "HOU",
+      "pos": "WR"
+    },
+    "9756": {
+      "name": "Jordan Addison",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "MIN",
       "pos": "WR"
     },
     "11559": {

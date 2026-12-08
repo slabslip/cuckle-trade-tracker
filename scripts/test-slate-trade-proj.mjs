@@ -82,10 +82,15 @@ if (Array.isArray(book.pair_projections) && book.pair_projections.length) {
   if (h2h) {
     const tMu = Number(h2h.a) === 7 ? h2h.mu_a : h2h.mu_b;
     const cMu = Number(h2h.a) === 3 ? h2h.mu_a : h2h.mu_b;
-    if (!(tMu > cMu + 20)) {
-      fail(`live Truman vs Chief slate gap too small: ${tMu} vs ${cMu}`);
+    // Coleman stays on Truman — he should still be favored even after Chief
+    // fills ghost starter holes. Gap size moves with lineups.
+    if (!(tMu > cMu)) {
+      fail(`live Truman should still lead Chief slate: ${tMu} vs ${cMu}`);
     }
   }
+  const seat = (book.seats || []).find((s) => s.name === "TrumanCooper");
+  if (seat && seat.mc_p_champ == null) fail("Expected finish seats need mc_p_champ");
+  if (seat && seat.mc_champ_n == null) fail("Expected finish seats need mc_champ_n");
 }
 
 console.log(JSON.stringify({

@@ -35,6 +35,7 @@ import {
 import {
   applyInFlightWeekResults,
   buildLivePairStates,
+  buildSlatePairProjections,
 } from "./lib/live-matchup-progress.mjs";
 import { optimalProjectedLineup } from "./lib/best-ball-lineup.mjs";
 import { resolveTrumanFourOfSix } from "./lib/finish-scenario.mjs";
@@ -468,11 +469,25 @@ async function main() {
   const projMuByRoster = await futureOptProjMuByRoster({
     season,
     weeks: rem.weeks,
-    ptsKey: ptsKeyFromLeague(live),
+    ptsKey,
     rosters,
     rosterPositions: live.roster_positions || [],
     players,
   });
+
+  // Upcoming H2H slate means from set starters still owned (post-trade ghosts → 0).
+  const pairProjections = [];
+  for (const w of rem.weeks || []) {
+    try {
+      const [rows, projBy] = await Promise.all([
+        sleeperGet(`/league/${leagueId}/matchups/${w}`),
+        fetchWeekProjections(season, w, ptsKey),
+      ]);
+      pairProjections.push(...buildSlatePairProjections(rows, rosters, projBy, w));
+    } catch {
+      // Keep season-mu fallback for that week.
+    }
+  }
 
   const mcSeats = Object.create(null);
   for (const r of rosters || []) {
@@ -527,6 +542,7 @@ async function main() {
       seats: mcSeats,
       remainingPairs: rem.pairs,
       livePairs: livePairsForMc,
+      pairProjections,
       week: bankWeek,
       playoffWeekStart: playoffStart,
       nSims: DEFAULT_MC_SIMS,
@@ -570,7 +586,24 @@ async function main() {
     book.in_flight = false;
     book.note = (book.note ? book.note + " " : "")
       + `Official through W${bankWeek}.`
-      + " Remaining weeks blend best projected lineups (OUT/IR → bench).";
+      + " Remaining weeks use set-lineup projections (owned starters only;"
+      + " traded-away ghost slots = 0) and blend best projected lineups (OUT/IR → bench).";
+  }
+  if (pairProjections.length) {
+    book.pair_projections = pairProjections.map((p) => ({
+      a: p.a,
+      b: p.b,
+      week: p.week,
+      mu_a: p.mu_a,
+      mu_b: p.mu_b,
+      holes_a: p.holes_a,
+      holes_b: p.holes_b,
+      source: p.source,
+    }));
+    if (book.mc && typeof book.mc === "object") {
+      book.mc.pair_projections_n = pairProjections.length;
+      book.mc.slate_owned_starters = true;
+    }
   }
   if (scenario && scenario.note) {
     book.note = (book.note ? book.note + " " : "") + scenario.note;
@@ -585,6 +618,7 @@ async function main() {
   }
   if (book.rule && typeof book.rule === "object") {
     book.rule.future_lineup = "optimalProjectedLineup blended into MC mu";
+    book.rule.slate_h2h = "set starters still owned (ghost/traded slots zero)";
     if (scenario) book.rule.scenario = scenario.note || scenario.id;
   }
   for (const s of book.seats || []) {

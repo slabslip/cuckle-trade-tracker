@@ -1980,7 +1980,7 @@ const html = `<!DOCTYPE html>
     }
     button.trade-web-pick-row:focus-visible { outline: 2px solid #c8c8d0; outline-offset: 2px; }
 
-    /* Projected finish expandable why + champ + toilet brackets (BB cut). */
+    /* Expected finish seat card — finish + range + odds, screenshot-ready. */
     .pf-why { margin: 0; padding: 0; }
     .pf-why-h {
       margin: 10px 0 4px; font-size: 0.68rem; font-weight: 800;
@@ -1994,29 +1994,69 @@ const html = `<!DOCTYPE html>
     .pf-why p:last-child { margin-bottom: 0; }
     .pf-why-head {
       display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
-      margin: 0 0 8px;
+      margin: 0 0 10px;
     }
     .pf-why-head .pf-why-h { margin: 0; flex: 1 1 auto; }
+    .pf-card {
+      margin: 0; padding: 14px 14px 12px;
+      border: 1px solid var(--line); border-radius: 14px;
+      background: linear-gradient(180deg, #1a1a1e 0%, #121214 100%);
+    }
+    .pf-card-top {
+      display: flex; align-items: flex-start; justify-content: space-between;
+      gap: 10px; margin: 0 0 12px;
+    }
+    .pf-card-name {
+      margin: 0; font-size: 0.95rem; font-weight: 800; color: var(--text);
+      line-height: 1.2; letter-spacing: -0.01em;
+    }
+    .pf-card-rec {
+      margin: 3px 0 0; font-size: 0.78rem; font-weight: 650; color: var(--muted);
+    }
+    .pf-card-finish {
+      flex: 0 0 auto; text-align: right;
+    }
+    .pf-card-finish-num {
+      display: block; font-size: 1.85rem; font-weight: 900; line-height: 1;
+      letter-spacing: -0.03em; color: var(--text);
+      font-variant-numeric: tabular-nums;
+    }
+    .pf-card-finish-lab {
+      display: block; margin-top: 3px;
+      font-size: 0.62rem; font-weight: 800; letter-spacing: 0.08em;
+      text-transform: uppercase; color: var(--dim);
+    }
+    .pf-card-range {
+      margin: 0 0 12px; padding: 8px 10px;
+      border-radius: 10px; background: #0e0e10; border: 1px solid #26262c;
+      font-size: 0.84rem; font-weight: 700; color: var(--text);
+      font-variant-numeric: tabular-nums;
+    }
+    .pf-card-range b { font-weight: 900; }
+    .pf-card-range span { color: var(--muted); font-weight: 650; }
+    .pf-odds {
+      list-style: none; margin: 0; padding: 0;
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px;
+    }
+    .pf-odds li, .pf-scorecard li {
+      margin: 0; padding: 10px 8px;
+      border: 1px solid #26262c; border-radius: 10px; background: #0e0e10;
+      text-align: center;
+    }
+    .pf-odds .pf-tag, .pf-scorecard .pf-tag {
+      display: block; margin: 0 0 4px;
+      font-size: 0.62rem; font-weight: 800; letter-spacing: 0.08em;
+      text-transform: uppercase; color: var(--dim);
+    }
+    .pf-odds .pf-num, .pf-scorecard .pf-num {
+      display: block; font-size: 1.05rem; font-weight: 900;
+      font-variant-numeric: tabular-nums; color: var(--text); line-height: 1.1;
+    }
     .pf-scorecard {
-      list-style: none; margin: 0 0 8px; padding: 0;
-      display: grid; gap: 6px;
+      list-style: none; margin: 0; padding: 0;
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px;
     }
-    .pf-scorecard li {
-      display: grid; grid-template-columns: auto 1fr; gap: 8px 10px;
-      align-items: baseline;
-      padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px;
-      background: #161618; font-size: 0.84rem; font-weight: 650; line-height: 1.35;
-    }
-    .pf-scorecard .pf-tag {
-      font-size: 0.68rem; font-weight: 800; letter-spacing: 0.04em;
-      text-transform: uppercase; color: var(--lh-gold, #e0b44c);
-      white-space: nowrap;
-    }
-    .pf-scorecard .pf-num {
-      font-variant-numeric: tabular-nums; font-weight: 800; color: var(--text);
-    }
-    .pf-scorecard .pf-lab { color: var(--text); }
-    .pf-scorecard .pf-note { grid-column: 2; color: var(--muted); font-size: 0.78rem; }
+    .pf-scorecard .pf-lab, .pf-scorecard .pf-note { display: none; }
     .pf-why .pf-week { color: var(--muted); }
     .pf-why .pf-week b { color: var(--text); font-weight: 750; }
     .pf-why .pf-week .pf-win { color: var(--green); }
@@ -5238,7 +5278,7 @@ const html = `<!DOCTYPE html>
     let lens = "t0";
     let runLens = "y2";
     let lensPicker = "trade";
-    const DATA_V = "efRerunW14v20261208210000";
+    const DATA_V = "efCleanSharev20261208220000";
     /**
      * League home's five lists, in one place. They used to be five accordion packs stacked down
      * the screen, each with its own header and any number of them expanded at once; they are now
@@ -5421,7 +5461,7 @@ const html = `<!DOCTYPE html>
       { id: "my_draft", lab: "Draft picks", desk: "lists", group: "memory", size: "full", why: "Unused 2027+ · who holds yours · early / mid / late from the 2026 window." },
       { id: "league_draft", lab: "League Draft Picks", desk: "lists", group: "memory", size: "full", why: "Pick a seat, then the same used / away / in tape." },
       { id: "season_place", lab: "Manager avg finish", desk: "lists", group: "memory", size: "full", why: "Career average finish. One year still counts. Not this season’s projection." },
-      { id: "projected_finish", lab: "Expected finish", desk: "lists", group: "memory", size: "full", why: "Top 6 champ bracket (1–2 bye; 6v3 / 5v4) + Bottom 4 toilet bowl (10v7, 8v9). Place now is the race; MC paths set projected finish with make / bye / title % on each seat." },
+      { id: "projected_finish", lab: "Expected finish", desk: "lists", group: "memory", size: "full", why: "Projected finish, outcome range, and make / bye / title %. Tap a seat for a clean share card." },
       { id: "season_arcs", lab: "Season arcs", desk: "lists", group: "memory", size: "full", why: "How each seat usually moves from a soft/hot September to final place — tap a row for the full story." },
       { id: "manager_archetypes", lab: "Manager type", desk: "lists", group: "memory", size: "full", why: "One plain label per seat (tank, race favorite, slow burn…) — tap for why it fits and how to deal." },
       { id: "career_avg", lab: "Career average", desk: "lists", group: "who", size: "full", why: "Average finish. Three completed seasons minimum." },
@@ -6035,42 +6075,29 @@ const html = `<!DOCTYPE html>
             || (Number(a.place_now) || 99) - (Number(b.place_now) || 99);
         });
         return seats.map(function (s, i) {
-          const delta = Number(s.delta_place) || 0;
-          const climb = delta > 0 ? ("↑" + delta) : (delta < 0 ? ("↓" + (-delta)) : "flat");
-          const pathBand = (Number.isFinite(Number(s.mc_p10)) && Number.isFinite(Number(s.mc_p90)))
-            ? (" · #" + s.mc_p10 + "–#" + s.mc_p90)
-            : "";
           const seed = Number(s.proj_finish) || (i + 1);
-          const bracket = seed <= playoffN ? "champ" : "toilet";
-          const modeLab = bracket === "toilet" ? "toilet bowl" : "champ bracket";
+          const finishLab = typeof nth === "function" ? nth(s.proj_finish) : String(s.proj_finish);
+          const rangeLab = (Number.isFinite(Number(s.mc_p10)) && Number.isFinite(Number(s.mc_p90)))
+            ? ("#" + s.mc_p10 + "–#" + s.mc_p90)
+            : "—";
           const makeLab = s.mc_p_make != null
-            ? fmtOddsPct(s.mc_p_make, s.mc_make_n, s.mc_n_sims) : null;
+            ? fmtOddsPct(s.mc_p_make, s.mc_make_n, s.mc_n_sims) : "—";
           const byeLab = s.mc_p_bye != null
-            ? fmtOddsPct(s.mc_p_bye, s.mc_bye_n, s.mc_n_sims) : null;
+            ? fmtOddsPct(s.mc_p_bye, s.mc_bye_n, s.mc_n_sims) : "—";
           const titleLab = s.mc_p_champ != null
-            ? fmtOddsPct(s.mc_p_champ, s.mc_champ_n, s.mc_n_sims) : null;
-          const oddsBits = [];
-          if (makeLab) oddsBits.push("make " + makeLab);
-          if (byeLab) oddsBits.push("bye " + byeLab);
-          if (titleLab) oddsBits.push("title " + titleLab);
+            ? fmtOddsPct(s.mc_p_champ, s.mc_champ_n, s.mc_n_sims) : "—";
           return {
             key: String(s.user_id || s.name || i),
             name: s.name,
-            metric: (typeof nth === "function" ? nth(s.proj_finish) : String(s.proj_finish))
-              + " · " + (s.band || "Mid")
-              + pathBand
-              + (delta ? (" · " + climb) : ""),
-            // Collapsed: race + exact MC odds. Path / SoS / weeks / bracket live in expand.
-            sub: "#" + s.place_now + " now · " + (s.record || "")
-              + " · PF " + Math.round(Number(s.pf) || 0)
-              + " · seed " + seed + " · " + modeLab
-              + " · " + climb
-              + (oddsBits.length ? (" · " + oddsBits.join(" · ")) : "")
-              + " · tap for brackets",
+            metric: finishLab,
+            sub: "range " + rangeLab
+              + " · make " + makeLab
+              + " · bye " + byeLab
+              + " · title " + titleLab
+              + " · tap for card",
             rank: s.proj_finish || (i + 1),
             band: seed <= playoffN ? "top" : "bot",
             seat: s,
-            // pickBand only — Early/Mid/Late pick tier (not list top/bot share slice).
             pickBand: String(s.band || "Mid"),
           };
         });
@@ -10185,20 +10212,13 @@ const html = `<!DOCTYPE html>
         }
       }
       else if (id === "projected_finish") {
-        const week = projectedFinishBook && projectedFinishBook.week;
         const left = projectedFinishBook && projectedFinishBook.remaining_week_count;
         const sims = projectedFinishBook && projectedFinishBook.mc
           && projectedFinishBook.mc.n_sims;
-        caption = "Expected finish for "
-          + ((projectedFinishBook && projectedFinishBook.season) || "this")
-          + " — week-scaled race/path/form/trend blended with "
-          + (sims || 2500) + "-sim Monte Carlo paths"
-          + (week != null ? (" (after week " + week + ")") : "")
-          + (left != null ? (" · " + left + " weeks left") : "")
-          + ". Top 6 make the champ bracket (seeds 1–2 bye; 6v3 and 5v4)."
-          + " Bottom 4 play the toilet bowl (10v7, 8v9) so nobody can tank."
-          + " Tap a row for scorecard, week leans, both brackets — then Share this finish."
-          + " Paths show MC mean + p10–p90 band. Share Championship bracket or Toilet bowl.";
+        caption = "Expected finish · make / bye / title %"
+          + (sims ? (" · " + sims + " sims") : "")
+          + (left != null ? (" · " + left + " week" + (left === 1 ? "" : "s") + " left") : "")
+          + ". Tap a seat for a clean share card.";
       }
       else if (id === "season_arcs") {
         caption = "Big number = average spots gained (or lost) from week-4 points rank to final place."
@@ -15569,47 +15589,28 @@ const html = `<!DOCTYPE html>
     }
 
     function projectedFinishShareText(seat) {
-      const dig = projectedFinishDigest(seat);
-      if (!dig) return "";
+      if (!seat) return "";
       const leagueName = (activeLeague && activeLeague.name) || (league && league.name) || "League";
-      const lines = [
+      const finishLab = typeof nth === "function" ? nth(seat.proj_finish) : String(seat.proj_finish);
+      const rangeLab = (Number.isFinite(Number(seat.mc_p10)) && Number.isFinite(Number(seat.mc_p90)))
+        ? ("#" + seat.mc_p10 + "–#" + seat.mc_p90)
+        : "—";
+      const makeLab = seat.mc_p_make != null
+        ? fmtOddsPct(seat.mc_p_make, seat.mc_make_n, seat.mc_n_sims) : "—";
+      const byeLab = seat.mc_p_bye != null
+        ? fmtOddsPct(seat.mc_p_bye, seat.mc_bye_n, seat.mc_n_sims) : "—";
+      const titleLab = seat.mc_p_champ != null
+        ? fmtOddsPct(seat.mc_p_champ, seat.mc_champ_n, seat.mc_n_sims) : "—";
+      return [
         leagueName + " · Expected finish",
-        dig.name + " — " + dig.headline,
+        (seat.name || "Seat") + (seat.record ? (" · " + seat.record) : ""),
         "",
-      ];
-      dig.scores.forEach(function (s) {
-        lines.push("• " + s.tag + ": " + s.num
-          + (s.lab ? (" · " + s.lab) : "")
-          + (s.note ? " — " + s.note : ""));
-      });
-      if (dig.weekSummary) {
-        lines.push("");
-        lines.push(dig.weekSummary + ":");
-        dig.weekLines.forEach(function (w) {
-          lines.push("• " + w.week + " vs " + w.opp + " — "
-            + (w.expectWin ? "W" : "L") + " lean (" + w.pct + "%)");
-        });
-      }
-      if (dig.playoff) {
-        lines.push("");
-        lines.push("Bracket: " + dig.playoff);
-      }
-      if (dig.bracket && dig.bracket.toilet) {
-        const t = dig.bracket.toilet;
-        lines.push("Toilet: 10v7 / 8v9 · 7th "
-          + ((t.seventh && t.seventh.name) || "—")
-          + " · sacko " + ((t.sacko && t.sacko.name) || "—"));
-      }
-      lines.push("");
-      lines.push("Cupcake = easiest SoS · Hellscape = hardest · Path 10/10 = Rocket");
-      if (seat.mc_mean != null) {
-        lines.push("MC paths: mean #" + Number(seat.mc_mean).toFixed(1)
-          + (Number.isFinite(Number(seat.mc_p10)) && Number.isFinite(Number(seat.mc_p90))
-            ? (" · band #" + seat.mc_p10 + "–#" + seat.mc_p90)
-            : "")
-          + (seat.mc_n_sims ? (" · " + seat.mc_n_sims + " sims") : ""));
-      }
-      return lines.join("\\n");
+        "Finish  " + finishLab,
+        "Range   " + rangeLab,
+        "Make    " + makeLab,
+        "Bye     " + byeLab,
+        "Title   " + titleLab,
+      ].join("\\n");
     }
 
     /** Week-by-week expected W/L from remaining matchups (weeks from the book). */
@@ -15976,55 +15977,40 @@ const html = `<!DOCTYPE html>
 
     function projectedFinishDetailHtml(seat) {
       if (!seat) return "";
-      const dig = projectedFinishDigest(seat);
-      if (!dig) return "";
-      const weeks = dig.weekLines || [];
-      const bracket = dig.bracket;
       const who = String(seat.user_id || seat.name || "");
+      const finishLab = typeof nth === "function" ? nth(seat.proj_finish) : String(seat.proj_finish);
+      const rangeLab = (Number.isFinite(Number(seat.mc_p10)) && Number.isFinite(Number(seat.mc_p90)))
+        ? ("#" + seat.mc_p10 + "–#" + seat.mc_p90)
+        : "—";
+      const makeLab = seat.mc_p_make != null
+        ? fmtOddsPct(seat.mc_p_make, seat.mc_make_n, seat.mc_n_sims) : "—";
+      const byeLab = seat.mc_p_bye != null
+        ? fmtOddsPct(seat.mc_p_bye, seat.mc_bye_n, seat.mc_n_sims) : "—";
+      const titleLab = seat.mc_p_champ != null
+        ? fmtOddsPct(seat.mc_p_champ, seat.mc_champ_n, seat.mc_n_sims) : "—";
       let html = '<div class="pf-why">';
       html += '<div class="pf-why-head">'
-        + '<p class="pf-why-h">Scorecard</p>'
+        + '<p class="pf-why-h">Expected finish</p>'
         + '<button type="button" class="chip" data-proj-finish-share="' + esc(who)
         + '" aria-label="Share this expected finish">Share this finish</button>'
         + "</div>";
-      html += "<p>" + esc(dig.headline) + "</p>";
-      html += '<ul class="pf-scorecard">';
-      dig.scores.forEach(function (s) {
-        html += '<li><span class="pf-tag">' + esc(s.tag) + "</span>"
-          + '<span><span class="pf-num">' + esc(s.num) + "</span>"
-          + (s.lab ? (' <span class="pf-lab">' + esc(s.lab) + "</span>") : "")
-          + "</span>"
-          + (s.note ? '<span class="pf-note">' + esc(s.note) + "</span>" : "")
-          + "</li>";
-      });
-      html += "</ul>";
-      html += '<p class="caption">Schedule scale: Cupcake (easiest SoS) → Hellscape (hardest). '
-        + "Path 10/10 = Rocket.</p>";
-      if (weeks.length) {
-        html += '<p class="pf-why-h">Rest of regular season</p>';
-        if (dig.weekSummary) html += "<p>" + esc(dig.weekSummary) + "</p>";
-        weeks.forEach(function (w) {
-          html += '<p class="pf-week"><b>' + esc(w.week) + "</b> vs " + esc(w.opp)
-            + ' — <span class="' + (w.expectWin ? "pf-win" : "pf-loss") + '">'
-            + esc(w.expectWin ? "W lean" : "L lean")
-            + "</span> (" + esc(String(w.pct)) + "%)</p>";
-        });
-      }
-      if (bracket) {
-        html += '<p class="pf-why-h">Championship bracket</p>';
-        html += "<p>" + esc(dig.playoff)
-          + " · Top 6 seeds from this board (1–2 bye; 6v3 and 5v4)"
-          + " · matchup edges from form-adjusted PF/PA"
-          + " (opinion, not a sim).</p>";
-        html += projectedPlayoffBracketBoardHtml(bracket);
-        if (bracket.toilet) {
-          html += '<p class="pf-why-h">Toilet bowl</p>';
-          html += "<p>Bottom 4 play best ball (10v7, 8v9) so nobody can purposely lose"
-            + " — same cut as Best Ball Hype.</p>";
-          html += projectedToiletBracketBoardHtml(bracket.toilet);
-        }
-      }
-      html += "</div>";
+      html += '<div class="pf-card">';
+      html += '<div class="pf-card-top">'
+        + '<div><p class="pf-card-name">' + esc(seat.name || "Seat") + "</p>"
+        + '<p class="pf-card-rec">' + esc(seat.record || "")
+        + (seat.place_now != null ? (" · now #" + seat.place_now) : "")
+        + "</p></div>"
+        + '<div class="pf-card-finish">'
+        + '<span class="pf-card-finish-num">' + esc(finishLab) + "</span>"
+        + '<span class="pf-card-finish-lab">finish</span>'
+        + "</div></div>";
+      html += '<p class="pf-card-range"><span>Range</span> <b>' + esc(rangeLab) + "</b></p>";
+      html += '<ul class="pf-odds pf-scorecard">'
+        + '<li><span class="pf-tag">Make</span><span class="pf-num">' + esc(makeLab) + "</span></li>"
+        + '<li><span class="pf-tag">Bye</span><span class="pf-num">' + esc(byeLab) + "</span></li>"
+        + '<li><span class="pf-tag">Title</span><span class="pf-num">' + esc(titleLab) + "</span></li>"
+        + "</ul>";
+      html += "</div></div>";
       return html;
     }
 
@@ -45746,17 +45732,20 @@ if (!inline.includes("function projectedFinishDetailHtml(")
   || !inline.includes("function projectedFinishMcLine(")
   || !inline.includes("function projectedFinishAdjPyth(")
   || !inline.includes("form-adjusted PF/PA")
-  || !inline.includes('tag: "Form"')
-  || !inline.includes('tag: "Trend"')
-  || !inline.includes('tag: "Paths"')
+  || !inline.includes("pf-card")
+  || !inline.includes("pf-card-finish-num")
+  || !inline.includes("pf-odds")
+  || !inline.includes('pf-tag">Make')
+  || !inline.includes('pf-tag">Bye')
+  || !inline.includes('pf-tag">Title')
+  || !inline.includes("pf-card-range")
   || !inline.includes("pf-brack-board")
   || !inline.includes("pf-brack-toilet")
   || !inline.includes("Championship")
   || !inline.includes("Toilet semis")
   || !inline.includes("10v7")
-  || !inline.includes("Rest of regular season")
   || !inline.includes("pf-scorecard")) {
-  throw new Error("Expected finish expand must ship scorecard digest, Cupcake→Hellscape SoS, form, trend, Paths/MC, share, weeks, champ + toilet brackets");
+  throw new Error("Expected finish expand must ship clean finish/range/odds card + share");
 }
 if (!inline.includes("function seasonArcsDetailHtml(")
   || !inline.includes("function seasonArcsMeaning(")

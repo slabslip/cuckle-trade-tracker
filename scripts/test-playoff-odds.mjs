@@ -66,11 +66,13 @@ if (book.in_flight) {
 }
 const tips = book.seats.find((s) => s.name === "TipsUp");
 if (!tips) fail("TipsUp missing");
-if (book.in_flight) {
-  // Mid-week: Tips should not be falsely clinched while open games remain.
+if (book.in_flight && Number(book.live_open_n) > 0) {
+  // Mid-week with open games: Tips should not be falsely clinched.
   if (!(tips.mc_p_make > 0.5 && tips.mc_p_make < 1)) {
     fail("TipsUp mid-week make should be between 50% and 100%, got " + tips.mc_p_make);
   }
+} else if (tips.mc_p_make !== 1 && !(tips.mc_p_make > 0.5)) {
+  fail("TipsUp make looks broken: " + tips.mc_p_make);
 }
 
 const ranked = book.seats.slice().sort((a, b) => (b.mc_p_make - a.mc_p_make) || (b.mc_p_bye - a.mc_p_bye));
@@ -87,7 +89,7 @@ if (!fs.existsSync(design)) fail("missing " + design);
 console.log(JSON.stringify({
   ok: true,
   lab: "Playoff odds",
-  doors: 27,
+  doors: 28,
   week: book.week,
   sims: book.mc && book.mc.n_sims,
   top: ranked.slice(0, 3).map((s) => ({

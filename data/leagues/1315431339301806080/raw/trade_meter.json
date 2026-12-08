@@ -41796,6 +41796,1515 @@
     "incomplete": false
   },
   {
+    "transaction_id": "1435838174571003904",
+    "date": "2026-12-08",
+    "season": "2026",
+    "week": 13,
+    "user_ids": [
+      "457945712932417536",
+      "458342725222133760"
+    ],
+    "names": [
+      "ChiefGumby",
+      "TrumanCooper"
+    ],
+    "lenses": {
+      "realized": {
+        "sides": {
+          "457945712932417536": {
+            "name": "ChiefGumby",
+            "today": 3717,
+            "sent_today": 827,
+            "today_delta": 2890,
+            "t0": 3717,
+            "t0_delta": 2890,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "t0_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "Braelon Allen",
+                "kind": "player",
+                "asset_key": "player:11576",
+                "value": 184,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "Brevyn Spann-Ford",
+                "kind": "player",
+                "asset_key": "player:11593",
+                "value": 1,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2028 1st (SF69erss)",
+                "kind": "pick",
+                "asset_key": "pick:2028:1:1",
+                "value": 1766,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2029 1st (TrumanCooper)",
+                "kind": "pick",
+                "asset_key": "pick:2029:1:7",
+                "value": 1766,
+                "flag": "priced_as_2028",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "sent": [
+              {
+                "label": "Jonah Coleman",
+                "kind": "player",
+                "asset_key": "player:13345",
+                "value": 532,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2028 3rd (bigjberg)",
+                "kind": "pick",
+                "asset_key": "pick:2028:3:6",
+                "value": 39,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2027 2nd (TrumanCooper)",
+                "kind": "pick",
+                "asset_key": "pick:2027:2:7",
+                "value": 256,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "t0_legs": [
+              {
+                "label": "Braelon Allen",
+                "kind": "player",
+                "asset_key": "player:11576",
+                "value": 184,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "Brevyn Spann-Ford",
+                "kind": "player",
+                "asset_key": "player:11593",
+                "value": 1,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2028 1st (SF69erss)",
+                "kind": "pick",
+                "asset_key": "pick:2028:1:1",
+                "value": 1766,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2029 1st (TrumanCooper)",
+                "kind": "pick",
+                "asset_key": "pick:2029:1:7",
+                "value": 1766,
+                "flag": "priced_as_2028",
+                "became": null,
+                "drafted_by": null
+              }
+            ]
+          },
+          "458342725222133760": {
+            "name": "TrumanCooper",
+            "today": 827,
+            "sent_today": 3717,
+            "today_delta": -2890,
+            "t0": 827,
+            "t0_delta": -2890,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "t0_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "Jonah Coleman",
+                "kind": "player",
+                "asset_key": "player:13345",
+                "value": 532,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2028 3rd (bigjberg)",
+                "kind": "pick",
+                "asset_key": "pick:2028:3:6",
+                "value": 39,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2027 2nd (TrumanCooper)",
+                "kind": "pick",
+                "asset_key": "pick:2027:2:7",
+                "value": 256,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "sent": [
+              {
+                "label": "Braelon Allen",
+                "kind": "player",
+                "asset_key": "player:11576",
+                "value": 184,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "Brevyn Spann-Ford",
+                "kind": "player",
+                "asset_key": "player:11593",
+                "value": 1,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2028 1st (SF69erss)",
+                "kind": "pick",
+                "asset_key": "pick:2028:1:1",
+                "value": 1766,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2029 1st (TrumanCooper)",
+                "kind": "pick",
+                "asset_key": "pick:2029:1:7",
+                "value": 1766,
+                "flag": "priced_as_2028",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "t0_legs": [
+              {
+                "label": "Jonah Coleman",
+                "kind": "player",
+                "asset_key": "player:13345",
+                "value": 532,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2028 3rd (bigjberg)",
+                "kind": "pick",
+                "asset_key": "pick:2028:3:6",
+                "value": 39,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2027 2nd (TrumanCooper)",
+                "kind": "pick",
+                "asset_key": "pick:2027:2:7",
+                "value": 256,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ]
+          }
+        },
+        "year_ends": [
+          {
+            "as_of": "2026-11-05",
+            "points": {
+              "ChiefGumby": 3717,
+              "TrumanCooper": 827
+            }
+          }
+        ],
+        "t0_priced": true,
+        "incomplete": false
+      },
+      "pick": {
+        "sides": {
+          "457945712932417536": {
+            "name": "ChiefGumby",
+            "today": 3717,
+            "sent_today": 827,
+            "today_delta": 2890,
+            "t0": 3717,
+            "t0_delta": 2890,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "t0_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "Braelon Allen",
+                "kind": "player",
+                "asset_key": "player:11576",
+                "value": 184,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "Brevyn Spann-Ford",
+                "kind": "player",
+                "asset_key": "player:11593",
+                "value": 1,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2028 1st (SF69erss)",
+                "kind": "pick",
+                "asset_key": "pick:2028:1:1",
+                "value": 1766,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2029 1st (TrumanCooper)",
+                "kind": "pick",
+                "asset_key": "pick:2029:1:7",
+                "value": 1766,
+                "flag": "priced_as_2028",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "sent": [
+              {
+                "label": "Jonah Coleman",
+                "kind": "player",
+                "asset_key": "player:13345",
+                "value": 532,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2028 3rd (bigjberg)",
+                "kind": "pick",
+                "asset_key": "pick:2028:3:6",
+                "value": 39,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2027 2nd (TrumanCooper)",
+                "kind": "pick",
+                "asset_key": "pick:2027:2:7",
+                "value": 256,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "t0_legs": [
+              {
+                "label": "Braelon Allen",
+                "kind": "player",
+                "asset_key": "player:11576",
+                "value": 184,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "Brevyn Spann-Ford",
+                "kind": "player",
+                "asset_key": "player:11593",
+                "value": 1,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2028 1st (SF69erss)",
+                "kind": "pick",
+                "asset_key": "pick:2028:1:1",
+                "value": 1766,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2029 1st (TrumanCooper)",
+                "kind": "pick",
+                "asset_key": "pick:2029:1:7",
+                "value": 1766,
+                "flag": "priced_as_2028",
+                "became": null,
+                "drafted_by": null
+              }
+            ]
+          },
+          "458342725222133760": {
+            "name": "TrumanCooper",
+            "today": 827,
+            "sent_today": 3717,
+            "today_delta": -2890,
+            "t0": 827,
+            "t0_delta": -2890,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "t0_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "Jonah Coleman",
+                "kind": "player",
+                "asset_key": "player:13345",
+                "value": 532,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2028 3rd (bigjberg)",
+                "kind": "pick",
+                "asset_key": "pick:2028:3:6",
+                "value": 39,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2027 2nd (TrumanCooper)",
+                "kind": "pick",
+                "asset_key": "pick:2027:2:7",
+                "value": 256,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "sent": [
+              {
+                "label": "Braelon Allen",
+                "kind": "player",
+                "asset_key": "player:11576",
+                "value": 184,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "Brevyn Spann-Ford",
+                "kind": "player",
+                "asset_key": "player:11593",
+                "value": 1,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2028 1st (SF69erss)",
+                "kind": "pick",
+                "asset_key": "pick:2028:1:1",
+                "value": 1766,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2029 1st (TrumanCooper)",
+                "kind": "pick",
+                "asset_key": "pick:2029:1:7",
+                "value": 1766,
+                "flag": "priced_as_2028",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "t0_legs": [
+              {
+                "label": "Jonah Coleman",
+                "kind": "player",
+                "asset_key": "player:13345",
+                "value": 532,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2028 3rd (bigjberg)",
+                "kind": "pick",
+                "asset_key": "pick:2028:3:6",
+                "value": 39,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2027 2nd (TrumanCooper)",
+                "kind": "pick",
+                "asset_key": "pick:2027:2:7",
+                "value": 256,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ]
+          }
+        },
+        "year_ends": [
+          {
+            "as_of": "2026-11-05",
+            "points": {
+              "ChiefGumby": 3717,
+              "TrumanCooper": 827
+            }
+          }
+        ],
+        "t0_priced": true,
+        "incomplete": false
+      },
+      "even": {
+        "sides": {
+          "457945712932417536": {
+            "name": "ChiefGumby",
+            "today": 11742,
+            "sent_today": 8802.099223946785,
+            "today_delta": 2939.900776053215,
+            "t0": 11574,
+            "t0_delta": 3293.5603166986566,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "Braelon Allen",
+                "kind": "player",
+                "asset_key": "player:11576",
+                "value": 3169,
+                "flag": null,
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 2618
+              },
+              {
+                "label": "Brevyn Spann-Ford",
+                "kind": "player",
+                "asset_key": "player:11593",
+                "value": 855,
+                "flag": null,
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 620
+              },
+              {
+                "label": "2028 1st (SF69erss)",
+                "kind": "pick",
+                "asset_key": "pick:2028:1:1",
+                "value": 4059,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 4168
+              },
+              {
+                "label": "2029 1st (TrumanCooper)",
+                "kind": "pick",
+                "asset_key": "pick:2029:1:7",
+                "value": 3659,
+                "flag": "priced_as_2028",
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 4168
+              }
+            ],
+            "sent": [
+              {
+                "label": "Jonah Coleman",
+                "kind": "player",
+                "asset_key": "player:13345",
+                "value": 3675,
+                "flag": null,
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 3298
+              },
+              {
+                "label": "2028 3rd (bigjberg)",
+                "kind": "pick",
+                "asset_key": "pick:2028:3:6",
+                "value": 1720,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 1767
+              },
+              {
+                "label": "2027 2nd (TrumanCooper)",
+                "kind": "pick",
+                "asset_key": "pick:2027:2:7",
+                "value": 2908,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 2824
+              }
+            ],
+            "value_adjust": 0,
+            "value_adjust_sent": 499.09922394678495,
+            "t0_value_adjust": 0
+          },
+          "458342725222133760": {
+            "name": "TrumanCooper",
+            "today": 8802.099223946785,
+            "sent_today": 11742,
+            "today_delta": -2939.900776053215,
+            "t0": 8280.439683301343,
+            "t0_delta": -3293.5603166986566,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "Jonah Coleman",
+                "kind": "player",
+                "asset_key": "player:13345",
+                "value": 3675,
+                "flag": null,
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 3298
+              },
+              {
+                "label": "2028 3rd (bigjberg)",
+                "kind": "pick",
+                "asset_key": "pick:2028:3:6",
+                "value": 1720,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 1767
+              },
+              {
+                "label": "2027 2nd (TrumanCooper)",
+                "kind": "pick",
+                "asset_key": "pick:2027:2:7",
+                "value": 2908,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 2824
+              }
+            ],
+            "sent": [
+              {
+                "label": "Braelon Allen",
+                "kind": "player",
+                "asset_key": "player:11576",
+                "value": 3169,
+                "flag": null,
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 2618
+              },
+              {
+                "label": "Brevyn Spann-Ford",
+                "kind": "player",
+                "asset_key": "player:11593",
+                "value": 855,
+                "flag": null,
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 620
+              },
+              {
+                "label": "2028 1st (SF69erss)",
+                "kind": "pick",
+                "asset_key": "pick:2028:1:1",
+                "value": 4059,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 4168
+              },
+              {
+                "label": "2029 1st (TrumanCooper)",
+                "kind": "pick",
+                "asset_key": "pick:2029:1:7",
+                "value": 3659,
+                "flag": "priced_as_2028",
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 4168
+              }
+            ],
+            "value_adjust": 499.09922394678495,
+            "value_adjust_sent": 0,
+            "t0_value_adjust": 391.43968330134356
+          }
+        },
+        "year_ends": [
+          {
+            "as_of": "2026-11-05",
+            "points": {
+              "ChiefGumby": 11574,
+              "TrumanCooper": 7889
+            }
+          }
+        ],
+        "incomplete": false
+      },
+      "windows": {
+        "t0": {
+          "sides": {
+            "457945712932417536": {
+              "name": "ChiefGumby",
+              "today": 11574,
+              "sent_today": 8280.439683301343,
+              "today_delta": 3293.5603166986566,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Braelon Allen",
+                  "kind": "player",
+                  "asset_key": "player:11576",
+                  "value": 2618,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Brevyn Spann-Ford",
+                  "kind": "player",
+                  "asset_key": "player:11593",
+                  "value": 620,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 1st (SF69erss)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:1:1",
+                  "value": 4168,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2029 1st (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2029:1:7",
+                  "value": 4168,
+                  "flag": "priced_as_2028",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Jonah Coleman",
+                  "kind": "player",
+                  "asset_key": "player:13345",
+                  "value": 3298,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 3rd (bigjberg)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:3:6",
+                  "value": 1767,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 2nd (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:7",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 391.43968330134356
+            },
+            "458342725222133760": {
+              "name": "TrumanCooper",
+              "today": 8280.439683301343,
+              "sent_today": 11574,
+              "today_delta": -3293.5603166986566,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Jonah Coleman",
+                  "kind": "player",
+                  "asset_key": "player:13345",
+                  "value": 3298,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 3rd (bigjberg)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:3:6",
+                  "value": 1767,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 2nd (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:7",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Braelon Allen",
+                  "kind": "player",
+                  "asset_key": "player:11576",
+                  "value": 2618,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Brevyn Spann-Ford",
+                  "kind": "player",
+                  "asset_key": "player:11593",
+                  "value": 620,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 1st (SF69erss)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:1:1",
+                  "value": 4168,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2029 1st (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2029:1:7",
+                  "value": 4168,
+                  "flag": "priced_as_2028",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 391.43968330134356,
+              "value_adjust_sent": 0
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        },
+        "y1": {
+          "sides": {
+            "457945712932417536": {
+              "name": "ChiefGumby",
+              "today": 11574,
+              "sent_today": 8280.439683301343,
+              "today_delta": 3293.5603166986566,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Braelon Allen",
+                  "kind": "player",
+                  "asset_key": "player:11576",
+                  "value": 2618,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Brevyn Spann-Ford",
+                  "kind": "player",
+                  "asset_key": "player:11593",
+                  "value": 620,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 1st (SF69erss)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:1:1",
+                  "value": 4168,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2029 1st (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2029:1:7",
+                  "value": 4168,
+                  "flag": "priced_as_2028",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Jonah Coleman",
+                  "kind": "player",
+                  "asset_key": "player:13345",
+                  "value": 3298,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 3rd (bigjberg)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:3:6",
+                  "value": 1767,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 2nd (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:7",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 391.43968330134356
+            },
+            "458342725222133760": {
+              "name": "TrumanCooper",
+              "today": 8280.439683301343,
+              "sent_today": 11574,
+              "today_delta": -3293.5603166986566,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Jonah Coleman",
+                  "kind": "player",
+                  "asset_key": "player:13345",
+                  "value": 3298,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 3rd (bigjberg)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:3:6",
+                  "value": 1767,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 2nd (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:7",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Braelon Allen",
+                  "kind": "player",
+                  "asset_key": "player:11576",
+                  "value": 2618,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Brevyn Spann-Ford",
+                  "kind": "player",
+                  "asset_key": "player:11593",
+                  "value": 620,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 1st (SF69erss)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:1:1",
+                  "value": 4168,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2029 1st (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2029:1:7",
+                  "value": 4168,
+                  "flag": "priced_as_2028",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 391.43968330134356,
+              "value_adjust_sent": 0
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        },
+        "y2": {
+          "sides": {
+            "457945712932417536": {
+              "name": "ChiefGumby",
+              "today": 11574,
+              "sent_today": 8280.439683301343,
+              "today_delta": 3293.5603166986566,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Braelon Allen",
+                  "kind": "player",
+                  "asset_key": "player:11576",
+                  "value": 2618,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Brevyn Spann-Ford",
+                  "kind": "player",
+                  "asset_key": "player:11593",
+                  "value": 620,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 1st (SF69erss)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:1:1",
+                  "value": 4168,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2029 1st (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2029:1:7",
+                  "value": 4168,
+                  "flag": "priced_as_2028",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Jonah Coleman",
+                  "kind": "player",
+                  "asset_key": "player:13345",
+                  "value": 3298,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 3rd (bigjberg)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:3:6",
+                  "value": 1767,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 2nd (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:7",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 391.43968330134356
+            },
+            "458342725222133760": {
+              "name": "TrumanCooper",
+              "today": 8280.439683301343,
+              "sent_today": 11574,
+              "today_delta": -3293.5603166986566,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Jonah Coleman",
+                  "kind": "player",
+                  "asset_key": "player:13345",
+                  "value": 3298,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 3rd (bigjberg)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:3:6",
+                  "value": 1767,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 2nd (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:7",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Braelon Allen",
+                  "kind": "player",
+                  "asset_key": "player:11576",
+                  "value": 2618,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Brevyn Spann-Ford",
+                  "kind": "player",
+                  "asset_key": "player:11593",
+                  "value": 620,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 1st (SF69erss)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:1:1",
+                  "value": 4168,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2029 1st (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2029:1:7",
+                  "value": 4168,
+                  "flag": "priced_as_2028",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 391.43968330134356,
+              "value_adjust_sent": 0
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        },
+        "y3": {
+          "sides": {
+            "457945712932417536": {
+              "name": "ChiefGumby",
+              "today": 11574,
+              "sent_today": 8280.439683301343,
+              "today_delta": 3293.5603166986566,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Braelon Allen",
+                  "kind": "player",
+                  "asset_key": "player:11576",
+                  "value": 2618,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Brevyn Spann-Ford",
+                  "kind": "player",
+                  "asset_key": "player:11593",
+                  "value": 620,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 1st (SF69erss)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:1:1",
+                  "value": 4168,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2029 1st (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2029:1:7",
+                  "value": 4168,
+                  "flag": "priced_as_2028",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Jonah Coleman",
+                  "kind": "player",
+                  "asset_key": "player:13345",
+                  "value": 3298,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 3rd (bigjberg)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:3:6",
+                  "value": 1767,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 2nd (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:7",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 391.43968330134356
+            },
+            "458342725222133760": {
+              "name": "TrumanCooper",
+              "today": 8280.439683301343,
+              "sent_today": 11574,
+              "today_delta": -3293.5603166986566,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Jonah Coleman",
+                  "kind": "player",
+                  "asset_key": "player:13345",
+                  "value": 3298,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 3rd (bigjberg)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:3:6",
+                  "value": 1767,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 2nd (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:7",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Braelon Allen",
+                  "kind": "player",
+                  "asset_key": "player:11576",
+                  "value": 2618,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Brevyn Spann-Ford",
+                  "kind": "player",
+                  "asset_key": "player:11593",
+                  "value": 620,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 1st (SF69erss)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:1:1",
+                  "value": 4168,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2029 1st (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2029:1:7",
+                  "value": 4168,
+                  "flag": "priced_as_2028",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 391.43968330134356,
+              "value_adjust_sent": 0
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        },
+        "all": {
+          "sides": {
+            "457945712932417536": {
+              "name": "ChiefGumby",
+              "today": 11574,
+              "sent_today": 8280.439683301343,
+              "today_delta": 3293.5603166986566,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Braelon Allen",
+                  "kind": "player",
+                  "asset_key": "player:11576",
+                  "value": 2618,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Brevyn Spann-Ford",
+                  "kind": "player",
+                  "asset_key": "player:11593",
+                  "value": 620,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 1st (SF69erss)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:1:1",
+                  "value": 4168,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2029 1st (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2029:1:7",
+                  "value": 4168,
+                  "flag": "priced_as_2028",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Jonah Coleman",
+                  "kind": "player",
+                  "asset_key": "player:13345",
+                  "value": 3298,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 3rd (bigjberg)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:3:6",
+                  "value": 1767,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 2nd (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:7",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 391.43968330134356
+            },
+            "458342725222133760": {
+              "name": "TrumanCooper",
+              "today": 8280.439683301343,
+              "sent_today": 11574,
+              "today_delta": -3293.5603166986566,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Jonah Coleman",
+                  "kind": "player",
+                  "asset_key": "player:13345",
+                  "value": 3298,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 3rd (bigjberg)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:3:6",
+                  "value": 1767,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 2nd (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:7",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Braelon Allen",
+                  "kind": "player",
+                  "asset_key": "player:11576",
+                  "value": 2618,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Brevyn Spann-Ford",
+                  "kind": "player",
+                  "asset_key": "player:11593",
+                  "value": 620,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2028 1st (SF69erss)",
+                  "kind": "pick",
+                  "asset_key": "pick:2028:1:1",
+                  "value": 4168,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2029 1st (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2029:1:7",
+                  "value": 4168,
+                  "flag": "priced_as_2028",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 391.43968330134356,
+              "value_adjust_sent": 0
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        }
+      }
+    },
+    "incomplete": false
+  },
+  {
     "transaction_id": "1435710521281114112",
     "date": "2026-12-07",
     "season": "2026",

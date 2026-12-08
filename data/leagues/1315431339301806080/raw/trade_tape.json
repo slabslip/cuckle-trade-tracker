@@ -9048,5 +9048,39 @@
         ]
       }
     }
+  },
+  {
+    "date": "2026-12-08",
+    "season": "2026",
+    "week": 13,
+    "transaction_id": "1435838174571003904",
+    "sides": {
+      "ChiefGumby": {
+        "in": [
+          "Braelon Allen",
+          "Brevyn Spann-Ford",
+          "2028 R1 (orig roster 1)",
+          "2029 R1 (orig roster 7)"
+        ],
+        "out": [
+          "Jonah Coleman",
+          "2028 R3 (orig roster 6)",
+          "2027 R2 (orig roster 7)"
+        ]
+      },
+      "TrumanCooper": {
+        "in": [
+          "Jonah Coleman",
+          "2028 R3 (orig roster 6)",
+          "2027 R2 (orig roster 7)"
+        ],
+        "out": [
+          "Braelon Allen",
+          "Brevyn Spann-Ford",
+          "2028 R1 (orig roster 1)",
+          "2029 R1 (orig roster 7)"
+        ]
+      }
+    }
   }
 ]

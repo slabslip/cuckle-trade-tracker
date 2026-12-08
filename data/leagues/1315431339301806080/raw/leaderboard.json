@@ -36,18 +36,18 @@
   {
     "user_id": "457945712932417536",
     "name": "ChiefGumby",
-    "two_way": 41,
+    "two_way": 42,
     "incomplete": 0,
-    "pick_total": 28,
-    "pick_per_trade": 0.6829268292682927,
-    "even_total": 11885.126615443216,
-    "even_per_trade": 289.88113696202964,
+    "pick_total": 2918,
+    "pick_per_trade": 69.47619047619048,
+    "even_total": 14825.027391496431,
+    "even_per_trade": 352.97684265467694,
     "style": {
       "label": "Win-now",
-      "now_share": 0.8024067239400801,
-      "horizon": -82.35,
+      "now_share": 0.7613887952142867,
+      "horizon": -80.34146341463415,
       "sold_picks_for_players": 5,
-      "sold_players_for_picks": 14
+      "sold_players_for_picks": 15
     }
   },
   {
@@ -121,17 +121,17 @@
   {
     "user_id": "458342725222133760",
     "name": "TrumanCooper",
-    "two_way": 98,
+    "two_way": 99,
     "incomplete": 1,
-    "pick_total": -24535,
-    "pick_per_trade": -247.82828282828282,
-    "even_total": -28966.581805522626,
-    "even_per_trade": -295.5773653624758,
+    "pick_total": -27425,
+    "pick_per_trade": -274.25,
+    "even_total": -31906.48258157583,
+    "even_per_trade": -322.2877028442003,
     "style": {
       "label": "Win-now",
-      "now_share": 0.7725056716706087,
-      "horizon": -286.25,
-      "sold_picks_for_players": 30,
+      "now_share": 0.7718640994698702,
+      "horizon": -283.29896907216494,
+      "sold_picks_for_players": 31,
       "sold_players_for_picks": 19
     }
   },

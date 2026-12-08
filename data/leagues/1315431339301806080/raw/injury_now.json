@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-07",
-  "n": 100,
+  "as_of": "2026-12-08",
+  "n": 102,
   "players": {
     "421": {
       "name": "Matthew Stafford",
@@ -303,6 +303,13 @@
       "team": "LAR",
       "pos": "WR"
     },
+    "9501": {
+      "name": "DeMario Douglas",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "NE",
+      "pos": "WR"
+    },
     "9502": {
       "name": "Tank Dell",
       "injury_status": "Questionable",
@@ -323,6 +330,13 @@
       "status": "Inactive",
       "team": "TEN",
       "pos": "RB"
+    },
+    "9756": {
+      "name": "Jordan Addison",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "MIN",
+      "pos": "WR"
     },
     "10222": {
       "name": "Jayden Reed",

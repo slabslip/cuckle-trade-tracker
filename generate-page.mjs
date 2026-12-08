@@ -4117,6 +4117,11 @@ const html = `<!DOCTYPE html>
     .data-dash-org-bar .chip {
       min-height: 44px; padding: 0 16px; font-weight: 750;
     }
+    .data-tile-opens {
+      display: block; margin: 4px 2px 0;
+      font-size: 0.68rem; font-weight: 700; color: var(--dim);
+      letter-spacing: 0.02em;
+    }
     .data-dash-org-bar .chip.on {
       color: #111; background: #e0b44c; border-color: #e0b44c;
     }
@@ -5278,7 +5283,7 @@ const html = `<!DOCTYPE html>
     let lens = "t0";
     let runLens = "y2";
     let lensPicker = "trade";
-    const DATA_V = "efCleanSharev20261208220000";
+    const DATA_V = "dataTilePopv20261208230000";
     /**
      * League home's five lists, in one place. They used to be five accordion packs stacked down
      * the screen, each with its own header and any number of them expanded at once; they are now
@@ -10486,7 +10491,7 @@ const html = `<!DOCTYPE html>
       else {
         body = '<h2 class="screen-h" tabindex="-1">Your board</h2>'
           + (dataDashEdit
-            ? '<p class="data-dash-drag-hint">Tap ↑ ↓ to move. Gold = Home top 4.</p>'
+            ? '<p class="data-dash-drag-hint">Tap ↑ ↓ to move. Gold = Home top 4 (also live by opens).</p>'
             : "")
           + dataDashBoardHtml();
       }
@@ -12841,10 +12846,13 @@ const html = `<!DOCTYPE html>
       } catch (err) { cosmeticsBook = null; }
       cosmeticsLoadEquip();
       dataDashTiles = dataDashReadLocal();
+      if (typeof dataDashApplyPopularity === "function") dataDashApplyPopularity({ quiet: true });
       loadSeatCosmetics().then(() => {
         if (appScreen === "dash") ledgerMaybeRender();
       }).catch((err) => console.error(err));
       loadSeatDataDash().then(() => {
+        // After cloud board lands, reshuffle by live opens so Home top 4 matches use.
+        if (typeof dataDashApplyPopularity === "function") dataDashApplyPopularity();
         if (appScreen === "dash") ledgerMaybeRender();
       }).catch((err) => console.error(err));
       loadSeatTradeBlock().then(() => {
@@ -14708,6 +14716,95 @@ const html = `<!DOCTYPE html>
       const seat = authSeatId() || "";
       if (!leagueId || !seat) return "";
       return "cuckle.data.dash.v6." + leagueId + "." + seat;
+    }
+
+    /** Live open counts — drives Your board + Home top 4 by popularity. */
+    function dataDashHitsKey() {
+      const leagueId = (typeof avatarLeagueId === "function" && avatarLeagueId())
+        || (activeLeague && activeLeague.sleeper_league_id)
+        || "";
+      if (!leagueId) return "";
+      const seat = authSeatId() || "anon";
+      return "cuckle.data.dash.hits.v1." + leagueId + "." + seat;
+    }
+
+    function dataDashReadHits() {
+      try {
+        const key = dataDashHitsKey();
+        const raw = key ? localStorage.getItem(key) : null;
+        const parsed = raw ? JSON.parse(raw) : null;
+        if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) return parsed;
+      } catch (err) { /* private mode */ }
+      return {};
+    }
+
+    function dataDashWriteHits(hits) {
+      const key = dataDashHitsKey();
+      if (!key) return;
+      try { localStorage.setItem(key, JSON.stringify(hits || {})); }
+      catch (err) { /* private mode */ }
+    }
+
+    function dataDashHitOf(hits, id) {
+      const row = hits && hits[id];
+      return {
+        n: Number(row && row.n) || 0,
+        last: Number(row && row.last) || 0,
+      };
+    }
+
+    function dataDashOpensLab(id) {
+      const h = dataDashHitOf(dataDashReadHits(), id);
+      if (h.n < 1) return "";
+      return h.n === 1 ? "1 open" : (h.n + " opens");
+    }
+
+    /** Sort board doors by opens (desc), then recency, then prior order. */
+    function dataDashOrderByHits(tiles, hits) {
+      const list = Array.isArray(tiles) ? tiles.slice() : [];
+      const bag = hits || {};
+      const ranked = list.map(function (id, i) {
+        const h = dataDashHitOf(bag, id);
+        return { id: id, i: i, n: h.n, last: h.last };
+      });
+      ranked.sort(function (a, b) {
+        return (b.n - a.n) || (b.last - a.last) || (a.i - b.i);
+      });
+      return ranked.map(function (r) { return r.id; });
+    }
+
+    function dataDashApplyPopularity(opts) {
+      const quiet = !!(opts && opts.quiet);
+      if (typeof dataDashArrangeOpen === "function" && dataDashArrangeOpen()) return false;
+      if (dataDashEdit) return false;
+      const cur = dataDashBoardTiles();
+      if (!cur.length) return false;
+      const next = dataDashOrderByHits(cur, dataDashReadHits());
+      if (next.join(",") === cur.join(",")) return false;
+      if (quiet) {
+        dataDashTiles = dataDashCanon(next);
+        dataDashWriteLocal(dataDashTiles);
+        return true;
+      }
+      dataDashCommit(next);
+      return true;
+    }
+
+    function dataDashRecordAccess(rawId) {
+      let id = String(rawId || "");
+      if (!id || id.indexOf("trade:") === 0) return;
+      if (typeof receiptDoorCanon === "function") {
+        const canon = receiptDoorCanon(id);
+        if (canon && dataDashById(canon)) id = canon;
+      }
+      if (!dataDashById(id)) return;
+      // Only reorganize doors that sit on Your board.
+      if (dataDashBoardTiles().indexOf(id) < 0) return;
+      const hits = dataDashReadHits();
+      const row = dataDashHitOf(hits, id);
+      hits[id] = { n: row.n + 1, last: Date.now() };
+      dataDashWriteHits(hits);
+      dataDashApplyPopularity();
     }
 
     function dataDashReadLocal() {
@@ -21397,8 +21494,10 @@ const html = `<!DOCTYPE html>
             : "")
           + "</span></div>";
       }
+      const opens = dataDashOpensLab(id);
       return '<div class="door' + top + '" data-dash-id="' + esc(id) + '">'
         + '<button type="button" class="door-open" data-dash-open="' + esc(id) + '">' + face + "</button>"
+        + (opens ? ('<span class="data-tile-opens" aria-label="' + esc(opens) + '">' + esc(opens) + "</span>") : "")
         + dataTileShareBtn(id)
         + "</div>";
     }
@@ -21460,6 +21559,8 @@ const html = `<!DOCTYPE html>
         openTrade(tx, null, { solo: true });
         return;
       }
+      // Live organizer: every open bumps popularity and may reshuffle top 4.
+      if (typeof dataDashRecordAccess === "function") dataDashRecordAccess(id);
       // Hunts (Trade helper, Give/Get, …) before receipt doors — a hunt can also
       // sit on DATA_DOORS / Your board without opening as a memory list.
       if (dataDashIsHunt(id) && dataDashById(id)) {
@@ -22287,10 +22388,10 @@ const html = `<!DOCTYPE html>
         : "";
       return '<section class="data-dash" aria-label="Your board">'
         + '<h2 class="screen-h" tabindex="-1">Your board</h2>'
-        + '<p class="data-dash-sub">Votes never enter these numbers.</p>'
+        + '<p class="data-dash-sub">Live by use — most opened doors rise to Home top 4. Votes never enter these numbers.</p>'
         + editBtn
         + tradeChip
-        + '<p class="data-dash-drag-hint">Tap Arrange to reorganize. Top 4 wear gold on Home.</p>'
+        + '<p class="data-dash-drag-hint">Tap Arrange to reorganize. Live by use also lifts most-opened doors into Home top 4.</p>'
         + dataDashBoardHtml()
         + dataDashLibraryHtml()
         + "</section>";
@@ -45042,6 +45143,17 @@ if (!inline.includes("function dataDashHtml(")
     || !inline.includes("function saveSeatDataDash(")
     || !inline.includes("seat_data_dash")
     || !inline.includes("cuckle.data.dash.v6")
+    || !inline.includes("cuckle.data.dash.hits.v1")
+    || !inline.includes("function dataDashHitsKey(")
+    || !inline.includes("function dataDashReadHits(")
+    || !inline.includes("function dataDashWriteHits(")
+    || !inline.includes("function dataDashOrderByHits(")
+    || !inline.includes("function dataDashApplyPopularity(")
+    || !inline.includes("function dataDashRecordAccess(")
+    || !inline.includes("function dataDashOpensLab(")
+    || !inline.includes("data-tile-opens")
+    || !inline.includes("Live by use")
+    || !fnSrc("dataDashOpenReport").includes("dataDashRecordAccess")
     || !inline.includes("function dataDashIsLegacyBoard(")
     || !inline.includes("function receiptDoorLeadFig(")
     || !inline.includes("function receiptDoorWhoName(")
@@ -45051,7 +45163,7 @@ if (!inline.includes("function dataDashHtml(")
     || !fnSrc("dataDashPresetHtml").includes("Career")
     || !fnSrc("receiptDoorFace").includes("receiptDoorLeadFig")
     || !fnSrc("homeTopDoorsHtml").includes("ensureWeekScores")) {
-    throw new Error("Data board must persist per seat via seat_data_dash");
+    throw new Error("Data board must persist per seat via seat_data_dash and live popularity hits");
   }
   if (!inline.includes("function shareProofNow(")
     || !inline.includes("function receiptQueryFrom(")

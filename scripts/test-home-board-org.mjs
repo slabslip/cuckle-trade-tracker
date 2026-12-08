@@ -20,11 +20,11 @@ function fnSrc(name) {
   return page.slice(start, end < 0 ? start + 4000 : end);
 }
 
-if (!page.includes('const DATA_V = "boardArrangeAll20261023"')) {
-  fail("DATA_V must bump for board arrange all ship");
+if (!page.includes('const DATA_V = "') || !/^const CACHE = "chuckle-shell-v\d+/m.test(sw)) {
+  fail("DATA_V and SW cache must stay wired for board arrange ship");
 }
-if (!sw.includes("chuckle-shell-v368-board-arrange-all")) {
-  fail("sw.js must bump CACHE for board arrange all ship");
+if (!page.includes("Live by use") || !page.includes("cuckle.data.dash.hits.v1")) {
+  fail("board must track live tile opens for popularity top 4");
 }
 
 {

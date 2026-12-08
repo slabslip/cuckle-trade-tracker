@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-08",
-  "n": 32,
+  "n": 31,
   "players": {
     "1479": {
       "name": "Keenan Allen",
@@ -77,13 +77,6 @@
       "injury_status": "Questionable",
       "status": "Active",
       "team": "DET",
-      "pos": "RB"
-    },
-    "9225": {
-      "name": "Tank Bigsby",
-      "injury_status": "IR",
-      "status": "Inactive",
-      "team": "PHI",
       "pos": "RB"
     },
     "9487": {

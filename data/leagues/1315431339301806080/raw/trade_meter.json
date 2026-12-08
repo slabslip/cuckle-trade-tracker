@@ -41796,6 +41796,1876 @@
     "incomplete": false
   },
   {
+    "transaction_id": "1436105069555650560",
+    "date": "2026-12-08",
+    "season": "2026",
+    "week": 13,
+    "user_ids": [
+      "457779824002330624",
+      "458004578168729600"
+    ],
+    "names": [
+      "SF69erss",
+      "ARae"
+    ],
+    "lenses": {
+      "realized": {
+        "sides": {
+          "457779824002330624": {
+            "name": "SF69erss",
+            "today": 2055,
+            "sent_today": 256,
+            "today_delta": 1799,
+            "t0": 2055,
+            "t0_delta": 1799,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "t0_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "Dalton Kincaid",
+                "kind": "player",
+                "asset_key": "player:10236",
+                "value": 2055,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "sent": [
+              {
+                "label": "2027 2nd (SF69erss)",
+                "kind": "pick",
+                "asset_key": "pick:2027:2:1",
+                "value": 256,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "t0_legs": [
+              {
+                "label": "Dalton Kincaid",
+                "kind": "player",
+                "asset_key": "player:10236",
+                "value": 2055,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              }
+            ]
+          },
+          "458004578168729600": {
+            "name": "ARae",
+            "today": 256,
+            "sent_today": 2055,
+            "today_delta": -1799,
+            "t0": 256,
+            "t0_delta": -1799,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "t0_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "2027 2nd (SF69erss)",
+                "kind": "pick",
+                "asset_key": "pick:2027:2:1",
+                "value": 256,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "sent": [
+              {
+                "label": "Dalton Kincaid",
+                "kind": "player",
+                "asset_key": "player:10236",
+                "value": 2055,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "t0_legs": [
+              {
+                "label": "2027 2nd (SF69erss)",
+                "kind": "pick",
+                "asset_key": "pick:2027:2:1",
+                "value": 256,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ]
+          }
+        },
+        "year_ends": [
+          {
+            "as_of": "2026-11-05",
+            "points": {
+              "SF69erss": 2055,
+              "ARae": 256
+            }
+          }
+        ],
+        "t0_priced": true,
+        "incomplete": false
+      },
+      "pick": {
+        "sides": {
+          "457779824002330624": {
+            "name": "SF69erss",
+            "today": 2055,
+            "sent_today": 256,
+            "today_delta": 1799,
+            "t0": 2055,
+            "t0_delta": 1799,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "t0_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "Dalton Kincaid",
+                "kind": "player",
+                "asset_key": "player:10236",
+                "value": 2055,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "sent": [
+              {
+                "label": "2027 2nd (SF69erss)",
+                "kind": "pick",
+                "asset_key": "pick:2027:2:1",
+                "value": 256,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "t0_legs": [
+              {
+                "label": "Dalton Kincaid",
+                "kind": "player",
+                "asset_key": "player:10236",
+                "value": 2055,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              }
+            ]
+          },
+          "458004578168729600": {
+            "name": "ARae",
+            "today": 256,
+            "sent_today": 2055,
+            "today_delta": -1799,
+            "t0": 256,
+            "t0_delta": -1799,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "t0_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "2027 2nd (SF69erss)",
+                "kind": "pick",
+                "asset_key": "pick:2027:2:1",
+                "value": 256,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "sent": [
+              {
+                "label": "Dalton Kincaid",
+                "kind": "player",
+                "asset_key": "player:10236",
+                "value": 2055,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "t0_legs": [
+              {
+                "label": "2027 2nd (SF69erss)",
+                "kind": "pick",
+                "asset_key": "pick:2027:2:1",
+                "value": 256,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ]
+          }
+        },
+        "year_ends": [
+          {
+            "as_of": "2026-11-05",
+            "points": {
+              "SF69erss": 2055,
+              "ARae": 256
+            }
+          }
+        ],
+        "t0_priced": true,
+        "incomplete": false
+      },
+      "even": {
+        "sides": {
+          "457779824002330624": {
+            "name": "SF69erss",
+            "today": 3542,
+            "sent_today": 2908,
+            "today_delta": 634,
+            "t0": 4309,
+            "t0_delta": 1485,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "Dalton Kincaid",
+                "kind": "player",
+                "asset_key": "player:10236",
+                "value": 3542,
+                "flag": null,
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 4309
+              }
+            ],
+            "sent": [
+              {
+                "label": "2027 2nd (SF69erss)",
+                "kind": "pick",
+                "asset_key": "pick:2027:2:1",
+                "value": 2908,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 2824
+              }
+            ],
+            "value_adjust": 0,
+            "value_adjust_sent": 0,
+            "t0_value_adjust": 0
+          },
+          "458004578168729600": {
+            "name": "ARae",
+            "today": 2908,
+            "sent_today": 3542,
+            "today_delta": -634,
+            "t0": 2824,
+            "t0_delta": -1485,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "2027 2nd (SF69erss)",
+                "kind": "pick",
+                "asset_key": "pick:2027:2:1",
+                "value": 2908,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 2824
+              }
+            ],
+            "sent": [
+              {
+                "label": "Dalton Kincaid",
+                "kind": "player",
+                "asset_key": "player:10236",
+                "value": 3542,
+                "flag": null,
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 4309
+              }
+            ],
+            "value_adjust": 0,
+            "value_adjust_sent": 0,
+            "t0_value_adjust": 0
+          }
+        },
+        "year_ends": [
+          {
+            "as_of": "2026-11-05",
+            "points": {
+              "SF69erss": 4309,
+              "ARae": 2824
+            }
+          }
+        ],
+        "incomplete": false
+      },
+      "windows": {
+        "t0": {
+          "sides": {
+            "457779824002330624": {
+              "name": "SF69erss",
+              "today": 4309,
+              "sent_today": 2824,
+              "today_delta": 1485,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Dalton Kincaid",
+                  "kind": "player",
+                  "asset_key": "player:10236",
+                  "value": 4309,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "2027 2nd (SF69erss)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:1",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 0
+            },
+            "458004578168729600": {
+              "name": "ARae",
+              "today": 2824,
+              "sent_today": 4309,
+              "today_delta": -1485,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "2027 2nd (SF69erss)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:1",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Dalton Kincaid",
+                  "kind": "player",
+                  "asset_key": "player:10236",
+                  "value": 4309,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 0
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        },
+        "y1": {
+          "sides": {
+            "457779824002330624": {
+              "name": "SF69erss",
+              "today": 4309,
+              "sent_today": 2824,
+              "today_delta": 1485,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Dalton Kincaid",
+                  "kind": "player",
+                  "asset_key": "player:10236",
+                  "value": 4309,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "2027 2nd (SF69erss)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:1",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 0
+            },
+            "458004578168729600": {
+              "name": "ARae",
+              "today": 2824,
+              "sent_today": 4309,
+              "today_delta": -1485,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "2027 2nd (SF69erss)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:1",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Dalton Kincaid",
+                  "kind": "player",
+                  "asset_key": "player:10236",
+                  "value": 4309,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 0
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        },
+        "y2": {
+          "sides": {
+            "457779824002330624": {
+              "name": "SF69erss",
+              "today": 4309,
+              "sent_today": 2824,
+              "today_delta": 1485,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Dalton Kincaid",
+                  "kind": "player",
+                  "asset_key": "player:10236",
+                  "value": 4309,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "2027 2nd (SF69erss)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:1",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 0
+            },
+            "458004578168729600": {
+              "name": "ARae",
+              "today": 2824,
+              "sent_today": 4309,
+              "today_delta": -1485,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "2027 2nd (SF69erss)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:1",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Dalton Kincaid",
+                  "kind": "player",
+                  "asset_key": "player:10236",
+                  "value": 4309,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 0
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        },
+        "y3": {
+          "sides": {
+            "457779824002330624": {
+              "name": "SF69erss",
+              "today": 4309,
+              "sent_today": 2824,
+              "today_delta": 1485,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Dalton Kincaid",
+                  "kind": "player",
+                  "asset_key": "player:10236",
+                  "value": 4309,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "2027 2nd (SF69erss)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:1",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 0
+            },
+            "458004578168729600": {
+              "name": "ARae",
+              "today": 2824,
+              "sent_today": 4309,
+              "today_delta": -1485,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "2027 2nd (SF69erss)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:1",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Dalton Kincaid",
+                  "kind": "player",
+                  "asset_key": "player:10236",
+                  "value": 4309,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 0
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        },
+        "all": {
+          "sides": {
+            "457779824002330624": {
+              "name": "SF69erss",
+              "today": 4309,
+              "sent_today": 2824,
+              "today_delta": 1485,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Dalton Kincaid",
+                  "kind": "player",
+                  "asset_key": "player:10236",
+                  "value": 4309,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "2027 2nd (SF69erss)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:1",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 0
+            },
+            "458004578168729600": {
+              "name": "ARae",
+              "today": 2824,
+              "sent_today": 4309,
+              "today_delta": -1485,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "2027 2nd (SF69erss)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:1",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Dalton Kincaid",
+                  "kind": "player",
+                  "asset_key": "player:10236",
+                  "value": 4309,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 0
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        }
+      }
+    },
+    "incomplete": false
+  },
+  {
+    "transaction_id": "1436103666162470912",
+    "date": "2026-12-08",
+    "season": "2026",
+    "week": 13,
+    "user_ids": [
+      "458342725222133760",
+      "458766127967760384"
+    ],
+    "names": [
+      "TrumanCooper",
+      "DarkWingDucks2023"
+    ],
+    "lenses": {
+      "realized": {
+        "sides": {
+          "458342725222133760": {
+            "name": "TrumanCooper",
+            "today": 753,
+            "sent_today": 2215,
+            "today_delta": -1462,
+            "t0": 753,
+            "t0_delta": -1462,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "t0_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "Rhamondre Stevenson",
+                "kind": "player",
+                "asset_key": "player:7611",
+                "value": 482,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2027 2nd (TipsUp)",
+                "kind": "pick",
+                "asset_key": "pick:2027:2:2",
+                "value": 256,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2027 4th (bigjberg)",
+                "kind": "pick",
+                "asset_key": "pick:2027:4:6",
+                "value": 15,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "sent": [
+              {
+                "label": "2027 1st (KingHenryXXVI)",
+                "kind": "pick",
+                "asset_key": "pick:2027:1:5",
+                "value": 2167,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2027 3rd (TrumanCooper)",
+                "kind": "pick",
+                "asset_key": "pick:2027:3:7",
+                "value": 48,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "t0_legs": [
+              {
+                "label": "Rhamondre Stevenson",
+                "kind": "player",
+                "asset_key": "player:7611",
+                "value": 482,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2027 2nd (TipsUp)",
+                "kind": "pick",
+                "asset_key": "pick:2027:2:2",
+                "value": 256,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2027 4th (bigjberg)",
+                "kind": "pick",
+                "asset_key": "pick:2027:4:6",
+                "value": 15,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ]
+          },
+          "458766127967760384": {
+            "name": "DarkWingDucks2023",
+            "today": 2215,
+            "sent_today": 753,
+            "today_delta": 1462,
+            "t0": 2215,
+            "t0_delta": 1462,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "t0_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "2027 1st (KingHenryXXVI)",
+                "kind": "pick",
+                "asset_key": "pick:2027:1:5",
+                "value": 2167,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2027 3rd (TrumanCooper)",
+                "kind": "pick",
+                "asset_key": "pick:2027:3:7",
+                "value": 48,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "sent": [
+              {
+                "label": "Rhamondre Stevenson",
+                "kind": "player",
+                "asset_key": "player:7611",
+                "value": 482,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2027 2nd (TipsUp)",
+                "kind": "pick",
+                "asset_key": "pick:2027:2:2",
+                "value": 256,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2027 4th (bigjberg)",
+                "kind": "pick",
+                "asset_key": "pick:2027:4:6",
+                "value": 15,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "t0_legs": [
+              {
+                "label": "2027 1st (KingHenryXXVI)",
+                "kind": "pick",
+                "asset_key": "pick:2027:1:5",
+                "value": 2167,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2027 3rd (TrumanCooper)",
+                "kind": "pick",
+                "asset_key": "pick:2027:3:7",
+                "value": 48,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ]
+          }
+        },
+        "year_ends": [
+          {
+            "as_of": "2026-11-05",
+            "points": {
+              "TrumanCooper": 753,
+              "DarkWingDucks2023": 2215
+            }
+          }
+        ],
+        "t0_priced": true,
+        "incomplete": false
+      },
+      "pick": {
+        "sides": {
+          "458342725222133760": {
+            "name": "TrumanCooper",
+            "today": 753,
+            "sent_today": 2215,
+            "today_delta": -1462,
+            "t0": 753,
+            "t0_delta": -1462,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "t0_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "Rhamondre Stevenson",
+                "kind": "player",
+                "asset_key": "player:7611",
+                "value": 482,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2027 2nd (TipsUp)",
+                "kind": "pick",
+                "asset_key": "pick:2027:2:2",
+                "value": 256,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2027 4th (bigjberg)",
+                "kind": "pick",
+                "asset_key": "pick:2027:4:6",
+                "value": 15,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "sent": [
+              {
+                "label": "2027 1st (KingHenryXXVI)",
+                "kind": "pick",
+                "asset_key": "pick:2027:1:5",
+                "value": 2167,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2027 3rd (TrumanCooper)",
+                "kind": "pick",
+                "asset_key": "pick:2027:3:7",
+                "value": 48,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "t0_legs": [
+              {
+                "label": "Rhamondre Stevenson",
+                "kind": "player",
+                "asset_key": "player:7611",
+                "value": 482,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2027 2nd (TipsUp)",
+                "kind": "pick",
+                "asset_key": "pick:2027:2:2",
+                "value": 256,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2027 4th (bigjberg)",
+                "kind": "pick",
+                "asset_key": "pick:2027:4:6",
+                "value": 15,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ]
+          },
+          "458766127967760384": {
+            "name": "DarkWingDucks2023",
+            "today": 2215,
+            "sent_today": 753,
+            "today_delta": 1462,
+            "t0": 2215,
+            "t0_delta": 1462,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "t0_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "2027 1st (KingHenryXXVI)",
+                "kind": "pick",
+                "asset_key": "pick:2027:1:5",
+                "value": 2167,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2027 3rd (TrumanCooper)",
+                "kind": "pick",
+                "asset_key": "pick:2027:3:7",
+                "value": 48,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "sent": [
+              {
+                "label": "Rhamondre Stevenson",
+                "kind": "player",
+                "asset_key": "player:7611",
+                "value": 482,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2027 2nd (TipsUp)",
+                "kind": "pick",
+                "asset_key": "pick:2027:2:2",
+                "value": 256,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2027 4th (bigjberg)",
+                "kind": "pick",
+                "asset_key": "pick:2027:4:6",
+                "value": 15,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "t0_legs": [
+              {
+                "label": "2027 1st (KingHenryXXVI)",
+                "kind": "pick",
+                "asset_key": "pick:2027:1:5",
+                "value": 2167,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "2027 3rd (TrumanCooper)",
+                "kind": "pick",
+                "asset_key": "pick:2027:3:7",
+                "value": 48,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null
+              }
+            ]
+          }
+        },
+        "year_ends": [
+          {
+            "as_of": "2026-11-05",
+            "points": {
+              "TrumanCooper": 753,
+              "DarkWingDucks2023": 2215
+            }
+          }
+        ],
+        "t0_priced": true,
+        "incomplete": false
+      },
+      "even": {
+        "sides": {
+          "458342725222133760": {
+            "name": "TrumanCooper",
+            "today": 7329,
+            "sent_today": 6960.45,
+            "today_delta": 368.5500000000002,
+            "t0": 7416,
+            "t0_delta": 857.7749999999996,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "Rhamondre Stevenson",
+                "kind": "player",
+                "asset_key": "player:7611",
+                "value": 3046,
+                "flag": null,
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 3233
+              },
+              {
+                "label": "2027 2nd (TipsUp)",
+                "kind": "pick",
+                "asset_key": "pick:2027:2:2",
+                "value": 2908,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 2824
+              },
+              {
+                "label": "2027 4th (bigjberg)",
+                "kind": "pick",
+                "asset_key": "pick:2027:4:6",
+                "value": 1375,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 1359
+              }
+            ],
+            "sent": [
+              {
+                "label": "2027 1st (KingHenryXXVI)",
+                "kind": "pick",
+                "asset_key": "pick:2027:1:5",
+                "value": 4726,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 4363
+              },
+              {
+                "label": "2027 3rd (TrumanCooper)",
+                "kind": "pick",
+                "asset_key": "pick:2027:3:7",
+                "value": 1880,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 1868
+              }
+            ],
+            "value_adjust": 0,
+            "value_adjust_sent": 354.45,
+            "t0_value_adjust": 0
+          },
+          "458766127967760384": {
+            "name": "DarkWingDucks2023",
+            "today": 6960.45,
+            "sent_today": 7329,
+            "today_delta": -368.5500000000002,
+            "t0": 6558.225,
+            "t0_delta": -857.7749999999996,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "2027 1st (KingHenryXXVI)",
+                "kind": "pick",
+                "asset_key": "pick:2027:1:5",
+                "value": 4726,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 4363
+              },
+              {
+                "label": "2027 3rd (TrumanCooper)",
+                "kind": "pick",
+                "asset_key": "pick:2027:3:7",
+                "value": 1880,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 1868
+              }
+            ],
+            "sent": [
+              {
+                "label": "Rhamondre Stevenson",
+                "kind": "player",
+                "asset_key": "player:7611",
+                "value": 3046,
+                "flag": null,
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 3233
+              },
+              {
+                "label": "2027 2nd (TipsUp)",
+                "kind": "pick",
+                "asset_key": "pick:2027:2:2",
+                "value": 2908,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 2824
+              },
+              {
+                "label": "2027 4th (bigjberg)",
+                "kind": "pick",
+                "asset_key": "pick:2027:4:6",
+                "value": 1375,
+                "flag": "priced_as_mid",
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 1359
+              }
+            ],
+            "value_adjust": 354.45,
+            "value_adjust_sent": 0,
+            "t0_value_adjust": 327.22499999999997
+          }
+        },
+        "year_ends": [
+          {
+            "as_of": "2026-11-05",
+            "points": {
+              "TrumanCooper": 7416,
+              "DarkWingDucks2023": 6231
+            }
+          }
+        ],
+        "incomplete": false
+      },
+      "windows": {
+        "t0": {
+          "sides": {
+            "458342725222133760": {
+              "name": "TrumanCooper",
+              "today": 7416,
+              "sent_today": 6558.225,
+              "today_delta": 857.7749999999996,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Rhamondre Stevenson",
+                  "kind": "player",
+                  "asset_key": "player:7611",
+                  "value": 3233,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 2nd (TipsUp)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:2",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 4th (bigjberg)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:4:6",
+                  "value": 1359,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "2027 1st (KingHenryXXVI)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:1:5",
+                  "value": 4363,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 3rd (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:3:7",
+                  "value": 1868,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 327.22499999999997
+            },
+            "458766127967760384": {
+              "name": "DarkWingDucks2023",
+              "today": 6558.225,
+              "sent_today": 7416,
+              "today_delta": -857.7749999999996,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "2027 1st (KingHenryXXVI)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:1:5",
+                  "value": 4363,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 3rd (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:3:7",
+                  "value": 1868,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Rhamondre Stevenson",
+                  "kind": "player",
+                  "asset_key": "player:7611",
+                  "value": 3233,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 2nd (TipsUp)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:2",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 4th (bigjberg)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:4:6",
+                  "value": 1359,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 327.22499999999997,
+              "value_adjust_sent": 0
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        },
+        "y1": {
+          "sides": {
+            "458342725222133760": {
+              "name": "TrumanCooper",
+              "today": 7416,
+              "sent_today": 6558.225,
+              "today_delta": 857.7749999999996,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Rhamondre Stevenson",
+                  "kind": "player",
+                  "asset_key": "player:7611",
+                  "value": 3233,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 2nd (TipsUp)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:2",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 4th (bigjberg)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:4:6",
+                  "value": 1359,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "2027 1st (KingHenryXXVI)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:1:5",
+                  "value": 4363,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 3rd (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:3:7",
+                  "value": 1868,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 327.22499999999997
+            },
+            "458766127967760384": {
+              "name": "DarkWingDucks2023",
+              "today": 6558.225,
+              "sent_today": 7416,
+              "today_delta": -857.7749999999996,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "2027 1st (KingHenryXXVI)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:1:5",
+                  "value": 4363,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 3rd (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:3:7",
+                  "value": 1868,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Rhamondre Stevenson",
+                  "kind": "player",
+                  "asset_key": "player:7611",
+                  "value": 3233,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 2nd (TipsUp)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:2",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 4th (bigjberg)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:4:6",
+                  "value": 1359,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 327.22499999999997,
+              "value_adjust_sent": 0
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        },
+        "y2": {
+          "sides": {
+            "458342725222133760": {
+              "name": "TrumanCooper",
+              "today": 7416,
+              "sent_today": 6558.225,
+              "today_delta": 857.7749999999996,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Rhamondre Stevenson",
+                  "kind": "player",
+                  "asset_key": "player:7611",
+                  "value": 3233,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 2nd (TipsUp)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:2",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 4th (bigjberg)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:4:6",
+                  "value": 1359,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "2027 1st (KingHenryXXVI)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:1:5",
+                  "value": 4363,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 3rd (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:3:7",
+                  "value": 1868,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 327.22499999999997
+            },
+            "458766127967760384": {
+              "name": "DarkWingDucks2023",
+              "today": 6558.225,
+              "sent_today": 7416,
+              "today_delta": -857.7749999999996,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "2027 1st (KingHenryXXVI)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:1:5",
+                  "value": 4363,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 3rd (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:3:7",
+                  "value": 1868,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Rhamondre Stevenson",
+                  "kind": "player",
+                  "asset_key": "player:7611",
+                  "value": 3233,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 2nd (TipsUp)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:2",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 4th (bigjberg)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:4:6",
+                  "value": 1359,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 327.22499999999997,
+              "value_adjust_sent": 0
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        },
+        "y3": {
+          "sides": {
+            "458342725222133760": {
+              "name": "TrumanCooper",
+              "today": 7416,
+              "sent_today": 6558.225,
+              "today_delta": 857.7749999999996,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Rhamondre Stevenson",
+                  "kind": "player",
+                  "asset_key": "player:7611",
+                  "value": 3233,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 2nd (TipsUp)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:2",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 4th (bigjberg)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:4:6",
+                  "value": 1359,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "2027 1st (KingHenryXXVI)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:1:5",
+                  "value": 4363,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 3rd (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:3:7",
+                  "value": 1868,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 327.22499999999997
+            },
+            "458766127967760384": {
+              "name": "DarkWingDucks2023",
+              "today": 6558.225,
+              "sent_today": 7416,
+              "today_delta": -857.7749999999996,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "2027 1st (KingHenryXXVI)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:1:5",
+                  "value": 4363,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 3rd (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:3:7",
+                  "value": 1868,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Rhamondre Stevenson",
+                  "kind": "player",
+                  "asset_key": "player:7611",
+                  "value": 3233,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 2nd (TipsUp)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:2",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 4th (bigjberg)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:4:6",
+                  "value": 1359,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 327.22499999999997,
+              "value_adjust_sent": 0
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        },
+        "all": {
+          "sides": {
+            "458342725222133760": {
+              "name": "TrumanCooper",
+              "today": 7416,
+              "sent_today": 6558.225,
+              "today_delta": 857.7749999999996,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Rhamondre Stevenson",
+                  "kind": "player",
+                  "asset_key": "player:7611",
+                  "value": 3233,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 2nd (TipsUp)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:2",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 4th (bigjberg)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:4:6",
+                  "value": 1359,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "2027 1st (KingHenryXXVI)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:1:5",
+                  "value": 4363,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 3rd (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:3:7",
+                  "value": 1868,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 327.22499999999997
+            },
+            "458766127967760384": {
+              "name": "DarkWingDucks2023",
+              "today": 6558.225,
+              "sent_today": 7416,
+              "today_delta": -857.7749999999996,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "2027 1st (KingHenryXXVI)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:1:5",
+                  "value": 4363,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 3rd (TrumanCooper)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:3:7",
+                  "value": 1868,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Rhamondre Stevenson",
+                  "kind": "player",
+                  "asset_key": "player:7611",
+                  "value": 3233,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 2nd (TipsUp)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:2:2",
+                  "value": 2824,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "2027 4th (bigjberg)",
+                  "kind": "pick",
+                  "asset_key": "pick:2027:4:6",
+                  "value": 1359,
+                  "flag": "priced_as_mid",
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 327.22499999999997,
+              "value_adjust_sent": 0
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        }
+      }
+    },
+    "incomplete": false
+  },
+  {
     "transaction_id": "1435838174571003904",
     "date": "2026-12-08",
     "season": "2026",

@@ -9053,6 +9053,60 @@
     "date": "2026-12-08",
     "season": "2026",
     "week": 13,
+    "transaction_id": "1436105069555650560",
+    "sides": {
+      "SF69erss": {
+        "in": [
+          "Dalton Kincaid"
+        ],
+        "out": [
+          "2027 R2 (orig roster 1)"
+        ]
+      },
+      "ARae": {
+        "in": [
+          "2027 R2 (orig roster 1)"
+        ],
+        "out": [
+          "Dalton Kincaid"
+        ]
+      }
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "season": "2026",
+    "week": 13,
+    "transaction_id": "1436103666162470912",
+    "sides": {
+      "TrumanCooper": {
+        "in": [
+          "Rhamondre Stevenson",
+          "2027 R2 (orig roster 2)",
+          "2027 R4 (orig roster 6)"
+        ],
+        "out": [
+          "2027 R1 (orig roster 5)",
+          "2027 R3 (orig roster 7)"
+        ]
+      },
+      "DarkWingDucks2023": {
+        "in": [
+          "2027 R1 (orig roster 5)",
+          "2027 R3 (orig roster 7)"
+        ],
+        "out": [
+          "Rhamondre Stevenson",
+          "2027 R2 (orig roster 2)",
+          "2027 R4 (orig roster 6)"
+        ]
+      }
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "season": "2026",
+    "week": 13,
     "transaction_id": "1435838174571003904",
     "sides": {
       "ChiefGumby": {

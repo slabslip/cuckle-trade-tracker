@@ -53,35 +53,35 @@
   {
     "user_id": "457779824002330624",
     "name": "SF69erss",
-    "two_way": 132,
+    "two_way": 133,
     "incomplete": 1,
-    "pick_total": -2780,
-    "pick_per_trade": -21.060606060606062,
-    "even_total": 36783.09063757383,
-    "even_per_trade": 278.6597775573775,
+    "pick_total": -981,
+    "pick_per_trade": -7.37593984962406,
+    "even_total": 37417.09063757383,
+    "even_per_trade": 281.33150855318667,
     "style": {
       "label": "Balanced",
-      "now_share": 0.8047290273673507,
-      "horizon": 33,
-      "sold_picks_for_players": 30,
+      "now_share": 0.8065337255007781,
+      "horizon": 32.75,
+      "sold_picks_for_players": 31,
       "sold_players_for_picks": 39
     }
   },
   {
     "user_id": "458766127967760384",
     "name": "DarkWingDucks2023",
-    "two_way": 61,
+    "two_way": 62,
     "incomplete": 0,
-    "pick_total": 11137,
-    "pick_per_trade": 182.5737704918033,
-    "even_total": 304.7836548775258,
-    "even_per_trade": 4.996453358647964,
+    "pick_total": 12599,
+    "pick_per_trade": 203.20967741935485,
+    "even_total": -63.766345122477105,
+    "even_per_trade": -1.028489437459308,
     "style": {
       "label": "Win-now",
-      "now_share": 0.694320604768366,
-      "horizon": -29.16393442622951,
+      "now_share": 0.6804095736020407,
+      "horizon": -28.693548387096776,
       "sold_picks_for_players": 15,
-      "sold_players_for_picks": 13
+      "sold_players_for_picks": 14
     }
   },
   {
@@ -121,35 +121,35 @@
   {
     "user_id": "458342725222133760",
     "name": "TrumanCooper",
-    "two_way": 99,
+    "two_way": 100,
     "incomplete": 1,
-    "pick_total": -27425,
-    "pick_per_trade": -274.25,
-    "even_total": -31906.48258157583,
-    "even_per_trade": -322.2877028442003,
+    "pick_total": -28887,
+    "pick_per_trade": -286.009900990099,
+    "even_total": -31537.932581575827,
+    "even_per_trade": -315.37932581575825,
     "style": {
       "label": "Win-now",
-      "now_share": 0.7718640994698702,
-      "horizon": -283.29896907216494,
-      "sold_picks_for_players": 31,
+      "now_share": 0.7712711276865333,
+      "horizon": -280.40816326530614,
+      "sold_picks_for_players": 32,
       "sold_players_for_picks": 19
     }
   },
   {
     "user_id": "458004578168729600",
     "name": "ARae",
-    "two_way": 68,
+    "two_way": 69,
     "incomplete": 1,
-    "pick_total": -3421,
-    "pick_per_trade": -50.30882352941177,
-    "even_total": -23265.284124238122,
-    "even_per_trade": -342.1365312387959,
+    "pick_total": -5220,
+    "pick_per_trade": -75.65217391304348,
+    "even_total": -23899.284124238122,
+    "even_per_trade": -346.3664365831612,
     "style": {
       "label": "Win-now",
-      "now_share": 0.5790617836656945,
-      "horizon": -153.50746268656715,
+      "now_share": 0.577470835077326,
+      "horizon": -151.25,
       "sold_picks_for_players": 9,
-      "sold_players_for_picks": 27
+      "sold_players_for_picks": 28
     }
   },
   {

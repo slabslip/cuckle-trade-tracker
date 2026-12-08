@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-08",
-  "n": 102,
+  "n": 101,
   "players": {
     "421": {
       "name": "Matthew Stafford",
@@ -400,13 +400,6 @@
       "status": "Inactive",
       "team": "ARI",
       "pos": "RB"
-    },
-    "11597": {
-      "name": "Theo Johnson",
-      "injury_status": "Out",
-      "status": "Active",
-      "team": "NYG",
-      "pos": "TE"
     },
     "11600": {
       "name": "Ja'Tavion Sanders",

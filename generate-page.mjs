@@ -5195,6 +5195,8 @@ const html = `<!DOCTYPE html>
     let dayTradedOpenKey = "";
     let assDenominatorOpenKey = "";
     let playoffOddsOpenKey = "";
+    let couldaWouldaShouldaQ = "";
+    let couldaWouldaShouldaPickKey = "";
     let ringLeadersOpenKey = "";
     let tradeWebQ = "";
     let tradeWebPickKey = "";
@@ -5236,7 +5238,7 @@ const html = `<!DOCTYPE html>
     let lens = "t0";
     let runLens = "y2";
     let lensPicker = "trade";
-    const DATA_V = "nightly20261207215153";
+    const DATA_V = "couldaWouldaShoulda20261207210000";
     /**
      * League home's five lists, in one place. They used to be five accordion packs stacked down
      * the screen, each with its own header and any number of them expanded at once; they are now
@@ -5303,14 +5305,14 @@ const html = `<!DOCTYPE html>
     let seatDirection = null;
     let seatTradeBlocks = {};
     const DATA_DASH_MIN = 6;
-    const DATA_DASH_MAX = 27;
+    const DATA_DASH_MAX = 28;
     const DATA_DOORS = [
       "projected_finish", "my_draft", "manager_archetypes", "season_arcs",
       "my_trades", "trade_helper", "league_trades", "league_draft",
       "profit_loss", "biggest_choker", "waiver_winners", "cornerstone_trades",
       "season_place", "week_scores", "best_ball_hype", "pipeline",
       "closest_games", "hardest_schedule", "ring_leaders", "trade_web",
-      "past_champions", "median_monitor", "most_shared", "day_traded", "ass_denominator", "trade_firsts", "playoff_odds",
+      "past_champions", "median_monitor", "most_shared", "day_traded", "ass_denominator", "trade_firsts", "playoff_odds", "coulda_woulda_shoulda",
     ];
     const DATA_BLOCK_MAX = 8;
     const DATA_BANDS = [
@@ -5326,14 +5328,14 @@ const html = `<!DOCTYPE html>
       "profit_loss", "biggest_choker", "waiver_winners", "cornerstone_trades",
       "season_place", "week_scores", "best_ball_hype", "pipeline",
       "closest_games", "hardest_schedule", "ring_leaders", "trade_web",
-      "past_champions", "median_monitor", "most_shared", "day_traded", "ass_denominator", "trade_firsts", "playoff_odds",
+      "past_champions", "median_monitor", "most_shared", "day_traded", "ass_denominator", "trade_firsts", "playoff_odds", "coulda_woulda_shoulda",
     ];
     const DATA_DASH_RESEARCH = [
       "manager_archetypes", "season_arcs", "biggest_choker", "week_scores",
       "best_ball_hype", "projected_finish", "my_trades", "head_to_head",
       "past_champions", "draft_board", "waiver_winners", "my_draft",
       "cornerstone_trades", "pipeline", "closest_games", "hardest_schedule", "ring_leaders", "trade_web",
-      "median_monitor", "most_shared", "day_traded", "ass_denominator", "trade_firsts", "playoff_odds",
+      "median_monitor", "most_shared", "day_traded", "ass_denominator", "trade_firsts", "playoff_odds", "coulda_woulda_shoulda",
     ];
     const DATA_DASH_REDRAFT = [
       "rs_avg", "playoff_n", "playoff_avg", "pot_net",
@@ -5351,7 +5353,7 @@ const html = `<!DOCTYPE html>
       "fill_holes", "move_extras", "trade_helper", "my_block", "league_block", "block_fits",
       "vs_you", "head_to_head", "waiver_winners", "cornerstone_trades", "pipeline",
       "closest_games", "hardest_schedule", "ring_leaders", "trade_web",
-      "median_monitor", "most_shared", "day_traded", "ass_denominator", "trade_firsts", "playoff_odds",
+      "median_monitor", "most_shared", "day_traded", "ass_denominator", "trade_firsts", "playoff_odds", "coulda_woulda_shoulda",
       "book_top", "seat_manners",
     ];
     const DATA_REPORT_REDRAFT_LABS = {
@@ -5398,6 +5400,7 @@ const html = `<!DOCTYPE html>
       { id: "ass_denominator", lab: "Ass denominator", desk: "lists", group: "memory", size: "full", why: "Players held longest on the worst rosters — weighted days on bottom-half and sacko seats. Tap for the seat tape." },
       { id: "trade_firsts", lab: "Trade FIRSTS", desk: "lists", group: "memory", size: "full", why: "Pick a seat, then every deal where they sent a first-round draft pick." },
       { id: "playoff_odds", lab: "Playoff odds", desk: "lists", group: "who", size: "full", why: "This season’s Monte Carlo odds to make the top six and to seed a first-round bye (1–2). Same paths as Expected finish." },
+      { id: "coulda_woulda_shoulda", lab: "Coulda woulda shoulda", desk: "lists", group: "memory", size: "full", why: "Search any drafted player. See who went 2 picks ahead and 2 picks behind in that draft." },
       { id: "head_to_head", lab: "Head to head", desk: "lists", group: "who", size: "full", why: "All-time W-L between two seats. Pick both teams — regular season and playoffs, every year on the book." },
       { id: "draft_board", lab: "Draft capital", desk: "draft", size: "full", why: "Who still holds future firsts." },
       { id: "cuffs_board", lab: "Depth cuffs", desk: "cuffs", size: "full", why: "Who insures starters, and who does not." },
@@ -5532,6 +5535,7 @@ const html = `<!DOCTYPE html>
     let tradeFirstsBook = null;
     let ringLeadersBook = null;
     let tradeWebBook = null;
+    let couldaWouldaShouldaBook = null;
     let bestWaiverPickupsBook = null;
     let cornerstoneTradesBook = null;
     let pipelineBook = null;
@@ -5997,7 +6001,7 @@ const html = `<!DOCTYPE html>
         || canon === "best_ball_hype" || canon === "biggest_choker"
         || canon === "waiver_winners" || canon === "cornerstone_trades" || canon === "pipeline"
         || canon === "closest_games" || canon === "hardest_schedule" || canon === "median_monitor"
-        || canon === "most_shared" || canon === "day_traded" || canon === "ass_denominator" || canon === "trade_firsts" || canon === "playoff_odds"
+        || canon === "most_shared" || canon === "day_traded" || canon === "ass_denominator" || canon === "trade_firsts" || canon === "playoff_odds" || canon === "coulda_woulda_shoulda"
         || canon === "ring_leaders"
         || canon === "trade_web"
         || canon === "head_to_head";
@@ -8311,7 +8315,7 @@ const html = `<!DOCTYPE html>
         || id === "biggest_choker" || id === "waiver_winners"
         || id === "cornerstone_trades" || id === "pipeline" || id === "closest_games"
         || id === "hardest_schedule" || id === "median_monitor" || id === "most_shared"
-        || id === "day_traded" || id === "ass_denominator" || id === "trade_firsts" || id === "playoff_odds" || id === "ring_leaders"
+        || id === "day_traded" || id === "ass_denominator" || id === "trade_firsts" || id === "playoff_odds" || id === "coulda_woulda_shoulda" || id === "ring_leaders"
         || id === "trade_web"
         || id === "head_to_head") return "memory";
       if (id === "fill_holes" || id === "move_extras" || id === "uninsured"
@@ -8378,6 +8382,7 @@ const html = `<!DOCTYPE html>
         || key === "closest_games" || key === "hardest_schedule" || key === "median_monitor"
         || key === "most_shared" || key === "day_traded" || key === "ass_denominator"
         || key === "playoff_odds"
+        || key === "coulda_woulda_shoulda"
         || key === "ring_leaders"
         || key === "trade_web"
         || key === "head_to_head") return false;
@@ -8398,7 +8403,7 @@ const html = `<!DOCTYPE html>
         || canon === "waiver_winners" || canon === "cornerstone_trades"
         || canon === "pipeline" || canon === "closest_games"
         || canon === "hardest_schedule" || canon === "median_monitor"
-        || canon === "most_shared" || canon === "day_traded" || canon === "ass_denominator" || canon === "trade_firsts" || canon === "playoff_odds"
+        || canon === "most_shared" || canon === "day_traded" || canon === "ass_denominator" || canon === "trade_firsts" || canon === "playoff_odds" || canon === "coulda_woulda_shoulda"
         || canon === "ring_leaders" || canon === "trade_web"
         || canon === "head_to_head") return true;
       return DATA_DOORS.indexOf(canon) >= 0 || DATA_DOORS.indexOf(id) >= 0;
@@ -8459,6 +8464,7 @@ const html = `<!DOCTYPE html>
         ass_denominator: '<path d="M12 3v18"/><path d="M5 8h14"/><path d="M7 16h10"/>',
         trade_firsts: '<path d="M7 8h10v8H7z"/><path d="M12 4v4M9 12h6"/>',
         playoff_odds: '<path d="M4 16l4-8 4 4 4-8 4 8"/><path d="M4 19h16"/>',
+        coulda_woulda_shoulda: '<path d="M5 12h14"/><path d="M9 8l-4 4 4 4"/><path d="M15 8l4 4-4 4"/>',
         ring_leaders: '<path d="M8 6h8v2.5l-1.2.8V11H9.2V9.3L8 8.5V6z"/><path d="M7 18h10"/><path d="M9 11v7M15 11v7M12 11v7"/>',
         trade_web: '<circle cx="6" cy="12" r="2"/><circle cx="12" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><circle cx="18" cy="12" r="2"/><path d="M8 12h2M12 8v2M12 14v2M14 12h2"/>',
         head_to_head: '<circle cx="8" cy="12" r="3"/><circle cx="16" cy="12" r="3"/><path d="M11 12h2"/>',
@@ -8551,7 +8557,7 @@ const html = `<!DOCTYPE html>
       } else if (id === "trade_firsts") {
         const lead = tradeFirstsBook && tradeFirstsBook.seats && tradeFirstsBook.seats[0];
         if (lead) fig = receiptDoorLeadFig(lead.name, String(lead.n_firsts != null ? lead.n_firsts : ""));
-      } else if (id === "playoff_odds") {
+      } else       if (id === "playoff_odds") {
         const seats = (projectedFinishBook && Array.isArray(projectedFinishBook.seats))
           ? projectedFinishBook.seats.slice() : [];
         seats.sort(function (a, b) {
@@ -8562,6 +8568,10 @@ const html = `<!DOCTYPE html>
         if (lead && Number.isFinite(Number(lead.mc_p_make))) {
           fig = receiptDoorLeadFig(lead.name, fmtOddsPct(lead.mc_p_make, lead.mc_make_n, lead.mc_n_sims));
         }
+      } else if (id === "coulda_woulda_shoulda") {
+        const lead = couldaWouldaShouldaBook && couldaWouldaShouldaBook.players
+          && couldaWouldaShouldaBook.players[0];
+        if (lead) fig = receiptDoorLeadFig(lead.name, lead.latest_pick != null ? ("#" + lead.latest_pick) : "Open");
       } else if (id === "median_monitor") {
         const lead = medianMonitorBook && medianMonitorBook.seats && medianMonitorBook.seats[0];
         if (lead) {
@@ -9353,6 +9363,7 @@ const html = `<!DOCTYPE html>
     function receiptPortalRows(id, q) {
       if (id === "pipeline") return pipelinePortalHtml();
       if (id === "trade_web") return tradeWebPortalHtml();
+      if (id === "coulda_woulda_shoulda") return couldaWouldaShouldaPortalHtml();
       if (id === "trade_firsts") return tradeFirstsPortalHtml(q);
       const needle = String(q || "").trim().toLowerCase();
       const hit = function (parts) {
@@ -10249,6 +10260,12 @@ const html = `<!DOCTYPE html>
             : "")
           + ". Mid-week games use the score as it stands plus remaining starter projections."
           + " Big number is make %. Subline shows miss % when it isn’t zero. Tap a seat for path counts.";
+      }
+      else if (id === "coulda_woulda_shoulda") {
+        const n = couldaWouldaShouldaBook && couldaWouldaShouldaBook.n_players;
+        caption = "Search any drafted player. See who went 2 picks ahead and 2 picks behind in that same draft."
+          + (n != null ? (" " + n + " drafted names on the tape.") : "")
+          + " Ahead = earlier overall picks. Behind = later overall picks.";
       }
       else if (id === "median_monitor") {
         const wk = medianMonitorBook && Array.isArray(medianMonitorBook.weeks)
@@ -12683,7 +12700,12 @@ const html = `<!DOCTYPE html>
       pipelinePos = "";
       tradeWebQ = "";
       tradeWebPickKey = "";
+      couldaWouldaShouldaQ = "";
+      couldaWouldaShouldaPickKey = "";
       tradeWebTxId = "";
+      couldaWouldaShouldaBook = null;
+      couldaWouldaShouldaQ = "";
+      couldaWouldaShouldaPickKey = "";
       headToHeadBook = null;
       overnight = null;
       overnightLoading = false;
@@ -12718,7 +12740,7 @@ const html = `<!DOCTYPE html>
       const gen = ++leagueLoadGen;
       const wantId = (activeLeague && activeLeague.sleeper_league_id) || "1315431339301806080";
       // Independent league JSON can load in parallel — sequential awaits were ~7 RTTs on cold boot.
-      const [membersRaw, leagueRaw, titlesRaw, marksRaw, newsRaw, votesRaw, picksRaw, cuffsRaw, calcRaw, cosRaw, peRaw, dirRaw, weekRaw, finishesRaw, projFinishRaw, seasonArcsRaw, managerArchRaw, bestBallHypeRaw, biggestChokerRaw, closestGamesRaw, hardestScheduleRaw, medianMonitorRaw, mostSharedRaw, dayTradedRaw, assDenominatorRaw, tradeFirstsRaw, ringLeadersRaw, tradeWebRaw, bestWaiverRaw, cornerstoneTradesRaw, pipelineRaw, headToHeadRaw] = await Promise.all([
+      const [membersRaw, leagueRaw, titlesRaw, marksRaw, newsRaw, votesRaw, picksRaw, cuffsRaw, calcRaw, cosRaw, peRaw, dirRaw, weekRaw, finishesRaw, projFinishRaw, seasonArcsRaw, managerArchRaw, bestBallHypeRaw, biggestChokerRaw, closestGamesRaw, hardestScheduleRaw, medianMonitorRaw, mostSharedRaw, dayTradedRaw, assDenominatorRaw, tradeFirstsRaw, ringLeadersRaw, tradeWebRaw, couldaWouldaShouldaRaw, bestWaiverRaw, cornerstoneTradesRaw, pipelineRaw, headToHeadRaw] = await Promise.all([
         getLeagueJson("members.json"),
         getLeagueJson("league.json"),
         getLeagueJson("titles.json").catch(() => ({ titles: [] })),
@@ -12747,6 +12769,7 @@ const html = `<!DOCTYPE html>
         getLeagueJson("trade-firsts.json").catch(() => null),
         getLeagueJson("ring-leaders.json").catch(() => null),
         getLeagueJson("trade-web.json").catch(() => null),
+        getLeagueJson("coulda-woulda-shoulda.json").catch(() => null),
         getLeagueJson("best-waiver-pickups.json").catch(() => null),
         getLeagueJson("cornerstone-trades.json").catch(() => null),
         getLeagueJson("pipeline.json").catch(() => null),
@@ -12876,6 +12899,10 @@ const html = `<!DOCTYPE html>
         tradeWebFullLoading = "";
         tradeWebFocusKey = "";
       } catch (err) { tradeWebBook = null; }
+      try {
+        couldaWouldaShouldaBook = couldaWouldaShouldaRaw && Number(couldaWouldaShouldaRaw.v) >= 1
+          && Array.isArray(couldaWouldaShouldaRaw.players) ? couldaWouldaShouldaRaw : null;
+      } catch (err) { couldaWouldaShouldaBook = null; }
       try {
         bestWaiverPickupsBook = bestWaiverRaw && Number(bestWaiverRaw.v) >= 4
           && Array.isArray(bestWaiverRaw.to_today) && Array.isArray(bestWaiverRaw.to_peak)
@@ -14182,6 +14209,8 @@ const html = `<!DOCTYPE html>
       pipelinePos = "";
       tradeWebQ = "";
       tradeWebPickKey = "";
+      couldaWouldaShouldaQ = "";
+      couldaWouldaShouldaPickKey = "";
       tradeWebTxId = "";
       receiptH2hA = "";
       receiptH2hB = "";
@@ -14546,6 +14575,13 @@ const html = `<!DOCTYPE html>
         const after = src.indexOf("trade_firsts");
         if (after >= 0) src.splice(after + 1, 0, "playoff_odds");
         else src.push("playoff_odds");
+      }
+      // Dynasty: add Coulda woulda shoulda after Playoff odds — never replace a tile.
+      if (dynasty && src.indexOf("coulda_woulda_shoulda") < 0 && dataDashById("coulda_woulda_shoulda")
+        && src.length < DATA_DASH_MAX) {
+        const after = src.indexOf("playoff_odds");
+        if (after >= 0) src.splice(after + 1, 0, "coulda_woulda_shoulda");
+        else src.push("coulda_woulda_shoulda");
       }
       if (dynasty && src.indexOf("trade_helper") < 0 && dataDashById("trade_helper")) {
         const vs = src.indexOf("vs_you");
@@ -17854,6 +17890,117 @@ const html = `<!DOCTYPE html>
         + list;
     }
 
+    function couldaWouldaShouldaPlayerByKey(key) {
+      const want = String(key || "");
+      if (!want || !couldaWouldaShouldaBook || !Array.isArray(couldaWouldaShouldaBook.players)) return null;
+      for (let i = 0; i < couldaWouldaShouldaBook.players.length; i++) {
+        const p = couldaWouldaShouldaBook.players[i];
+        if (String(p.key) === want || String(p.player_id) === want) return p;
+      }
+      return null;
+    }
+
+    function couldaWouldaShouldaSearchHits(q, limit) {
+      const needle = String(q || "").trim().toLowerCase();
+      if (!needle || !couldaWouldaShouldaBook || !Array.isArray(couldaWouldaShouldaBook.players)) return [];
+      const out = [];
+      for (let i = 0; i < couldaWouldaShouldaBook.players.length; i++) {
+        const p = couldaWouldaShouldaBook.players[i];
+        const hay = String(p.name || "").toLowerCase();
+        if (hay.indexOf(needle) < 0) continue;
+        out.push(p);
+        if (out.length >= (limit || 25)) break;
+      }
+      return out;
+    }
+
+    function couldaNeighborLine(n) {
+      if (!n) return "—";
+      return "#" + (n.pick_no != null ? n.pick_no : "—")
+        + " · " + (n.name || "—")
+        + (n.by ? (" · " + n.by) : "");
+    }
+
+    function couldaWouldaShouldaPlayerHtml(player) {
+      if (!player) return "";
+      let html = '<div class="pf-why">';
+      html += '<p class="pf-why-h">' + esc(player.name || "Player") + "</p>";
+      html += '<p class="caption">Drafted '
+        + esc(String(player.n_drafts != null ? player.n_drafts : 0))
+        + " time" + ((Number(player.n_drafts) || 0) === 1 ? "" : "s")
+        + ". Ahead = two earlier picks. Behind = two later picks.</p>";
+      (player.seasons || []).forEach(function (s) {
+        html += '<p class="pf-why-h">' + esc(String(s.season || ""))
+          + " · overall #" + esc(String(s.pick_no != null ? s.pick_no : "—"))
+          + (s.by ? (" · " + esc(s.by)) : "")
+          + "</p>";
+        html += "<p><b>2 ahead</b></p>";
+        if (!(s.ahead || []).length) {
+          html += '<p class="caption">No earlier picks (top of the board).</p>';
+        } else {
+          html += "<p>" + (s.ahead || []).map(function (n) {
+            return esc(couldaNeighborLine(n));
+          }).join("<br>") + "</p>";
+        }
+        html += "<p><b>2 behind</b></p>";
+        if (!(s.behind || []).length) {
+          html += '<p class="caption">No later picks (end of the board).</p>';
+        } else {
+          html += "<p>" + (s.behind || []).map(function (n) {
+            return esc(couldaNeighborLine(n));
+          }).join("<br>") + "</p>";
+        }
+      });
+      html += "</div>";
+      return html;
+    }
+
+    function couldaWouldaShouldaRowHtml(p) {
+      return '<button type="button" class="trade-web-pick-row" data-coulda-woulda-shoulda-pick="'
+        + esc(String(p.key || p.player_id || "")) + '">'
+        + '<div class="row-top"><div><div class="names">' + esc(p.name || "—") + "</div>"
+        + '<div class="date">' + esc(String(p.n_drafts != null ? p.n_drafts : 0))
+        + " draft" + ((Number(p.n_drafts) || 0) === 1 ? "" : "s")
+        + (p.latest_season ? (" · latest " + p.latest_season + " #" + (p.latest_pick != null ? p.latest_pick : "—")) : "")
+        + "</div></div>"
+        + '<div class="margin">' + esc(p.latest_pick != null ? ("#" + p.latest_pick) : "—") + "</div></div>"
+        + "</button>";
+    }
+
+    function couldaWouldaShouldaPortalHtml() {
+      if (!couldaWouldaShouldaBook) {
+        return '<p class="caption">Coulda woulda shoulda book not loaded yet.</p>';
+      }
+      const picked = couldaWouldaShouldaPlayerByKey(couldaWouldaShouldaPickKey);
+      if (picked) {
+        return '<div class="trade-web-search">'
+          + '<p class="caption"><button type="button" class="chip back" data-coulda-woulda-shoulda-back="1">'
+          + "← Players</button> " + esc(picked.name) + "</p></div>"
+          + couldaWouldaShouldaPlayerHtml(picked);
+      }
+      const q = String(couldaWouldaShouldaQ || "");
+      let list = "";
+      if (q.trim()) {
+        const hits = couldaWouldaShouldaSearchHits(q, 25);
+        if (!hits.length) list = '<p class="caption">No drafted player matches.</p>';
+        else list = '<div class="pipeline-pos-list">'
+          + hits.map(couldaWouldaShouldaRowHtml).join("")
+          + "</div>";
+      } else {
+        const top = (couldaWouldaShouldaBook.players || []).slice(0, 20);
+        list = '<p class="caption">Search any drafted player. See who went 2 picks ahead and 2 picks behind.</p>'
+          + '<div class="pipeline-pos-list">'
+          + top.map(couldaWouldaShouldaRowHtml).join("")
+          + "</div>";
+      }
+      return '<div class="trade-web-search">'
+        + '<label class="receipt-look"><span>Player</span>'
+        + '<input type="search" class="cuffs-q" data-coulda-woulda-shoulda-q placeholder="Search a player — e.g. Bijan Robinson"'
+        + ' value="' + esc(q) + '" autocomplete="off" spellcheck="false" aria-label="Search a drafted player">'
+        + "</label></div>"
+        + list;
+    }
+
 
     function biggestChokerDetailHtml(seat) {
       if (!seat) return "";
@@ -21031,6 +21178,12 @@ const html = `<!DOCTYPE html>
           lead ? fmtOddsPct(lead.mc_p_make, lead.mc_make_n, lead.mc_n_sims) : "Open",
           lead ? ((lead.name || "Lead") + " · make / bye odds") : "Make top 6 · first-round bye");
       }
+      if (id === "coulda_woulda_shoulda") {
+        const n = couldaWouldaShouldaBook && couldaWouldaShouldaBook.n_players;
+        return dataDashHead(spec,
+          n != null ? String(n) : "Open",
+          "Search a pick · 2 ahead / 2 behind");
+      }
       if (id === "ring_leaders") {
         const lead = ringLeadersBook && ringLeadersBook.players && ringLeadersBook.players[0];
         return dataDashHead(spec,
@@ -21334,6 +21487,8 @@ const html = `<!DOCTYPE html>
         pipelinePos = "";
         tradeWebQ = "";
         tradeWebPickKey = "";
+        couldaWouldaShouldaQ = "";
+        couldaWouldaShouldaPickKey = "";
         tradeWebTxId = "";
         receiptH2hA = "";
         receiptH2hB = "";
@@ -27482,6 +27637,8 @@ const html = `<!DOCTYPE html>
         pipelinePos = "";
         tradeWebQ = "";
         tradeWebPickKey = "";
+        couldaWouldaShouldaQ = "";
+        couldaWouldaShouldaPickKey = "";
         tradeWebTxId = "";
         receiptH2hA = "";
         receiptH2hB = "";
@@ -39930,6 +40087,28 @@ const html = `<!DOCTYPE html>
         if (typeof render === "function") render();
         return;
       }
+      const couldaWouldaShouldaPickBtn = e.target.closest("[data-coulda-woulda-shoulda-pick]");
+      if (couldaWouldaShouldaPickBtn) {
+        e.preventDefault();
+        e.stopPropagation();
+        couldaWouldaShouldaPickKey = couldaWouldaShouldaPickBtn.getAttribute("data-coulda-woulda-shoulda-pick") || "";
+        receiptListWho = couldaWouldaShouldaPickKey || "";
+        couldaWouldaShouldaQ = "";
+        if (typeof syncUrl === "function") syncUrl();
+        if (typeof render === "function") render();
+        return;
+      }
+      const couldaWouldaShouldaBackBtn = e.target.closest("[data-coulda-woulda-shoulda-back]");
+      if (couldaWouldaShouldaBackBtn) {
+        e.preventDefault();
+        e.stopPropagation();
+        couldaWouldaShouldaPickKey = "";
+        receiptListWho = "";
+        focusNext = "[data-coulda-woulda-shoulda-q], .screen-h";
+        if (typeof syncUrl === "function") syncUrl();
+        if (typeof render === "function") render();
+        return;
+      }
       const tradeWebBackBtn = e.target.closest("[data-trade-web-back]");
       if (tradeWebBackBtn) {
         e.preventDefault();
@@ -42506,6 +42685,24 @@ const html = `<!DOCTYPE html>
         }
         return;
       }
+      const couldaWouldaShouldaQBox = e.target.closest("[data-coulda-woulda-shoulda-q]");
+      if (couldaWouldaShouldaQBox) {
+        couldaWouldaShouldaQ = couldaWouldaShouldaQBox.value || "";
+        couldaWouldaShouldaPickKey = "";
+        if (receiptListWho) {
+          receiptListWho = "";
+          if (typeof syncUrl === "function") syncUrl();
+        }
+        const start = couldaWouldaShouldaQBox.selectionStart;
+        const end = couldaWouldaShouldaQBox.selectionEnd;
+        render();
+        const back = document.querySelector("#app [data-coulda-woulda-shoulda-q]");
+        if (back) {
+          back.focus({ preventScroll: true });
+          try { back.setSelectionRange(start, end); } catch (err) { /* ignore */ }
+        }
+        return;
+      }
       const pipelineQBox = e.target.closest("[data-pipeline-q]");
       if (pipelineQBox) {
         pipelineQ = pipelineQBox.value || "";
@@ -44348,8 +44545,8 @@ if (!inline.includes("function dataDashHtml(")
   const reportBlock = inline.slice(reportStart, reportEnd);
   const reportIds = [...reportBlock.matchAll(/id: "([a-z0-9_]+)"/g)].map((m) => m[1]);
   const uniq = new Set(reportIds);
-  if (reportIds.length !== 59 || uniq.size !== 59) {
-    throw new Error("DATA_REPORTS must hold exactly 59 unique reports, found " + reportIds.length);
+  if (reportIds.length !== 60 || uniq.size !== 60) {
+    throw new Error("DATA_REPORTS must hold exactly 60 unique reports, found " + reportIds.length);
   }
   if (uniq.has("firsts_held") || inline.includes('lab: "Who has firsts"')
     || inline.includes('data-dash-open="firsts_held"')) {
@@ -44362,9 +44559,9 @@ if (!inline.includes("function dataDashHtml(")
     || !uniq.has("best_ball_hype") || !uniq.has("biggest_choker") || !uniq.has("waiver_winners")
     || !uniq.has("closest_games") || !uniq.has("hardest_schedule") || !uniq.has("ring_leaders")
     || !uniq.has("trade_web") || !uniq.has("median_monitor")
-    || !uniq.has("most_shared") || !uniq.has("day_traded") || !uniq.has("ass_denominator") || !uniq.has("trade_firsts") || !uniq.has("playoff_odds")
+    || !uniq.has("most_shared") || !uniq.has("day_traded") || !uniq.has("ass_denominator") || !uniq.has("trade_firsts") || !uniq.has("playoff_odds") || !uniq.has("coulda_woulda_shoulda")
     || !uniq.has("head_to_head")) {
-    throw new Error("DATA_REPORTS must include career, RS/playoff, pot, Manager avg finish, Projected finish, Season arcs, Manager type, Trade helper, Best Ball Hype, Biggest choker, Waiver winners, Closest games, Toughest schedule, Ring leaders, Trade web, Median monitor, Most shared, Day traded, Ass denominator, Trade FIRSTS, Playoff odds, and Head to head");
+    throw new Error("DATA_REPORTS must include career, RS/playoff, pot, Manager avg finish, Projected finish, Season arcs, Manager type, Trade helper, Best Ball Hype, Biggest choker, Waiver winners, Closest games, Toughest schedule, Ring leaders, Trade web, Median monitor, Most shared, Day traded, Ass denominator, Trade FIRSTS, Playoff odds, Coulda woulda shoulda, and Head to head");
   }
   const needIds = ["trade_helper", "fill_holes", "move_extras", "poach_cuffs", "stash_young",
     "my_block", "league_block", "block_fits"];
@@ -44378,7 +44575,7 @@ if (!inline.includes("function dataDashHtml(")
   const defStart = inline.indexOf("    const DATA_DASH_DEFAULT = [");
   const defEnd = inline.indexOf("];", defStart);
   const defIds = [...inline.slice(defStart, defEnd).matchAll(/"([a-z0-9_]+)"/g)].map((m) => m[1]);
-  if (defIds.length !== 27 || defIds.some((id) => !uniq.has(id))
+  if (defIds.length !== 28 || defIds.some((id) => !uniq.has(id))
     || defIds[0] !== "projected_finish" || defIds[1] !== "my_draft"
     || defIds[2] !== "manager_archetypes" || defIds[3] !== "season_arcs"
     || defIds[4] !== "my_trades"
@@ -44390,27 +44587,28 @@ if (!inline.includes("function dataDashHtml(")
     || defIds.indexOf("ass_denominator") < 0
     || defIds.indexOf("trade_firsts") < 0
     || defIds.indexOf("playoff_odds") < 0
+    || defIds.indexOf("coulda_woulda_shoulda") < 0
     || defIds.indexOf("firsts_held") >= 0) {
-    throw new Error("DATA_DASH_DEFAULT must be the 27 door tiles without Who has firsts");
+    throw new Error("DATA_DASH_DEFAULT must be the 28 door tiles without Who has firsts");
   }
   const doorStart = inline.indexOf("    const DATA_DOORS = [");
   const doorEnd = inline.indexOf("];", doorStart);
   const doorIds = [...inline.slice(doorStart, doorEnd).matchAll(/"([a-z0-9_]+)"/g)].map((m) => m[1]);
-  if (doorIds.length !== 27 || doorIds.join(",") !== defIds.join(",")) {
-    throw new Error("DATA_DOORS must match the 27 default door tiles");
+  if (doorIds.length !== 28 || doorIds.join(",") !== defIds.join(",")) {
+    throw new Error("DATA_DOORS must match the 28 default door tiles");
   }
   const resStart = inline.indexOf("    const DATA_DASH_RESEARCH = [");
   const resEnd = inline.indexOf("];", resStart);
   const resIds = [...inline.slice(resStart, resEnd).matchAll(/"([a-z0-9_]+)"/g)].map((m) => m[1]);
-  if (resIds.length !== 24 || resIds.some((id) => !uniq.has(id))) {
-    throw new Error("DATA_DASH_RESEARCH must be 24 catalog ids");
+  if (resIds.length !== 25 || resIds.some((id) => !uniq.has(id))) {
+    throw new Error("DATA_DASH_RESEARCH must be 25 catalog ids");
   }
   if (!resIds.includes("draft_board") || !resIds.includes("cornerstone_trades") || !resIds.includes("pipeline")
     || !resIds.includes("closest_games") || !resIds.includes("hardest_schedule")
     || !resIds.includes("ring_leaders") || !resIds.includes("trade_web")
     || !resIds.includes("median_monitor")
-    || !resIds.includes("most_shared") || !resIds.includes("day_traded") || !resIds.includes("ass_denominator") || !resIds.includes("trade_firsts") || !resIds.includes("playoff_odds")) {
-    throw new Error("DATA_DASH_RESEARCH must keep draft_board, cornerstone_trades, pipeline, closest_games, hardest_schedule, ring_leaders, trade_web, median_monitor, most_shared, day_traded, ass_denominator, trade_firsts, playoff_odds");
+    || !resIds.includes("most_shared") || !resIds.includes("day_traded") || !resIds.includes("ass_denominator") || !resIds.includes("trade_firsts") || !resIds.includes("playoff_odds") || !resIds.includes("coulda_woulda_shoulda")) {
+    throw new Error("DATA_DASH_RESEARCH must keep draft_board, cornerstone_trades, pipeline, closest_games, hardest_schedule, ring_leaders, trade_web, median_monitor, most_shared, day_traded, ass_denominator, trade_firsts, playoff_odds, coulda_woulda_shoulda");
   }
   const banned = ["best10", "worst10", "bag_total", "realized", "win_now", "investor"];
   if (reportIds.some((id) => banned.includes(id))) {
@@ -44473,6 +44671,9 @@ if (!inline.includes("function dataDashHtml(")
   }
   if (!uniq.has("playoff_odds") || defIds[26] !== "playoff_odds" || doorIds[26] !== "playoff_odds") {
     throw new Error("Playoff odds must be default board tile 27 (League Data door)");
+  }
+  if (!uniq.has("coulda_woulda_shoulda") || defIds[27] !== "coulda_woulda_shoulda" || doorIds[27] !== "coulda_woulda_shoulda") {
+    throw new Error("Coulda woulda shoulda must be default board tile 28 (League Data door)");
   }
   if (!inline.includes('id: "closest_games"')
     || !inline.includes('lab: "Closest games"')
@@ -44565,6 +44766,19 @@ if (!inline.includes("function dataDashHtml(")
     || !fnSrc("dataDashMigrateMyPicks").includes('src.splice(after + 1, 0, "playoff_odds")')
     || fnSrc("dataDashMigrateMyPicks").includes('src[at] = "playoff_odds"')) {
     throw new Error("Playoff odds door must ship exact make/bye fractions, expand detail, and add-only dynasty migrate");
+  }
+
+  if (!inline.includes('id: "coulda_woulda_shoulda"')
+    || !inline.includes('lab: "Coulda woulda shoulda"')
+    || !inline.includes("function couldaWouldaShouldaPortalHtml(")
+    || !inline.includes('getLeagueJson("coulda-woulda-shoulda.json")')
+    || !inline.includes('data-coulda-woulda-shoulda-q')
+    || !inline.includes('data-coulda-woulda-shoulda-pick="')
+    || !inline.includes("couldaWouldaShouldaPickKey")
+    || !inline.includes('canon === "coulda_woulda_shoulda"')
+    || !fnSrc("dataDashMigrateMyPicks").includes('src.splice(after + 1, 0, "coulda_woulda_shoulda")')
+    || fnSrc("dataDashMigrateMyPicks").includes('src[at] = "coulda_woulda_shoulda"')) {
+    throw new Error("Coulda woulda shoulda door must ship book load, player search portal, and add-only dynasty migrate");
   }
   if (!inline.includes('id: "trade_web"')
     || !inline.includes('lab: "Trade web"')
@@ -45568,7 +45782,7 @@ if (!inline.includes('id: "waiver_winners"')
   || !inline.includes('"waiver_winners", "my_draft"')
   || !inline.includes('"waiver_winners", "cornerstone_trades"')
   || !fnSrc("receiptDoorCanon").includes('best_waiver_pickups')
-  || !inline.includes("const DATA_DASH_MAX = 27")) {
+  || !inline.includes("const DATA_DASH_MAX = 28")) {
   throw new Error("Waiver winners must stay on League Data with three top-10 bands");
 }
 if (!inline.includes('id: "cornerstone_trades"')

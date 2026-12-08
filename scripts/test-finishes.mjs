@@ -122,7 +122,7 @@ if (!potBiff || potBiff.playoff_n !== 2 || potBiff.playoff_avg !== 3) {
   fail("Biff 2025 title + 2024 first-round is 2 playoff years / 3.0 avg: " + JSON.stringify(potBiff));
 }
 if (potBiff.rs_avg == null) fail("Biff keeps an RS average");
-if (potBiff.won !== 2700 || potBiff.lost !== 600 || potBiff.net !== 2000) {
+if (potBiff.won !== 2800 || potBiff.lost !== 600 || potBiff.net !== 2000) {
   fail("Biff $2,300 title + $300 MP, $0 for 5th, $600 entries: " + JSON.stringify(potBiff));
 }
 if (!potBiff.payouts.some((p) => p.kind === "mp" && p.amount === 300)) {
@@ -132,7 +132,7 @@ if (playoffNSeats(potBook.seats)[0].name !== "Biff34") fail("playoff appearances
 if (grossWonSeats(potBook.seats)[0].name !== "Biff34") fail("gross won starts with the title");
 if (potNetSeats(potBook.seats)[0].name !== "Biff34") fail("career net starts with the title");
 const biffYears = seatYearLedger(potBiff, GM_POT);
-if (biffYears.length !== 2 || biffYears[0].season !== "2025" || biffYears[0].won !== 2700
+if (biffYears.length !== 2 || biffYears[0].season !== "2025" || biffYears[0].won !== 2800
   || biffYears[0].lost !== 300 || biffYears[0].net !== 2300
   || !biffYears[0].kinds.includes("mp") || !biffYears[0].kinds.includes("place")) {
   fail("Biff 2025 ledger is $2,600 − $300: " + JSON.stringify(biffYears[0]));

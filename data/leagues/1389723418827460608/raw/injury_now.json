@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-08",
-  "n": 31,
+  "as_of": "2026-12-09",
+  "n": 33,
   "players": {
     "1479": {
       "name": "Keenan Allen",
@@ -37,6 +37,13 @@
       "team": "SF",
       "pos": "WR"
     },
+    "6786": {
+      "name": "CeeDee Lamb",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "DAL",
+      "pos": "WR"
+    },
     "6801": {
       "name": "Tee Higgins",
       "injury_status": "Out",
@@ -49,6 +56,13 @@
       "injury_status": "Out",
       "status": "Active",
       "team": "PIT",
+      "pos": "RB"
+    },
+    "7588": {
+      "name": "Javonte Williams",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "DAL",
       "pos": "RB"
     },
     "8112": {

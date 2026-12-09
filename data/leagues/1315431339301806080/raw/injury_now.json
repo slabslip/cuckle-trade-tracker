@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-08",
-  "n": 101,
+  "as_of": "2026-12-09",
+  "n": 102,
   "players": {
     "421": {
       "name": "Matthew Stafford",
@@ -51,13 +51,6 @@
       "team": "ARI",
       "pos": "RB"
     },
-    "4454": {
-      "name": "Kendrick Bourne",
-      "injury_status": "IR",
-      "status": "Inactive",
-      "team": "ARI",
-      "pos": "WR"
-    },
     "4881": {
       "name": "Lamar Jackson",
       "injury_status": "IR",
@@ -98,6 +91,13 @@
       "injury_status": "IR",
       "status": "Inactive",
       "team": "WAS",
+      "pos": "WR"
+    },
+    "6786": {
+      "name": "CeeDee Lamb",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "DAL",
       "pos": "WR"
     },
     "6801": {
@@ -148,6 +148,13 @@
       "status": "Active",
       "team": "BAL",
       "pos": "WR"
+    },
+    "7588": {
+      "name": "Javonte Williams",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "DAL",
+      "pos": "RB"
     },
     "8110": {
       "name": "Jake Ferguson",

@@ -49568,6 +49568,22 @@
     }
   },
   {
+    "transaction_id": "1436139345345007616",
+    "type": "free_agent",
+    "league_id": "1315431339301806080",
+    "season": "2026",
+    "week": 13,
+    "created": 1796764811411,
+    "date": "2026-12-08",
+    "roster_ids": [
+      3
+    ],
+    "adds": {},
+    "drops": {
+      "4454": 3
+    }
+  },
+  {
     "transaction_id": "1436117877403947008",
     "type": "free_agent",
     "league_id": "1315431339301806080",

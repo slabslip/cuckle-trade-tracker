@@ -1984,6 +1984,67 @@
       color: var(--text); line-height: 1.4;
     }
     .pf-why p:last-child { margin-bottom: 0; }
+    .roster-duo {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 10px;
+      margin: 8px 0 0;
+    }
+    .roster-duo-col {
+      min-width: 0;
+      padding: 10px 10px 8px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: #141416;
+    }
+    .roster-duo-h {
+      margin: 0 0 8px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--dim);
+      line-height: 1.3;
+    }
+    .roster-duo-score {
+      display: block;
+      margin-top: 2px;
+      font-size: 1.15rem;
+      font-weight: 850;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      text-transform: none;
+    }
+    .roster-duo-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 6px;
+      margin: 0 0 5px;
+      font-size: 0.78rem;
+      font-weight: 650;
+      line-height: 1.3;
+      color: var(--text);
+    }
+    .roster-duo-row:last-child { margin-bottom: 0; }
+    .roster-duo-name { min-width: 0; overflow-wrap: anywhere; }
+    .roster-duo-pos {
+      color: var(--dim);
+      font-weight: 700;
+      font-size: 0.7rem;
+    }
+    .roster-duo-pts {
+      flex: 0 0 auto;
+      font-variant-numeric: tabular-nums;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .roster-duo-empty {
+      margin: 0;
+      font-size: 0.75rem;
+      font-weight: 650;
+      color: var(--dim);
+    }
     .pf-why-head {
       display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
       margin: 0 0 10px;
@@ -5276,7 +5337,7 @@
     let lens = "t0";
     let runLens = "y2";
     let lensPicker = "trade";
-    const DATA_V = "rosterChangesv20261208220000";
+    const DATA_V = "rosterSideBySidev20261209010000";
     /**
      * League home's five lists, in one place. They used to be five accordion packs stacked down
      * the screen, each with its own header and any number of them expanded at once; they are now
@@ -5439,7 +5500,7 @@
       { id: "trade_firsts", lab: "Trade FIRSTS", desk: "lists", group: "memory", size: "full", why: "Pick a seat, then every deal where they sent a first-round draft pick." },
       { id: "playoff_odds", lab: "Playoff odds", desk: "lists", group: "who", size: "full", why: "This season’s Monte Carlo odds to make the top six and to seed a first-round bye (1–2). Same paths as Expected finish." },
       { id: "coulda_woulda_shoulda", lab: "Coulda woulda shoulda", desk: "lists", group: "memory", size: "full", why: "Search any drafted player. See who went 2 picks ahead and 2 picks behind in that draft." },
-      { id: "roster_changes", lab: "Roster changes", desk: "lists", group: "memory", size: "full", why: "Week 1 roster vs the latest finished week. Ranked by turnover. Tap a seat for kept, out, and in." },
+      { id: "roster_changes", lab: "Roster changes", desk: "lists", group: "memory", size: "full", why: "Week 1 starters vs current starters, side by side, with the same week’s projected scores. Tap a seat for both lineups." },
       { id: "head_to_head", lab: "Head to head", desk: "lists", group: "who", size: "full", why: "All-time W-L between two seats. Pick both teams — regular season and playoffs, every year on the book." },
       { id: "draft_board", lab: "Draft capital", desk: "draft", size: "full", why: "Who still holds future firsts." },
       { id: "cuffs_board", lab: "Depth cuffs", desk: "cuffs", size: "full", why: "Who insures starters, and who does not." },
@@ -6368,11 +6429,11 @@
           return {
             key: String(s.key || s.user_id || i),
             name: s.name,
-            metric: s.metric || ((s.churn != null ? s.churn : "—") + " moves"),
-            sub: (s.sub || ((s.gone_n != null ? s.gone_n : "—") + " out · "
-              + (s.added_n != null ? s.added_n : "—") + " in · "
-              + (s.kept_n != null ? s.kept_n : "—") + " kept"))
-              + " · tap for roster",
+            metric: s.metric || (
+              (s.w1_proj != null ? s.w1_proj : "—") + " → "
+              + (s.now_proj != null ? s.now_proj : "—")
+            ),
+            sub: s.sub || "tap for lineups",
             rank: Number(s.rank) || (i + 1),
             seat: s,
           };
@@ -8637,7 +8698,13 @@
       } else if (id === "roster_changes") {
         const lead = rosterChangesBook && rosterChangesBook.seats
           && rosterChangesBook.seats[0];
-        if (lead) fig = receiptDoorLeadFig(lead.name, lead.churn != null ? (lead.churn + " moves") : "Open");
+        if (lead) {
+          const pair = (lead.w1_proj != null || lead.now_proj != null)
+            ? ((lead.w1_proj != null ? lead.w1_proj : "—") + " → "
+              + (lead.now_proj != null ? lead.now_proj : "—"))
+            : "Open";
+          fig = receiptDoorLeadFig(lead.name, pair);
+        }
       } else if (id === "median_monitor") {
         const lead = medianMonitorBook && medianMonitorBook.seats && medianMonitorBook.seats[0];
         if (lead) {
@@ -10305,12 +10372,11 @@
           + " Hellscape = hardest · Cupcake = easiest. Rebuilds each week. Tap a seat for the remaining slate.";
       }
       else if (id === "roster_changes") {
-        const start = rosterChangesBook && rosterChangesBook.start_week;
-        const end = rosterChangesBook && rosterChangesBook.end_week;
-        caption = "Every seat ranked by roster turnover since Week 1."
-          + " Big number is out + in."
-          + (start != null && end != null ? (" Week " + start + " → week " + end + ".") : "")
-          + " Tap a seat for still here, out, and in.";
+        const proj = rosterChangesBook && rosterChangesBook.proj_week;
+        caption = "Week 1 starters vs current starters, side by side."
+          + " Big number is projected score then → now"
+          + (proj != null ? (" (both use week " + proj + " projections)") : "")
+          + ". Tap a seat for both lineups.";
       }
       else if (id === "most_shared") {
         caption = "Players on the most different rosters — draft, trades, and the wire. Big number is seat count. Tap a player for every roster.";
@@ -16729,33 +16795,43 @@
 
     function rosterChangesDetailHtml(seat) {
       if (!seat) return "";
-      function playerLine(p) {
-        return "<p>" + esc(p.name || "—")
-          + (p.pos ? (" · " + esc(p.pos)) : "")
-          + "</p>";
+      function colHtml(lab, total, rows) {
+        let h = '<div class="roster-duo-col">';
+        h += '<p class="roster-duo-h">' + esc(lab)
+          + '<span class="roster-duo-score">'
+          + esc(total != null ? String(total) : "—")
+          + "</span></p>";
+        const list = rows || [];
+        if (!list.length) {
+          h += '<p class="roster-duo-empty">No starters on the book.</p>';
+        } else {
+          list.forEach(function (p) {
+            h += '<div class="roster-duo-row"><span class="roster-duo-name">'
+              + esc(p.name || "—")
+              + (p.pos ? (' <span class="roster-duo-pos">' + esc(p.pos) + "</span>") : "")
+              + '</span><span class="roster-duo-pts">'
+              + esc(p.proj != null ? String(p.proj) : "—")
+              + "</span></div>";
+          });
+        }
+        h += "</div>";
+        return h;
       }
+      const projWeek = seat.proj_week != null ? seat.proj_week
+        : (rosterChangesBook && rosterChangesBook.proj_week);
+      const endLab = seat.end_week != null ? ("Week " + seat.end_week) : "Now";
       let html = '<div class="pf-why">';
-      html += '<p class="pf-why-h">In plain English</p>';
-      html += "<p><b>" + esc(seat.name || "Seat") + "</b> · #" + esc(String(seat.rank || "—"))
-        + " most remodeled · " + esc(String(seat.churn != null ? seat.churn : "—"))
-        + " moves"
-        + (seat.start_week != null && seat.end_week != null
-          ? (" (W" + esc(String(seat.start_week)) + "→W" + esc(String(seat.end_week)) + ")")
-          : "")
-        + ".</p>";
+      html += '<p class="pf-why-h">Side by side</p>';
       if (seat.thesis) html += "<p>" + esc(seat.thesis) + "</p>";
-      html += '<p class="pf-why-h">Still here (' + esc(String(seat.kept_n != null ? seat.kept_n : 0)) + ")</p>";
-      const kept = seat.kept || [];
-      if (!kept.length) html += '<p class="caption">Nobody left from Week 1.</p>';
-      else kept.forEach(function (p) { html += playerLine(p); });
-      html += '<p class="pf-why-h">Out since Week 1 (' + esc(String(seat.gone_n != null ? seat.gone_n : 0)) + ")</p>";
-      const gone = seat.gone || [];
-      if (!gone.length) html += '<p class="caption">No exits.</p>';
-      else gone.forEach(function (p) { html += playerLine(p); });
-      html += '<p class="pf-why-h">In since Week 1 (' + esc(String(seat.added_n != null ? seat.added_n : 0)) + ")</p>";
-      const added = seat.added || [];
-      if (!added.length) html += '<p class="caption">No arrivals.</p>';
-      else added.forEach(function (p) { html += playerLine(p); });
+      else {
+        html += "<p><b>" + esc(seat.name || "Seat") + "</b>"
+          + (projWeek != null ? (" · W" + esc(String(projWeek)) + " projections on both lineups") : "")
+          + ".</p>";
+      }
+      html += '<div class="roster-duo">'
+        + colHtml("Week 1", seat.w1_proj, seat.w1_starters)
+        + colHtml(endLab, seat.now_proj, seat.now_starters)
+        + "</div>";
       html += "</div>";
       return html;
     }
@@ -21423,9 +21499,13 @@
       }
       if (id === "roster_changes") {
         const lead = rosterChangesBook && rosterChangesBook.seats && rosterChangesBook.seats[0];
+        const pair = lead && (lead.w1_proj != null || lead.now_proj != null)
+          ? ((lead.w1_proj != null ? lead.w1_proj : "—") + " → "
+            + (lead.now_proj != null ? lead.now_proj : "—"))
+          : "Open";
         return dataDashHead(spec,
-          lead && lead.churn != null ? String(lead.churn) : "Open",
-          lead ? ((lead.name || "Lead") + " · roster moves") : "Week 1 → now · turnover");
+          pair,
+          lead ? ((lead.name || "Lead") + " · W1 vs now proj") : "Week 1 vs now · projected");
       }
       if (id === "ring_leaders") {
         const lead = ringLeadersBook && ringLeadersBook.players && ringLeadersBook.players[0];

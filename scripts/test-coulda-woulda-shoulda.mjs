@@ -24,7 +24,7 @@ for (const need of [
   'data-coulda-woulda-shoulda-q',
   'data-coulda-woulda-shoulda-pick="',
   'getLeagueJson("coulda-woulda-shoulda.json")',
-  "const DATA_DASH_MAX = 28",
+  "const DATA_DASH_MAX = 29",
   'src.splice(after + 1, 0, "coulda_woulda_shoulda")',
   "2 ahead",
   "2 behind",
@@ -36,8 +36,8 @@ for (const need of [
   const def = (page.match(/const DATA_DASH_DEFAULT = \[([\s\S]*?)\];/) || [])[1] || "";
   const doorIds = [...doors.matchAll(/"([a-z0-9_]+)"/g)].map((m) => m[1]);
   const defIds = [...def.matchAll(/"([a-z0-9_]+)"/g)].map((m) => m[1]);
-  if (doorIds.length !== 28 || defIds.length !== 28) {
-    fail("DATA_DOORS / DEFAULT must be 28 tiles, got " + doorIds.length + "/" + defIds.length);
+  if (doorIds.length !== 29 || defIds.length !== 29) {
+    fail("DATA_DOORS / DEFAULT must be 29 tiles, got " + doorIds.length + "/" + defIds.length);
   }
   if (doorIds[27] !== "coulda_woulda_shoulda" || defIds[27] !== "coulda_woulda_shoulda") {
     fail("Coulda woulda shoulda must be door tile 28");

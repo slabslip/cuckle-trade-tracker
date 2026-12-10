@@ -66,6 +66,7 @@ const steps = [
   ["build-closest-games.mjs", leagueId],
   ["build-hardest-schedule.mjs", leagueId],
   ["build-roster-changes.mjs", leagueId],
+  ["build-season-upside.mjs", leagueId],
   ["build-median-monitor.mjs", leagueId],
   ["build-ring-leaders.mjs", leagueId],
   ["build-trade-web.mjs", leagueId],

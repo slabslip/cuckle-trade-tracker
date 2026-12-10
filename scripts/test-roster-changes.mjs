@@ -26,7 +26,7 @@ for (const need of [
   'closest("[data-roster-changes-open]")',
   'getLeagueJson("roster-changes.json")',
   "rosterChangesOpenKey",
-  "const DATA_DASH_MAX = 29",
+  "const DATA_DASH_MAX = 30",
   'src.splice(after + 1, 0, "roster_changes")',
 ]) {
   if (!page.includes(need) && !gen.includes(need)) fail("missing: " + need);
@@ -36,8 +36,8 @@ for (const need of [
   const def = (page.match(/const DATA_DASH_DEFAULT = \[([\s\S]*?)\];/) || [])[1] || "";
   const doorIds = [...doors.matchAll(/"([a-z0-9_]+)"/g)].map((m) => m[1]);
   const defIds = [...def.matchAll(/"([a-z0-9_]+)"/g)].map((m) => m[1]);
-  if (doorIds.length !== 29 || defIds.length !== 29) {
-    fail("DATA_DOORS / DEFAULT must be 29 tiles, got " + doorIds.length + "/" + defIds.length);
+  if (doorIds.length !== 30 || defIds.length !== 30) {
+    fail("DATA_DOORS / DEFAULT must be 30 tiles, got " + doorIds.length + "/" + defIds.length);
   }
   if (doorIds[28] !== "roster_changes" || defIds[28] !== "roster_changes") {
     fail("Roster changes must be door tile 29");
@@ -90,7 +90,7 @@ if (!fs.existsSync(design)) fail("missing " + design);
 console.log(JSON.stringify({
   ok: true,
   lab: "Roster changes",
-  doors: 29,
+  doors: 30,
   season: book.season,
   start_week: book.start_week,
   end_week: book.end_week,

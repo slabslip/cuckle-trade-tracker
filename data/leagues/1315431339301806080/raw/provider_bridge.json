@@ -1,6 +1,6 @@
 {
   "espn_authorized": false,
-  "espn_reason": null,
+  "espn_reason": "espn_no_season_payload",
   "espn_seasons": [],
   "sleeper_seasons": [
     "2026",

@@ -26,7 +26,7 @@ for (const need of [
   'closest("[data-day-traded-open]")',
   'getLeagueJson("day-traded.json")',
   "dayTradedOpenKey",
-  "const DATA_DASH_MAX = 29",
+  "const DATA_DASH_MAX = 30",
   'src.splice(after + 1, 0, "day_traded")',
 ]) {
   if (!page.includes(need) && !gen.includes(need)) fail("missing: " + need);
@@ -36,8 +36,8 @@ for (const need of [
   const def = (page.match(/const DATA_DASH_DEFAULT = \[([\s\S]*?)\];/) || [])[1] || "";
   const doorIds = [...doors.matchAll(/"([a-z0-9_]+)"/g)].map((m) => m[1]);
   const defIds = [...def.matchAll(/"([a-z0-9_]+)"/g)].map((m) => m[1]);
-  if (doorIds.length !== 29 || defIds.length !== 29) {
-    fail("DATA_DOORS / DEFAULT must be 29 tiles, got " + doorIds.length + "/" + defIds.length);
+  if (doorIds.length !== 30 || defIds.length !== 30) {
+    fail("DATA_DOORS / DEFAULT must be 30 tiles, got " + doorIds.length + "/" + defIds.length);
   }
   if (doorIds[23] !== "day_traded" || defIds[23] !== "day_traded") {
     fail("Day traded must be door tile 24");

@@ -1,26 +1,32 @@
 [
   {
-    "as_of": "2026-11-05",
+    "as_of": "2026-12-10",
     "source": "latest",
+    "players": 588,
+    "picks": 85
+  },
+  {
+    "as_of": "2026-12-04",
+    "source": "d791c8f",
+    "players": 588,
+    "picks": 85
+  },
+  {
+    "as_of": "2026-11-27",
+    "source": "a8326e4",
+    "players": 743,
+    "picks": 85
+  },
+  {
+    "as_of": "2026-10-30",
+    "source": "5a728e1",
     "players": 527,
     "picks": 85
   },
   {
-    "as_of": "2026-10-20",
-    "source": "latest",
-    "players": 417,
-    "picks": 85
-  },
-  {
-    "as_of": "2026-09-30",
-    "source": "latest",
+    "as_of": "2026-09-25",
+    "source": "f059325",
     "players": 344,
-    "picks": 85
-  },
-  {
-    "as_of": "2026-09-01",
-    "source": "latest",
-    "players": 530,
     "picks": 85
   },
   {
@@ -32,7 +38,7 @@
   {
     "as_of": "2026-07-31",
     "source": "40b8c89",
-    "players": 637,
+    "players": 636,
     "picks": 85
   },
   {

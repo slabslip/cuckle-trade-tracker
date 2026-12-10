@@ -1,0 +1,75 @@
+{
+  "espn_league_id": "35763180",
+  "sleeper_league_id": "1315431339301806080",
+  "cookie": false,
+  "cookie_debug": {
+    "s2_len": 0,
+    "swid_len": 0,
+    "swid_uuid": false
+  },
+  "authorized": false,
+  "reason": "espn_no_season_payload",
+  "seasons": [],
+  "tried": [
+    {
+      "season": 2024,
+      "status": 404
+    },
+    {
+      "season": 2023,
+      "status": 404
+    },
+    {
+      "season": 2022,
+      "status": 404
+    },
+    {
+      "season": 2021,
+      "status": 404
+    },
+    {
+      "season": 2020,
+      "status": 404
+    },
+    {
+      "season": 2019,
+      "status": 404
+    },
+    {
+      "season": 2018,
+      "status": 404
+    },
+    {
+      "season": 2017,
+      "status": 404
+    },
+    {
+      "season": 2016,
+      "status": 404
+    },
+    {
+      "season": 2015,
+      "status": 404
+    },
+    {
+      "season": 2014,
+      "status": 404
+    },
+    {
+      "season": 2013,
+      "status": 404
+    },
+    {
+      "season": 2012,
+      "status": 404
+    },
+    {
+      "season": 2011,
+      "status": 404
+    },
+    {
+      "season": 2010,
+      "status": 404
+    }
+  ]
+}

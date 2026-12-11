@@ -27,7 +27,7 @@ for (const need of [
   'closest("[data-trade-firsts-seat]")',
   'getLeagueJson("trade-firsts.json")',
   "receiptTradeFirstsSeat",
-  "const DATA_DASH_MAX = 31",
+  "const DATA_DASH_MAX = 32",
   'src.splice(after + 1, 0, "trade_firsts")',
 ]) {
   if (!page.includes(need) && !gen.includes(need)) fail("missing: " + need);
@@ -37,8 +37,8 @@ for (const need of [
   const def = (page.match(/const DATA_DASH_DEFAULT = \[([\s\S]*?)\];/) || [])[1] || "";
   const doorIds = [...doors.matchAll(/"([a-z0-9_]+)"/g)].map((m) => m[1]);
   const defIds = [...def.matchAll(/"([a-z0-9_]+)"/g)].map((m) => m[1]);
-  if (doorIds.length !== 31 || defIds.length !== 31) {
-    fail("DATA_DOORS / DEFAULT must be 31 tiles, got " + doorIds.length + "/" + defIds.length);
+  if (doorIds.length !== 32 || defIds.length !== 32) {
+    fail("DATA_DOORS / DEFAULT must be 32 tiles, got " + doorIds.length + "/" + defIds.length);
   }
   if (doorIds[25] !== "trade_firsts" || defIds[25] !== "trade_firsts") {
     fail("Trade FIRSTS must be door tile 26");

@@ -5299,6 +5299,7 @@ const html = `<!DOCTYPE html>
     let rosterChangesOpenKey = "";
     let seasonUpsideOpenKey = "";
     let blackDayOpenKey = "";
+    let seasonRecordsOpenKey = "";
     let medianMonitorOpenKey = "";
     let mostSharedOpenKey = "";
     let dayTradedOpenKey = "";
@@ -5347,7 +5348,7 @@ const html = `<!DOCTYPE html>
     let lens = "t0";
     let runLens = "y2";
     let lensPicker = "trade";
-    const DATA_V = "blackdaygot20261211224130";
+    const DATA_V = "blackdaygot20261211224230";
     /**
      * League home's five lists, in one place. They used to be five accordion packs stacked down
      * the screen, each with its own header and any number of them expanded at once; they are now
@@ -5414,14 +5415,14 @@ const html = `<!DOCTYPE html>
     let seatDirection = null;
     let seatTradeBlocks = {};
     const DATA_DASH_MIN = 6;
-    const DATA_DASH_MAX = 31;
+    const DATA_DASH_MAX = 32;
     const DATA_DOORS = [
       "projected_finish", "my_draft", "manager_archetypes", "season_arcs",
       "my_trades", "trade_helper", "league_trades", "league_draft",
       "profit_loss", "biggest_choker", "waiver_winners", "cornerstone_trades",
       "season_place", "week_scores", "best_ball_hype", "pipeline",
       "closest_games", "hardest_schedule", "ring_leaders", "trade_web",
-      "past_champions", "median_monitor", "most_shared", "day_traded", "ass_denominator", "trade_firsts", "playoff_odds", "coulda_woulda_shoulda", "roster_changes", "season_upside", "black_day",
+      "past_champions", "median_monitor", "most_shared", "day_traded", "ass_denominator", "trade_firsts", "playoff_odds", "coulda_woulda_shoulda", "roster_changes", "season_upside", "black_day", "season_records",
     ];
     const DATA_BLOCK_MAX = 8;
     const DATA_BANDS = [
@@ -5437,14 +5438,14 @@ const html = `<!DOCTYPE html>
       "profit_loss", "biggest_choker", "waiver_winners", "cornerstone_trades",
       "season_place", "week_scores", "best_ball_hype", "pipeline",
       "closest_games", "hardest_schedule", "ring_leaders", "trade_web",
-      "past_champions", "median_monitor", "most_shared", "day_traded", "ass_denominator", "trade_firsts", "playoff_odds", "coulda_woulda_shoulda", "roster_changes", "season_upside", "black_day",
+      "past_champions", "median_monitor", "most_shared", "day_traded", "ass_denominator", "trade_firsts", "playoff_odds", "coulda_woulda_shoulda", "roster_changes", "season_upside", "black_day", "season_records",
     ];
     const DATA_DASH_RESEARCH = [
       "manager_archetypes", "season_arcs", "biggest_choker", "week_scores",
       "best_ball_hype", "projected_finish", "my_trades", "head_to_head",
       "past_champions", "draft_board", "waiver_winners", "my_draft",
       "cornerstone_trades", "pipeline", "closest_games", "hardest_schedule", "ring_leaders", "trade_web",
-      "median_monitor", "most_shared", "day_traded", "ass_denominator", "trade_firsts", "playoff_odds", "coulda_woulda_shoulda", "roster_changes", "season_upside", "black_day",
+      "median_monitor", "most_shared", "day_traded", "ass_denominator", "trade_firsts", "playoff_odds", "coulda_woulda_shoulda", "roster_changes", "season_upside", "black_day", "season_records",
     ];
     const DATA_DASH_REDRAFT = [
       "rs_avg", "playoff_n", "playoff_avg", "pot_net",
@@ -5462,7 +5463,7 @@ const html = `<!DOCTYPE html>
       "fill_holes", "move_extras", "trade_helper", "my_block", "league_block", "block_fits",
       "vs_you", "head_to_head", "waiver_winners", "cornerstone_trades", "pipeline",
       "closest_games", "hardest_schedule", "ring_leaders", "trade_web",
-      "median_monitor", "most_shared", "day_traded", "ass_denominator", "trade_firsts", "playoff_odds", "coulda_woulda_shoulda", "roster_changes", "season_upside", "black_day",
+      "median_monitor", "most_shared", "day_traded", "ass_denominator", "trade_firsts", "playoff_odds", "coulda_woulda_shoulda", "roster_changes", "season_upside", "black_day", "season_records",
       "book_top", "seat_manners",
     ];
     const DATA_REPORT_REDRAFT_LABS = {
@@ -5513,6 +5514,7 @@ const html = `<!DOCTYPE html>
       { id: "roster_changes", lab: "Roster changes", desk: "lists", group: "memory", size: "full", why: "Week 1 starters vs current starters, side by side, with the same week’s projected scores. Tap a seat for both lineups." },
       { id: "season_upside", lab: "Season upside", desk: "lists", group: "who", size: "full", why: "Each seat’s season upside / baseline / downside — highest, average, and lowest weekly points. Possible = optimal lineup from the full roster (starters + sitting). Started = the set lineup. Tap for the week tape." },
       { id: "black_day", lab: "Black day", desk: "lists", group: "memory", size: "full", why: "Busiest calendar days by completed trades. Peak day is Black <weekday>. Tap a day for every deal that closed." },
+      { id: "season_records", lab: "Season records", desk: "lists", group: "memory", size: "full", why: "Each seat’s best and worst completed-season record. Metric is best · worst. Tap for every year on the book." },
       { id: "head_to_head", lab: "Head to head", desk: "lists", group: "who", size: "full", why: "All-time W-L between two seats. Pick both teams — regular season and playoffs, every year on the book." },
       { id: "draft_board", lab: "Draft capital", desk: "draft", size: "full", why: "Who still holds future firsts." },
       { id: "cuffs_board", lab: "Depth cuffs", desk: "cuffs", size: "full", why: "Who insures starters, and who does not." },
@@ -5643,6 +5645,7 @@ const html = `<!DOCTYPE html>
     let rosterChangesBook = null;
     let seasonUpsideBook = null;
     let blackDayBook = null;
+    let seasonRecordsBook = null;
     let medianMonitorBook = null;
     let mostSharedBook = null;
     let dayTradedBook = null;
@@ -6116,7 +6119,7 @@ const html = `<!DOCTYPE html>
         || canon === "best_ball_hype" || canon === "biggest_choker"
         || canon === "waiver_winners" || canon === "cornerstone_trades" || canon === "pipeline"
         || canon === "closest_games" || canon === "hardest_schedule" || canon === "median_monitor"
-        || canon === "most_shared" || canon === "day_traded" || canon === "ass_denominator" || canon === "trade_firsts" || canon === "playoff_odds" || canon === "coulda_woulda_shoulda" || canon === "roster_changes" || canon === "season_upside" || canon === "black_day"
+        || canon === "most_shared" || canon === "day_traded" || canon === "ass_denominator" || canon === "trade_firsts" || canon === "playoff_odds" || canon === "coulda_woulda_shoulda" || canon === "roster_changes" || canon === "season_upside" || canon === "black_day" || canon === "season_records"
         || canon === "ring_leaders"
         || canon === "trade_web"
         || canon === "head_to_head";
@@ -6481,6 +6484,20 @@ const html = `<!DOCTYPE html>
           };
         });
       }
+      if (canon === "season_records") {
+        const seats = (seasonRecordsBook && Array.isArray(seasonRecordsBook.seats))
+          ? seasonRecordsBook.seats.slice() : [];
+        return seats.map(function (s, i) {
+          return {
+            key: String(s.key || s.user_id || i),
+            name: s.name,
+            metric: s.metric || "—",
+            sub: s.sub || "tap for years",
+            rank: Number(s.rank) || (i + 1),
+            seat: s,
+          };
+        });
+      }
       if (canon === "median_monitor") {
         const seats = (medianMonitorBook && Array.isArray(medianMonitorBook.seats))
           ? medianMonitorBook.seats.slice() : [];
@@ -6842,6 +6859,11 @@ const html = `<!DOCTYPE html>
       // Black day: top busiest trade calendar days.
       if (id === "black_day" || (typeof receiptDoorCanon === "function"
         && receiptDoorCanon(id) === "black_day")) {
+        return picked.map(wrap).join("");
+      }
+      // Season records: best · worst W-L per seat.
+      if (id === "season_records" || (typeof receiptDoorCanon === "function"
+        && receiptDoorCanon(id) === "season_records")) {
         return picked.map(wrap).join("");
       }
       // Median monitor: full league ranked by combined H2H + vs-median.
@@ -8488,7 +8510,7 @@ const html = `<!DOCTYPE html>
         || id === "biggest_choker" || id === "waiver_winners"
         || id === "cornerstone_trades" || id === "pipeline" || id === "closest_games"
         || id === "hardest_schedule" || id === "median_monitor" || id === "most_shared"
-        || id === "day_traded" || id === "ass_denominator" || id === "trade_firsts" || id === "playoff_odds" || id === "coulda_woulda_shoulda" || id === "roster_changes" || id === "season_upside" || id === "black_day" || id === "ring_leaders"
+        || id === "day_traded" || id === "ass_denominator" || id === "trade_firsts" || id === "playoff_odds" || id === "coulda_woulda_shoulda" || id === "roster_changes" || id === "season_upside" || id === "black_day" || id === "season_records" || id === "ring_leaders"
         || id === "trade_web"
         || id === "head_to_head") return "memory";
       if (id === "fill_holes" || id === "move_extras" || id === "uninsured"
@@ -8559,6 +8581,7 @@ const html = `<!DOCTYPE html>
         || key === "roster_changes"
         || key === "season_upside"
         || key === "black_day"
+        || key === "season_records"
         || key === "ring_leaders"
         || key === "trade_web"
         || key === "head_to_head") return false;
@@ -8579,7 +8602,7 @@ const html = `<!DOCTYPE html>
         || canon === "waiver_winners" || canon === "cornerstone_trades"
         || canon === "pipeline" || canon === "closest_games"
         || canon === "hardest_schedule" || canon === "median_monitor"
-        || canon === "most_shared" || canon === "day_traded" || canon === "ass_denominator" || canon === "trade_firsts" || canon === "playoff_odds" || canon === "coulda_woulda_shoulda" || canon === "roster_changes" || canon === "season_upside" || canon === "black_day"
+        || canon === "most_shared" || canon === "day_traded" || canon === "ass_denominator" || canon === "trade_firsts" || canon === "playoff_odds" || canon === "coulda_woulda_shoulda" || canon === "roster_changes" || canon === "season_upside" || canon === "black_day" || canon === "season_records"
         || canon === "ring_leaders" || canon === "trade_web"
         || canon === "head_to_head") return true;
       return DATA_DOORS.indexOf(canon) >= 0 || DATA_DOORS.indexOf(id) >= 0;
@@ -8644,6 +8667,7 @@ const html = `<!DOCTYPE html>
         roster_changes: '<path d="M8 6h8M8 12h8M8 18h5"/><path d="M17 15l3 3-3 3"/>',
         season_upside: '<path d="M5 18l4.5-7 3.5 4 6-10"/><path d="M16 5h4v4"/>',
         black_day: '<circle cx="12" cy="12" r="7"/><path d="M12 8v4l2.5 2.5"/>',
+        season_records: '<path d="M6 18V8h3v10H6zm5 0V4h3v14h-3zm5 0v-6h3v6h-3z"/>',
         ring_leaders: '<path d="M8 6h8v2.5l-1.2.8V11H9.2V9.3L8 8.5V6z"/><path d="M7 18h10"/><path d="M9 11v7M15 11v7M12 11v7"/>',
         trade_web: '<circle cx="6" cy="12" r="2"/><circle cx="12" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><circle cx="18" cy="12" r="2"/><path d="M8 12h2M12 8v2M12 14v2M14 12h2"/>',
         head_to_head: '<circle cx="8" cy="12" r="3"/><circle cx="16" cy="12" r="3"/><path d="M11 12h2"/>',
@@ -8773,6 +8797,12 @@ const html = `<!DOCTYPE html>
         if (peak) {
           fig = receiptDoorLeadFig(peak.title || "Black day",
             peak.n != null ? String(peak.n) : "Open");
+        }
+      } else if (id === "season_records") {
+        const lead = seasonRecordsBook && seasonRecordsBook.seats
+          && seasonRecordsBook.seats[0];
+        if (lead) {
+          fig = receiptDoorLeadFig(lead.name, lead.metric || "Open");
         }
       } else if (id === "median_monitor") {
         const lead = medianMonitorBook && medianMonitorBook.seats && medianMonitorBook.seats[0];
@@ -10000,7 +10030,7 @@ const html = `<!DOCTYPE html>
       if (id === "projected_finish" || id === "season_arcs" || id === "manager_archetypes"
         || id === "best_ball_hype" || id === "biggest_choker" || id === "waiver_winners"
         || id === "cornerstone_trades" || id === "pipeline" || id === "closest_games"
-        || id === "hardest_schedule" || id === "roster_changes" || id === "season_upside" || id === "black_day" || id === "median_monitor" || id === "most_shared"
+        || id === "hardest_schedule" || id === "roster_changes" || id === "season_upside" || id === "black_day" || id === "season_records" || id === "median_monitor" || id === "most_shared"
         || id === "day_traded" || id === "ass_denominator" || id === "trade_firsts" || id === "playoff_odds" || id === "ring_leaders") {
         const items = dataListItems(id).filter(function (r) {
           return hit([r.name, r.metric, r.sub, r.rank,
@@ -10044,6 +10074,9 @@ const html = `<!DOCTYPE html>
           }
           if (id === "black_day" && !blackDayBook) {
             return '<p class="caption">Black day book not loaded yet.</p>';
+          }
+          if (id === "season_records" && !seasonRecordsBook) {
+            return '<p class="caption">Season records book not loaded yet.</p>';
           }
           if (id === "most_shared" && !mostSharedBook) {
             return '<p class="caption">Most shared book not loaded yet.</p>';
@@ -10246,6 +10279,24 @@ const html = `<!DOCTYPE html>
               + "</button>"
               + (open
                 ? ('<div class="detail">' + blackDayDetailHtml(r.seat) + "</div>")
+                : "")
+              + "</div>";
+          }
+          if (id === "season_records") {
+            const open = String(seasonRecordsOpenKey || "") === String(r.key || "")
+              || (!!receiptListWho && String(receiptListWho) === String(r.key || ""));
+            const head = '<div class="row-top"><div><div class="names">'
+              + esc((r.rank || "") + ". ") + seatLabel(r.name, { link: false }) + "</div>"
+              + (r.sub ? '<div class="date">' + esc(r.sub) + "</div>" : "")
+              + "</div>"
+              + '<div class="margin">' + esc(r.metric || "—") + "</div></div>";
+            return '<div class="row-x' + (open ? " open" : "") + '">'
+              + '<button type="button" class="row-x-btn" data-season-records-open="'
+              + esc(String(r.key || "")) + '" aria-expanded="' + (open ? "true" : "false") + '">'
+              + head
+              + "</button>"
+              + (open
+                ? ('<div class="detail">' + seasonRecordsDetailHtml(r.seat) + "</div>")
                 : "")
               + "</div>";
           }
@@ -10504,6 +10555,13 @@ const html = `<!DOCTYPE html>
           + (peak && peak.title ? (" — this league's peak is " + peak.title
             + (peak.n != null ? (" with " + peak.n + " trades") : "")) : "")
           + ". Tap a day for every deal that closed.";
+      }
+      else if (id === "season_records") {
+        const nY = seasonRecordsBook && seasonRecordsBook.n_seasons;
+        caption = "Best and worst completed-season records for every seat."
+          + " Big number is best · worst (W-L)."
+          + (nY != null ? (" Across " + nY + " finished season" + (Number(nY) === 1 ? "" : "s") + ".") : "")
+          + " Ranked by best win%. Tap a seat for every year.";
       }
       else if (id === "most_shared") {
         caption = "Players on the most different rosters — draft, trades, and the wire. Big number is seat count. Tap a player for every roster.";
@@ -12968,6 +13026,7 @@ const html = `<!DOCTYPE html>
       rosterChangesBook = null;
       seasonUpsideBook = null;
       blackDayBook = null;
+      seasonRecordsBook = null;
       medianMonitorBook = null;
       mostSharedBook = null;
       dayTradedBook = null;
@@ -13006,6 +13065,7 @@ const html = `<!DOCTYPE html>
       rosterChangesOpenKey = "";
       seasonUpsideOpenKey = "";
       blackDayOpenKey = "";
+      seasonRecordsOpenKey = "";
       medianMonitorOpenKey = "";
       playoffOddsOpenKey = "";
       mostSharedOpenKey = "";
@@ -13027,7 +13087,7 @@ const html = `<!DOCTYPE html>
       const gen = ++leagueLoadGen;
       const wantId = (activeLeague && activeLeague.sleeper_league_id) || "1315431339301806080";
       // Independent league JSON can load in parallel — sequential awaits were ~7 RTTs on cold boot.
-      const [membersRaw, leagueRaw, titlesRaw, marksRaw, newsRaw, votesRaw, picksRaw, cuffsRaw, calcRaw, cosRaw, peRaw, dirRaw, weekRaw, finishesRaw, projFinishRaw, seasonArcsRaw, managerArchRaw, bestBallHypeRaw, biggestChokerRaw, closestGamesRaw, hardestScheduleRaw, rosterChangesRaw, seasonUpsideRaw, blackDayRaw, medianMonitorRaw, mostSharedRaw, dayTradedRaw, assDenominatorRaw, tradeFirstsRaw, ringLeadersRaw, tradeWebRaw, couldaWouldaShouldaRaw, bestWaiverRaw, cornerstoneTradesRaw, pipelineRaw, headToHeadRaw] = await Promise.all([
+      const [membersRaw, leagueRaw, titlesRaw, marksRaw, newsRaw, votesRaw, picksRaw, cuffsRaw, calcRaw, cosRaw, peRaw, dirRaw, weekRaw, finishesRaw, projFinishRaw, seasonArcsRaw, managerArchRaw, bestBallHypeRaw, biggestChokerRaw, closestGamesRaw, hardestScheduleRaw, rosterChangesRaw, seasonUpsideRaw, blackDayRaw, seasonRecordsRaw, medianMonitorRaw, mostSharedRaw, dayTradedRaw, assDenominatorRaw, tradeFirstsRaw, ringLeadersRaw, tradeWebRaw, couldaWouldaShouldaRaw, bestWaiverRaw, cornerstoneTradesRaw, pipelineRaw, headToHeadRaw] = await Promise.all([
         getLeagueJson("members.json"),
         getLeagueJson("league.json"),
         getLeagueJson("titles.json").catch(() => ({ titles: [] })),
@@ -13052,6 +13112,7 @@ const html = `<!DOCTYPE html>
         getLeagueJson("roster-changes.json").catch(() => null),
         getLeagueJson("season-upside.json").catch(() => null),
         getLeagueJson("black-day.json").catch(() => null),
+        getLeagueJson("season-records.json").catch(() => null),
         getLeagueJson("median-monitor.json").catch(() => null),
         getLeagueJson("most-shared.json").catch(() => null),
         getLeagueJson("day-traded.json").catch(() => null),
@@ -13174,6 +13235,10 @@ const html = `<!DOCTYPE html>
         blackDayBook = blackDayRaw && Number(blackDayRaw.v) >= 1
           && Array.isArray(blackDayRaw.days) ? blackDayRaw : null;
       } catch (err) { blackDayBook = null; }
+      try {
+        seasonRecordsBook = seasonRecordsRaw && Number(seasonRecordsRaw.v) >= 1
+          && Array.isArray(seasonRecordsRaw.seats) ? seasonRecordsRaw : null;
+      } catch (err) { seasonRecordsBook = null; }
       try {
         medianMonitorBook = medianMonitorRaw && Number(medianMonitorRaw.v) >= 1
           && Array.isArray(medianMonitorRaw.seats) ? medianMonitorRaw : null;
@@ -14505,6 +14570,7 @@ const html = `<!DOCTYPE html>
       rosterChangesOpenKey = "";
       seasonUpsideOpenKey = "";
       blackDayOpenKey = "";
+      seasonRecordsOpenKey = "";
       medianMonitorOpenKey = "";
       playoffOddsOpenKey = "";
       mostSharedOpenKey = "";
@@ -14912,6 +14978,13 @@ const html = `<!DOCTYPE html>
         const after = src.indexOf("season_upside");
         if (after >= 0) src.splice(after + 1, 0, "black_day");
         else src.push("black_day");
+      }
+      // Dynasty: add Season records after Black day — never replace a tile.
+      if (dynasty && src.indexOf("season_records") < 0 && dataDashById("season_records")
+        && src.length < DATA_DASH_MAX) {
+        const after = src.indexOf("black_day");
+        if (after >= 0) src.splice(after + 1, 0, "season_records");
+        else src.push("season_records");
       }
       if (dynasty && src.indexOf("trade_helper") < 0 && dataDashById("trade_helper")) {
         const vs = src.indexOf("vs_you");
@@ -17084,6 +17157,51 @@ const html = `<!DOCTYPE html>
               + esc(got) + "</div>";
           });
           html += "</button>";
+        });
+      }
+      html += "</div>";
+      return html;
+    }
+
+
+    function seasonRecordsDetailHtml(seat) {
+      if (!seat) return "";
+      let html = '<div class="pf-why">';
+      html += '<p class="pf-why-h">Best · worst</p>';
+      if (seat.thesis) html += "<p>" + esc(seat.thesis) + "</p>";
+      else {
+        html += "<p><b>" + esc(seat.name || "Seat") + "</b>"
+          + (seat.n_seasons != null
+            ? (" · " + esc(String(seat.n_seasons)) + " finished season"
+              + (Number(seat.n_seasons) === 1 ? "" : "s"))
+            : "")
+          + ".</p>";
+      }
+      if (seat.best) {
+        html += "<p><b>Best</b> · " + esc(seat.best.record || "—")
+          + " in " + esc(String(seat.best.season || "—"))
+          + (seat.best.place != null ? (" · #" + esc(String(seat.best.place))) : "")
+          + (seat.best.fpts != null ? (" · " + esc(String(seat.best.fpts)) + " PF") : "")
+          + "</p>";
+      }
+      if (seat.worst) {
+        html += "<p><b>Worst</b> · " + esc(seat.worst.record || "—")
+          + " in " + esc(String(seat.worst.season || "—"))
+          + (seat.worst.place != null ? (" · #" + esc(String(seat.worst.place))) : "")
+          + (seat.worst.fpts != null ? (" · " + esc(String(seat.worst.fpts)) + " PF") : "")
+          + "</p>";
+      }
+      html += '<p class="pf-why-h">Every year</p>';
+      const years = seat.seasons || [];
+      if (!years.length) {
+        html += '<p class="caption">No completed seasons on the book.</p>';
+      } else {
+        years.forEach(function (y) {
+          html += "<p><b>" + esc(String(y.season || "—")) + "</b> "
+            + esc(y.record || "—")
+            + (y.place != null ? (" · #" + esc(String(y.place))) : "")
+            + (y.fpts != null ? (" · " + esc(String(y.fpts)) + " PF") : "")
+            + "</p>";
         });
       }
       html += "</div>";
@@ -21776,6 +21894,12 @@ const html = `<!DOCTYPE html>
           peak && peak.n != null ? String(peak.n) : "Open",
           peak ? ((peak.title || "Black day") + " · busiest day") : "Black <weekday> · most trades");
       }
+      if (id === "season_records") {
+        const lead = seasonRecordsBook && seasonRecordsBook.seats && seasonRecordsBook.seats[0];
+        return dataDashHead(spec,
+          lead && lead.metric ? lead.metric : "Open",
+          lead ? ((lead.name || "Lead") + " · best · worst") : "Best · worst season records");
+      }
       if (id === "ring_leaders") {
         const lead = ringLeadersBook && ringLeadersBook.players && ringLeadersBook.players[0];
         return dataDashHead(spec,
@@ -22073,6 +22197,7 @@ const html = `<!DOCTYPE html>
         rosterChangesOpenKey = "";
         seasonUpsideOpenKey = "";
         blackDayOpenKey = "";
+        seasonRecordsOpenKey = "";
         medianMonitorOpenKey = "";
         playoffOddsOpenKey = "";
         mostSharedOpenKey = "";
@@ -28226,6 +28351,7 @@ const html = `<!DOCTYPE html>
         rosterChangesOpenKey = "";
         seasonUpsideOpenKey = "";
         blackDayOpenKey = "";
+        seasonRecordsOpenKey = "";
         medianMonitorOpenKey = "";
         playoffOddsOpenKey = "";
         mostSharedOpenKey = "";
@@ -40645,6 +40771,15 @@ const html = `<!DOCTYPE html>
         if (typeof render === "function") render();
         return;
       }
+      const seasonRecordsOpenBtn = e.target.closest("[data-season-records-open]");
+      if (seasonRecordsOpenBtn) {
+        e.preventDefault();
+        e.stopPropagation();
+        const key = seasonRecordsOpenBtn.getAttribute("data-season-records-open") || "";
+        seasonRecordsOpenKey = (String(seasonRecordsOpenKey) === String(key)) ? "" : key;
+        if (typeof render === "function") render();
+        return;
+      }
       const medianMonitorOpenBtn = e.target.closest("[data-median-monitor-open]");
       if (medianMonitorOpenBtn) {
         e.preventDefault();
@@ -41068,6 +41203,7 @@ const html = `<!DOCTYPE html>
         rosterChangesOpenKey = "";
         seasonUpsideOpenKey = "";
         blackDayOpenKey = "";
+        seasonRecordsOpenKey = "";
         medianMonitorOpenKey = "";
         playoffOddsOpenKey = "";
         mostSharedOpenKey = "";
@@ -45177,8 +45313,8 @@ if (!inline.includes("function dataDashHtml(")
   const reportBlock = inline.slice(reportStart, reportEnd);
   const reportIds = [...reportBlock.matchAll(/id: "([a-z0-9_]+)"/g)].map((m) => m[1]);
   const uniq = new Set(reportIds);
-  if (reportIds.length !== 63 || uniq.size !== 63) {
-    throw new Error("DATA_REPORTS must hold exactly 63 unique reports, found " + reportIds.length);
+  if (reportIds.length !== 64 || uniq.size !== 64) {
+    throw new Error("DATA_REPORTS must hold exactly 64 unique reports, found " + reportIds.length);
   }
   if (uniq.has("firsts_held") || inline.includes('lab: "Who has firsts"')
     || inline.includes('data-dash-open="firsts_held"')) {
@@ -45191,9 +45327,9 @@ if (!inline.includes("function dataDashHtml(")
     || !uniq.has("best_ball_hype") || !uniq.has("biggest_choker") || !uniq.has("waiver_winners")
     || !uniq.has("closest_games") || !uniq.has("hardest_schedule") || !uniq.has("ring_leaders")
     || !uniq.has("trade_web") || !uniq.has("median_monitor")
-    || !uniq.has("most_shared") || !uniq.has("day_traded") || !uniq.has("ass_denominator") || !uniq.has("trade_firsts") || !uniq.has("playoff_odds") || !uniq.has("coulda_woulda_shoulda") || !uniq.has("roster_changes") || !uniq.has("season_upside") || !uniq.has("black_day")
+    || !uniq.has("most_shared") || !uniq.has("day_traded") || !uniq.has("ass_denominator") || !uniq.has("trade_firsts") || !uniq.has("playoff_odds") || !uniq.has("coulda_woulda_shoulda") || !uniq.has("roster_changes") || !uniq.has("season_upside") || !uniq.has("black_day") || !uniq.has("season_records")
     || !uniq.has("head_to_head")) {
-    throw new Error("DATA_REPORTS must include career, RS/playoff, pot, Manager avg finish, Projected finish, Season arcs, Manager type, Trade helper, Best Ball Hype, Biggest choker, Waiver winners, Closest games, Toughest schedule, Ring leaders, Trade web, Median monitor, Most shared, Day traded, Ass denominator, Trade FIRSTS, Playoff odds, Coulda woulda shoulda, Roster changes, Season upside, Black day, and Head to head");
+    throw new Error("DATA_REPORTS must include career, RS/playoff, pot, Manager avg finish, Projected finish, Season arcs, Manager type, Trade helper, Best Ball Hype, Biggest choker, Waiver winners, Closest games, Toughest schedule, Ring leaders, Trade web, Median monitor, Most shared, Day traded, Ass denominator, Trade FIRSTS, Playoff odds, Coulda woulda shoulda, Roster changes, Season upside, Black day, Season records, and Head to head");
   }
   const needIds = ["trade_helper", "fill_holes", "move_extras", "poach_cuffs", "stash_young",
     "my_block", "league_block", "block_fits"];
@@ -45207,7 +45343,7 @@ if (!inline.includes("function dataDashHtml(")
   const defStart = inline.indexOf("    const DATA_DASH_DEFAULT = [");
   const defEnd = inline.indexOf("];", defStart);
   const defIds = [...inline.slice(defStart, defEnd).matchAll(/"([a-z0-9_]+)"/g)].map((m) => m[1]);
-  if (defIds.length !== 31 || defIds.some((id) => !uniq.has(id))
+  if (defIds.length !== 32 || defIds.some((id) => !uniq.has(id))
     || defIds[0] !== "projected_finish" || defIds[1] !== "my_draft"
     || defIds[2] !== "manager_archetypes" || defIds[3] !== "season_arcs"
     || defIds[4] !== "my_trades"
@@ -45223,27 +45359,28 @@ if (!inline.includes("function dataDashHtml(")
     || defIds.indexOf("roster_changes") < 0
     || defIds.indexOf("season_upside") < 0
     || defIds.indexOf("black_day") < 0
+    || defIds.indexOf("season_records") < 0
     || defIds.indexOf("firsts_held") >= 0) {
-    throw new Error("DATA_DASH_DEFAULT must be the 31 door tiles without Who has firsts");
+    throw new Error("DATA_DASH_DEFAULT must be the 32 door tiles without Who has firsts");
   }
   const doorStart = inline.indexOf("    const DATA_DOORS = [");
   const doorEnd = inline.indexOf("];", doorStart);
   const doorIds = [...inline.slice(doorStart, doorEnd).matchAll(/"([a-z0-9_]+)"/g)].map((m) => m[1]);
-  if (doorIds.length !== 31 || doorIds.join(",") !== defIds.join(",")) {
-    throw new Error("DATA_DOORS must match the 31 default door tiles");
+  if (doorIds.length !== 32 || doorIds.join(",") !== defIds.join(",")) {
+    throw new Error("DATA_DOORS must match the 32 default door tiles");
   }
   const resStart = inline.indexOf("    const DATA_DASH_RESEARCH = [");
   const resEnd = inline.indexOf("];", resStart);
   const resIds = [...inline.slice(resStart, resEnd).matchAll(/"([a-z0-9_]+)"/g)].map((m) => m[1]);
-  if (resIds.length !== 28 || resIds.some((id) => !uniq.has(id))) {
-    throw new Error("DATA_DASH_RESEARCH must be 28 catalog ids");
+  if (resIds.length !== 29 || resIds.some((id) => !uniq.has(id))) {
+    throw new Error("DATA_DASH_RESEARCH must be 29 catalog ids");
   }
   if (!resIds.includes("draft_board") || !resIds.includes("cornerstone_trades") || !resIds.includes("pipeline")
     || !resIds.includes("closest_games") || !resIds.includes("hardest_schedule")
     || !resIds.includes("ring_leaders") || !resIds.includes("trade_web")
     || !resIds.includes("median_monitor")
-    || !resIds.includes("most_shared") || !resIds.includes("day_traded") || !resIds.includes("ass_denominator") || !resIds.includes("trade_firsts") || !resIds.includes("playoff_odds") || !resIds.includes("coulda_woulda_shoulda") || !resIds.includes("roster_changes") || !resIds.includes("season_upside") || !resIds.includes("black_day")) {
-    throw new Error("DATA_DASH_RESEARCH must keep draft_board, cornerstone_trades, pipeline, closest_games, hardest_schedule, ring_leaders, trade_web, median_monitor, most_shared, day_traded, ass_denominator, trade_firsts, playoff_odds, coulda_woulda_shoulda, roster_changes, season_upside, black_day");
+    || !resIds.includes("most_shared") || !resIds.includes("day_traded") || !resIds.includes("ass_denominator") || !resIds.includes("trade_firsts") || !resIds.includes("playoff_odds") || !resIds.includes("coulda_woulda_shoulda") || !resIds.includes("roster_changes") || !resIds.includes("season_upside") || !resIds.includes("black_day") || !resIds.includes("season_records")) {
+    throw new Error("DATA_DASH_RESEARCH must keep draft_board, cornerstone_trades, pipeline, closest_games, hardest_schedule, ring_leaders, trade_web, median_monitor, most_shared, day_traded, ass_denominator, trade_firsts, playoff_odds, coulda_woulda_shoulda, roster_changes, season_upside, black_day, season_records");
   }
   const banned = ["best10", "worst10", "bag_total", "realized", "win_now", "investor"];
   if (reportIds.some((id) => banned.includes(id))) {
@@ -45318,6 +45455,9 @@ if (!inline.includes("function dataDashHtml(")
   }
   if (!uniq.has("black_day") || defIds[30] !== "black_day" || doorIds[30] !== "black_day") {
     throw new Error("Black day must be default board tile 31 (League Data door)");
+  }
+  if (!uniq.has("season_records") || defIds[31] !== "season_records" || doorIds[31] !== "season_records") {
+    throw new Error("Season records must be default board tile 32 (League Data door)");
   }
   if (!inline.includes('id: "closest_games"')
     || !inline.includes('lab: "Closest games"')
@@ -45460,6 +45600,17 @@ if (!inline.includes("function dataDashHtml(")
     || !fnSrc("dataDashMigrateMyPicks").includes('src.splice(after + 1, 0, "black_day")')
     || fnSrc("dataDashMigrateMyPicks").includes('src[at] = "black_day"')) {
     throw new Error("Black day door must ship book load, expand detail, and add-only dynasty migrate");
+  }
+  if (!inline.includes('id: "season_records"')
+    || !inline.includes('lab: "Season records"')
+    || !inline.includes("function seasonRecordsDetailHtml(")
+    || !inline.includes('getLeagueJson("season-records.json")')
+    || !inline.includes('data-season-records-open="')
+    || !inline.includes("seasonRecordsOpenKey")
+    || !inline.includes('canon === "season_records"')
+    || !fnSrc("dataDashMigrateMyPicks").includes('src.splice(after + 1, 0, "season_records")')
+    || fnSrc("dataDashMigrateMyPicks").includes('src[at] = "season_records"')) {
+    throw new Error("Season records door must ship book load, expand detail, and add-only dynasty migrate");
   }
   if (!inline.includes('id: "trade_web"')
     || !inline.includes('lab: "Trade web"')
@@ -46477,7 +46628,7 @@ if (!inline.includes('id: "waiver_winners"')
   || !inline.includes('"waiver_winners", "my_draft"')
   || !inline.includes('"waiver_winners", "cornerstone_trades"')
   || !fnSrc("receiptDoorCanon").includes('best_waiver_pickups')
-  || !inline.includes("const DATA_DASH_MAX = 31")) {
+  || !inline.includes("const DATA_DASH_MAX = 32")) {
   throw new Error("Waiver winners must stay on League Data with three top-10 bands");
 }
 if (!inline.includes('id: "cornerstone_trades"')

@@ -2053,6 +2053,65 @@ const html = `<!DOCTYPE html>
       font-weight: 650;
       color: var(--dim);
     }
+    /* Black day deal: left received · ↔ · right received */
+    .black-deal {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+      gap: 8px;
+      align-items: start;
+      margin: 8px 0 0;
+      width: 100%;
+      text-align: left;
+    }
+    .black-deal-col {
+      min-width: 0;
+      padding: 8px 9px 7px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: #141416;
+    }
+    .black-deal-team {
+      margin: 0 0 6px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      color: var(--text);
+      line-height: 1.25;
+      overflow-wrap: anywhere;
+    }
+    .black-deal-list {
+      margin: 0;
+      padding: 0 0 0 1.05em;
+      list-style: disc;
+    }
+    .black-deal-list li {
+      margin: 0 0 4px;
+      padding: 0;
+      font-size: 0.76rem;
+      font-weight: 650;
+      line-height: 1.3;
+      color: var(--text);
+      overflow-wrap: anywhere;
+    }
+    .black-deal-list li:last-child { margin-bottom: 0; }
+    .black-deal-empty {
+      margin: 0;
+      font-size: 0.74rem;
+      font-weight: 650;
+      color: var(--dim);
+    }
+    .black-deal-arrow {
+      align-self: center;
+      padding: 0 2px;
+      font-size: 1.05rem;
+      font-weight: 850;
+      color: var(--dim);
+      line-height: 1;
+    }
+    .black-deal-solo {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .black-deal-solo .black-deal-arrow { display: none; }
     .pf-why-head {
       display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
       margin: 0 0 10px;
@@ -5348,7 +5407,7 @@ const html = `<!DOCTYPE html>
     let lens = "t0";
     let runLens = "y2";
     let lensPicker = "trade";
-    const DATA_V = "blackdaygot20261211224230";
+    const DATA_V = "blackdaylayout20261211225045";
     /**
      * League home's five lists, in one place. They used to be five accordion packs stacked down
      * the screen, each with its own header and any number of them expanded at once; they are now
@@ -17112,6 +17171,22 @@ const html = `<!DOCTYPE html>
 
     function blackDayDetailHtml(day) {
       if (!day) return "";
+      function sideCol(nm, bag) {
+        const got = (bag && bag.in) || [];
+        let h = '<div class="black-deal-col">';
+        h += '<p class="black-deal-team">' + esc(nm || "Seat") + "</p>";
+        if (!got.length) {
+          h += '<p class="black-deal-empty">Nothing received.</p>';
+        } else {
+          h += '<ul class="black-deal-list">';
+          got.forEach(function (piece) {
+            h += "<li>" + esc(piece || "—") + "</li>";
+          });
+          h += "</ul>";
+        }
+        h += "</div>";
+        return h;
+      }
       let html = '<div class="pf-why">';
       html += '<p class="pf-why-h">' + esc(day.title || "Black day") + "</p>";
       if (day.thesis) html += "<p>" + esc(day.thesis) + "</p>";
@@ -17137,25 +17212,36 @@ const html = `<!DOCTYPE html>
               ? (' data-seat="' + esc(String(t.user_ids[0])) + '"')
               : "")
             + '>';
-          html += '<div class="row-top"><div><div class="names">'
-            + esc(String(i + 1) + ". ") + esc(t.headline || "Trade")
-            + "</div>";
           const bits = [];
           if (t.season) bits.push(String(t.season));
           if (t.week != null) bits.push("W" + String(t.week));
-          if (bits.length) {
-            html += '<div class="date">' + esc(bits.join(" · ")) + "</div>";
-          }
-          html += '</div><div class="margin">open</div></div>';
+          html += '<div class="row-top"><div><div class="names">'
+            + esc(String(i + 1) + ".")
+            + (bits.length ? (" " + esc(bits.join(" · "))) : " Deal")
+            + "</div></div>"
+            + '<div class="margin">open</div></div>';
           const sides = t.sides || {};
           const names = Object.keys(sides);
-          // Only list what each seat received — the other bag is what they sent.
-          names.forEach(function (nm) {
-            const bag = sides[nm] || {};
-            const got = (bag.in || []).join(", ") || "—";
-            html += '<div class="date"><b>' + esc(nm) + "</b> · "
-              + esc(got) + "</div>";
-          });
+          // Received bags only — left ↔ right. Extra seats stack under.
+          if (!names.length) {
+            html += '<p class="caption">No sides on the tape.</p>';
+          } else {
+            const left = names[0];
+            const right = names.length > 1 ? names[1] : null;
+            html += '<div class="black-deal'
+              + (right ? "" : " black-deal-solo") + '">';
+            html += sideCol(left, sides[left]);
+            if (right) {
+              html += '<div class="black-deal-arrow" aria-hidden="true">↔</div>';
+              html += sideCol(right, sides[right]);
+            }
+            html += "</div>";
+            if (names.length > 2) {
+              for (let n = 2; n < names.length; n++) {
+                html += sideCol(names[n], sides[names[n]]);
+              }
+            }
+          }
           html += "</button>";
         });
       }

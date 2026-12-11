@@ -64,11 +64,15 @@ if (!book.days.every((d) => d.rank && d.title && String(d.title).startsWith("Bla
   const detail = (page.match(/function blackDayDetailHtml\([\s\S]*?\n    function /) || [])[0]
     || (gen.match(/function blackDayDetailHtml\([\s\S]*?\n    function /) || [])[0]
     || "";
-  if (!detail.includes("bag.in") || detail.includes("gave")) {
+  if (!detail.includes("bag.in") || detail.includes("gave") || detail.includes(" · gave ")) {
     fail("Black day detail must list only what each seat received (no gave line)");
   }
-  if (detail.includes(" · gave ")) {
-    fail("Black day detail must not print gave bags");
+  if (!detail.includes("black-deal") || !detail.includes("black-deal-list")
+    || !detail.includes("black-deal-arrow") || !detail.includes("<li>")) {
+    fail("Black day deals must be left/right columns with bullet lists and ↔");
+  }
+  if (!(page.includes(".black-deal") || gen.includes(".black-deal"))) {
+    fail("Black day deal CSS missing");
   }
 }
 

@@ -26,7 +26,7 @@ for (const need of [
   'closest("[data-most-shared-open]")',
   'getLeagueJson("most-shared.json")',
   "mostSharedOpenKey",
-  "const DATA_DASH_MAX = 30",
+  "const DATA_DASH_MAX = 31",
   'src.splice(after + 1, 0, "most_shared")',
 ]) {
   if (!page.includes(need) && !gen.includes(need)) fail("missing: " + need);
@@ -36,8 +36,8 @@ for (const need of [
   const def = (page.match(/const DATA_DASH_DEFAULT = \[([\s\S]*?)\];/) || [])[1] || "";
   const doorIds = [...doors.matchAll(/"([a-z0-9_]+)"/g)].map((m) => m[1]);
   const defIds = [...def.matchAll(/"([a-z0-9_]+)"/g)].map((m) => m[1]);
-  if (doorIds.length !== 30 || defIds.length !== 30) {
-    fail("DATA_DOORS / DEFAULT must be 30 tiles, got " + doorIds.length + "/" + defIds.length);
+  if (doorIds.length !== 31 || defIds.length !== 31) {
+    fail("DATA_DOORS / DEFAULT must be 31 tiles, got " + doorIds.length + "/" + defIds.length);
   }
   if (doorIds[22] !== "most_shared" || defIds[22] !== "most_shared") {
     fail("Most shared must be door tile 23");

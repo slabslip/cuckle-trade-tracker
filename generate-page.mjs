@@ -5348,7 +5348,7 @@ const html = `<!DOCTYPE html>
     let lens = "t0";
     let runLens = "y2";
     let lensPicker = "trade";
-    const DATA_V = "seasonrecords20261211223906";
+    const DATA_V = "blackdaygot20261211224230";
     /**
      * League home's five lists, in one place. They used to be five accordion packs stacked down
      * the screen, each with its own header and any number of them expanded at once; they are now
@@ -17149,12 +17149,12 @@ const html = `<!DOCTYPE html>
           html += '</div><div class="margin">open</div></div>';
           const sides = t.sides || {};
           const names = Object.keys(sides);
+          // Only list what each seat received — the other bag is what they sent.
           names.forEach(function (nm) {
             const bag = sides[nm] || {};
             const got = (bag.in || []).join(", ") || "—";
-            const gave = (bag.out || []).join(", ") || "—";
-            html += '<div class="date">' + esc(nm) + " got " + esc(got)
-              + " · gave " + esc(gave) + "</div>";
+            html += '<div class="date"><b>' + esc(nm) + "</b> · "
+              + esc(got) + "</div>";
           });
           html += "</button>";
         });

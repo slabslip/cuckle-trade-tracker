@@ -60,6 +60,17 @@ if (!book.days.every((d) => d.rank && d.title && String(d.title).startsWith("Bla
   && d.trades.every((t) => t.transaction_id && t.headline))) {
   fail("each day needs Black title + full trade list");
 }
+{
+  const detail = (page.match(/function blackDayDetailHtml\([\s\S]*?\n    function /) || [])[0]
+    || (gen.match(/function blackDayDetailHtml\([\s\S]*?\n    function /) || [])[0]
+    || "";
+  if (!detail.includes("bag.in") || detail.includes("gave")) {
+    fail("Black day detail must list only what each seat received (no gave line)");
+  }
+  if (detail.includes(" · gave ")) {
+    fail("Black day detail must not print gave bags");
+  }
+}
 
 const design = "design-black-day.html";
 if (!fs.existsSync(design)) fail("missing " + design);

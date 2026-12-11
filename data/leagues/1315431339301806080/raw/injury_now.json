@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "n": 100,
   "players": {
     "2133": {
@@ -114,12 +114,12 @@
       "team": "WAS",
       "pos": "WR"
     },
-    "6770": {
-      "name": "Joe Burrow",
+    "5947": {
+      "name": "Jakobi Meyers",
       "injury_status": "Questionable",
       "status": "Active",
-      "team": "CIN",
-      "pos": "QB"
+      "team": "JAX",
+      "pos": "WR"
     },
     "6783": {
       "name": "Jerry Jeudy",
@@ -141,13 +141,6 @@
       "status": "Active",
       "team": "CHI",
       "pos": "RB"
-    },
-    "6801": {
-      "name": "Tee Higgins",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CIN",
-      "pos": "WR"
     },
     "6826": {
       "name": "Cole Kmet",
@@ -218,6 +211,13 @@
       "status": "Active",
       "team": "DAL",
       "pos": "RB"
+    },
+    "7694": {
+      "name": "Tommy Tremble",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "CAR",
+      "pos": "TE"
     },
     "8110": {
       "name": "Jake Ferguson",
@@ -338,11 +338,11 @@
       "team": "MIA",
       "pos": "RB"
     },
-    "9480": {
-      "name": "Brenton Strange",
+    "9479": {
+      "name": "Darnell Washington",
       "injury_status": "Questionable",
       "status": "Active",
-      "team": "JAX",
+      "team": "PIT",
       "pos": "TE"
     },
     "9486": {
@@ -420,13 +420,6 @@
       "injury_status": "Out",
       "status": "Active",
       "team": "NE",
-      "pos": "QB"
-    },
-    "11566": {
-      "name": "Jayden Daniels",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "WAS",
       "pos": "QB"
     },
     "11589": {
@@ -611,6 +604,13 @@
       "team": "NO",
       "pos": "QB"
     },
+    "12547": {
+      "name": "Kyle Williams",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "NE",
+      "pos": "WR"
+    },
     "13272": {
       "name": "Carson Beck",
       "injury_status": "Out",
@@ -697,7 +697,7 @@
     },
     "13533": {
       "name": "Barion Brown",
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "status": "Active",
       "team": "NO",
       "pos": "WR"

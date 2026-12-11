@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-10",
-  "n": 38,
+  "as_of": "2026-12-11",
+  "n": 35,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -51,12 +51,12 @@
       "team": "SF",
       "pos": "WR"
     },
-    "6770": {
-      "name": "Joe Burrow",
+    "5947": {
+      "name": "Jakobi Meyers",
       "injury_status": "Questionable",
       "status": "Active",
-      "team": "CIN",
-      "pos": "QB"
+      "team": "JAX",
+      "pos": "WR"
     },
     "6786": {
       "name": "CeeDee Lamb",
@@ -71,13 +71,6 @@
       "status": "Active",
       "team": "CHI",
       "pos": "RB"
-    },
-    "6801": {
-      "name": "Tee Higgins",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CIN",
-      "pos": "WR"
     },
     "7021": {
       "name": "Rico Dowdle",
@@ -128,13 +121,6 @@
       "team": "DET",
       "pos": "RB"
     },
-    "9480": {
-      "name": "Brenton Strange",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "JAX",
-      "pos": "TE"
-    },
     "9487": {
       "name": "Parker Washington",
       "injury_status": "Questionable",
@@ -161,13 +147,6 @@
       "injury_status": "Out",
       "status": "Active",
       "team": "NE",
-      "pos": "QB"
-    },
-    "11566": {
-      "name": "Jayden Daniels",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "WAS",
       "pos": "QB"
     },
     "11604": {

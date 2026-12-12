@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-11",
-  "n": 35,
+  "as_of": "2026-12-12",
+  "n": 27,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -79,13 +79,6 @@
       "team": "PIT",
       "pos": "RB"
     },
-    "7525": {
-      "name": "DeVonta Smith",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "PHI",
-      "pos": "WR"
-    },
     "7553": {
       "name": "Kyle Pitts Sr.",
       "injury_status": "Questionable",
@@ -100,19 +93,12 @@
       "team": "DAL",
       "pos": "RB"
     },
-    "8150": {
-      "name": "Kyren Williams",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "LAR",
+    "8205": {
+      "name": "Isiah Pacheco",
+      "injury_status": "IR",
+      "status": "Inactive",
+      "team": "DET",
       "pos": "RB"
-    },
-    "8167": {
-      "name": "Christian Watson",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "GB",
-      "pos": "WR"
     },
     "9221": {
       "name": "Jahmyr Gibbs",
@@ -156,24 +142,10 @@
       "team": "LV",
       "pos": "TE"
     },
-    "11632": {
-      "name": "Malik Nabers",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "NYG",
-      "pos": "WR"
-    },
     "11655": {
       "name": "Tyrone Tracy Jr.",
       "injury_status": "IR",
       "status": "Inactive",
-      "team": "NYG",
-      "pos": "RB"
-    },
-    "12481": {
-      "name": "Cam Skattebo",
-      "injury_status": "Questionable",
-      "status": "Active",
       "team": "NYG",
       "pos": "RB"
     },
@@ -186,28 +158,14 @@
     },
     "12495": {
       "name": "Ollie Gordon II",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "status": "Active",
       "team": "MIA",
       "pos": "RB"
     },
-    "12501": {
-      "name": "Matthew Golden",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "GB",
-      "pos": "WR"
-    },
-    "12506": {
-      "name": "Harold Fannin Jr.",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CLE",
-      "pos": "TE"
-    },
     "12512": {
       "name": "Quinshon Judkins",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "CLE",
       "pos": "RB"
@@ -226,25 +184,11 @@
       "team": "ARI",
       "pos": "RB"
     },
-    "13298": {
-      "name": "KC Concepcion Jr.",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CLE",
-      "pos": "WR"
-    },
     "13301": {
       "name": "Antonio Williams",
       "injury_status": "Out",
       "status": "Active",
       "team": "WAS",
-      "pos": "WR"
-    },
-    "13346": {
-      "name": "Denzel Boston",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CLE",
       "pos": "WR"
     }
   }

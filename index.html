@@ -15650,38 +15650,63 @@
         + (n ? (" · " + n + " sims") : "") + ".";
     }
 
+    function playoffOddsPctWord(p) {
+      const r = Number(p);
+      if (!Number.isFinite(r)) return "";
+      if (r <= 0) return "0%";
+      if (r >= 1) return "100%";
+      const pct = Math.round(r * 100);
+      return String(Math.min(99, Math.max(1, pct))) + "%";
+    }
+
+    function playoffOddsNeedBlock(head, lines, kinds) {
+      const rows = (lines || []).filter((l) => kinds.indexOf(l.kind) >= 0);
+      if (!rows.length) return "";
+      let out = '<p class="pf-why-h">' + esc(head) + "</p>";
+      rows.forEach((l) => { out += "<p>• " + esc(l.text) + "</p>"; });
+      return out;
+    }
+
     function playoffOddsDetailHtml(seat) {
       if (!seat) return "";
-      const n = Number(seat.mc_n_sims) || 0;
-      const makeN = Number(seat.mc_make_n);
-      const byeN = Number(seat.mc_bye_n);
-      const makeLab = fmtOddsPct(seat.mc_p_make, makeN, n);
-      const byeLab = fmtOddsPct(seat.mc_p_bye, byeN, n);
-      const missLab = fmtOddsMissPct(seat.mc_p_make, makeN, n);
+      const need = seat.need || null;
+      const pct = playoffOddsPctWord(seat.mc_p_make);
+      const nm = esc(seat.name || "This team");
+      const left = need ? Number(need.games_left) || 0 : (seat.remaining || []).length;
       let html = '<div class="pf-why">';
-      html += '<p class="pf-why-h">In plain English</p>';
-      html += "<p><b>" + esc(seat.name || "This seat") + "</b> has a "
-        + esc(makeLab) + " chance to make the top six"
-        + (missLab !== "0%" ? (" (" + esc(missLab) + " miss)") : "")
-        + " and a " + esc(byeLab) + " chance to seed a first-round bye (1–2).</p>";
-      if (n && Number.isFinite(makeN)) {
-        html += '<p class="caption">Exact paths · make ' + esc(String(makeN)) + "/" + esc(String(n))
-          + " · bye " + esc(String(Number.isFinite(byeN) ? byeN : "—")) + "/" + esc(String(n))
-          + ". No whole-number rounding — 100% only if every sim makes it.</p>";
+      if (!need) {
+        html += "<p><b>" + nm + "</b> (" + esc(seat.record || "") + ") has about a " + esc(pct)
+          + " shot at the top six. Too many games left to spell out exact paths yet — win as many as you can.</p>";
+        html += "</div>";
+        return html;
       }
-      if (makeLab === "100%") {
-        html += "<p>Clinched in this book: every remaining regular-season path still finishes top six. A loss next week cannot drop them out after the banked week.</p>";
-      } else if (makeLab === "0%") {
-        html += "<p>Eliminated in this book: no remaining regular-season path reaches top six.</p>";
-      }
-      html += '<p class="caption">Same Monte Carlo paths as Expected finish. Make = regular-season place ≤ 6. Bye = regular-season place ≤ 2.</p>';
-      html += '<p class="pf-why-h">Path snapshot</p>';
-      html += "<p>" + esc(projectedFinishMcLine(seat) || "Paths not on the book yet.") + "</p>";
-      if (seat.proj_finish != null || seat.place_now != null) {
-        html += "<p>Now #" + esc(String(seat.place_now != null ? seat.place_now : "—"))
-          + " · projected #" + esc(String(seat.proj_finish != null ? seat.proj_finish : "—"))
-          + (seat.record ? (" · " + esc(seat.record)) : "")
-          + "</p>";
+      const make = need.make || {};
+      const bye = need.bye || {};
+      if (make.status === "clinched") {
+        html += "<p><b>" + nm + " is in.</b> No result this week can knock them out of the top six.</p>";
+        if (bye.status === "clinched") {
+          html += "<p>They also have a first-round bye locked up.</p>";
+        } else if (bye.status === "alive") {
+          html += playoffOddsNeedBlock("To get a first-round bye (top 2), any one of:", bye.lines, ["path"]);
+          html += playoffOddsNeedBlock("Bye only if total points break a tie:", bye.lines, ["maybe"]);
+          if ((bye.lines || []).some((l) => l.kind === "tiebreak")) {
+            html += "<p>Some results leave a tie for a bye spot, and total points break it.</p>";
+          }
+        }
+      } else if (make.status === "out") {
+        html += "<p><b>" + nm + " is out.</b> Even winning "
+          + (left > 1 ? "out" : "their last game") + " can't get them into the top six.</p>";
+      } else {
+        html += "<p><b>" + nm + " is still alive</b> — about a " + esc(pct) + " shot at the top six.</p>";
+        html += playoffOddsNeedBlock("They're in if any one of these happens:", make.lines, ["path"]);
+        const hasPath = (make.lines || []).some((l) => l.kind === "path");
+        html += playoffOddsNeedBlock(
+          hasPath ? "Also possible, but only on a points tiebreak:" : "Their only way in comes down to a points tiebreak:",
+          make.lines, ["maybe"]);
+        if ((make.lines || []).some((l) => l.kind === "tiebreak")) {
+          html += "<p>Some other results leave them tied for the last spot, and total points break the tie.</p>";
+        }
+        html += "<p>Anything else and they miss.</p>";
       }
       html += "</div>";
       return html;

@@ -359,7 +359,7 @@ async function main() {
     scoredFormByRoster(
       leagueId,
       season,
-      bankWeek,
+      livePairsForMc.length ? lastOfficial : bankWeek,
       ptsKey,
     ),
   ]);

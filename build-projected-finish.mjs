@@ -38,6 +38,7 @@ import {
   buildSlatePairProjections,
 } from "./lib/live-matchup-progress.mjs";
 import { optimalProjectedLineup } from "./lib/best-ball-lineup.mjs";
+import { gameStateByTeam, lineupSlots } from "./lib/lineup-availability.mjs";
 import { resolveTrumanFourOfSix } from "./lib/finish-scenario.mjs";
 
 setLeagueId(process.argv[2] || process.env.LEAGUE_ID);
@@ -98,7 +99,12 @@ function ptsKeyFromLeague(live) {
   return "pts_std";
 }
 
+const projCache = new Map();
+
+/** One Sleeper projection pull per week per run so live, slate, and form agree. */
 async function fetchWeekProjections(season, week, ptsKey) {
+  const cacheKey = `${season}|${week}|${ptsKey}`;
+  if (projCache.has(cacheKey)) return projCache.get(cacheKey);
   const positions = ["QB", "RB", "WR", "TE", "K", "DEF"];
   const qs = positions.map((p) => "position[]=" + p).join("&");
   const url = "https://api.sleeper.app/projections/nfl/" + season + "/" + week
@@ -107,9 +113,23 @@ async function fetchWeekProjections(season, week, ptsKey) {
   const projBy = Object.create(null);
   for (const p of projs || []) {
     const st = p.stats || {};
-    projBy[p.player_id] = Number(st[ptsKey] || st.pts_ppr || st.pts_std || 0);
+    const own = Number(st[ptsKey]);
+    projBy[p.player_id] = Number.isFinite(own) && st[ptsKey] != null
+      ? own
+      : Number(st.pts_ppr || st.pts_half_ppr || st.pts_std || 0);
   }
+  projCache.set(cacheKey, projBy);
   return projBy;
+}
+
+async function loadNflSchedule(season) {
+  try {
+    const url = `https://api.sleeper.app/schedule/nfl/regular/${season}`;
+    const rows = await fetch(url).then((r) => (r.ok ? r.json() : []));
+    return Array.isArray(rows) ? rows : [];
+  } catch {
+    return [];
+  }
 }
 
 function loadPlayers() {
@@ -246,7 +266,8 @@ function fptsOf(settings) {
 }
 
 function matchupsHavePoints(matchups) {
-  return (matchups || []).some((m) => Number(m && m.points) > 0);
+  return (matchups || []).some((m) => Number(m && m.points) !== 0
+    && Number.isFinite(Number(m && m.points)));
 }
 
 async function loadWeekStatsByPid(season, week) {
@@ -260,20 +281,7 @@ async function loadWeekStatsByPid(season, week) {
 }
 
 async function loadWeekProjByPid(season, week, ptsKey) {
-  const positions = ["QB", "RB", "WR", "TE", "K", "DEF"];
-  const qs = positions.map((p) => "position[]=" + p).join("&");
-  const url = `https://api.sleeper.app/projections/nfl/${season}/${week}`
-    + `?season_type=regular&${qs}`;
-  const rows = await fetch(url).then((r) => (r.ok ? r.json() : []));
-  const by = Object.create(null);
-  for (const p of rows || []) {
-    if (!p || p.player_id == null) continue;
-    const st = p.stats || {};
-    by[String(p.player_id)] = Number(
-      st[ptsKey] || st.pts_ppr || st.pts_half_ppr || st.pts_std || 0,
-    );
-  }
-  return by;
+  return fetchWeekProjections(season, week, ptsKey);
 }
 
 function pairKey(week, a, b) {
@@ -313,13 +321,21 @@ async function main() {
   // slate is final just because some matchups have points).
   const state = await sleeperGet("/state/nfl");
   const nflWeek = Number(state && state.week) || 0;
-  let bankWeek = Math.max(lastOfficial, nflWeek > 0 ? nflWeek : lastOfficial);
+  let bankWeek = lastOfficial;
   let liveMatchups = null;
   let livePairStates = [];
   let livePairsForMc = [];
-  if (bankWeek > lastOfficial) {
-    liveMatchups = await sleeperGet(`/league/${leagueId}/matchups/${bankWeek}`);
-    if (!matchupsHavePoints(liveMatchups)) bankWeek = lastOfficial;
+  // Sleeper's scored leg can lag the NFL week (e.g. Tuesday after MNF, when the
+  // NFL week has advanced but the finished week is not banked yet). Walk the
+  // unscored regular-season weeks and bank the first one that has points.
+  const lastRsWeek = Math.max(lastOfficial, playoffStart - 1);
+  for (let w = lastOfficial + 1; w <= Math.min(nflWeek, lastRsWeek); w++) {
+    const rows = await sleeperGet(`/league/${leagueId}/matchups/${w}`);
+    if (matchupsHavePoints(rows)) {
+      bankWeek = w;
+      liveMatchups = rows;
+      break;
+    }
   }
 
   const [rosters0, users] = await Promise.all([
@@ -330,6 +346,21 @@ async function main() {
   let rosters = rosters0 || [];
   let livePtsByRid = null;
   const ptsKey = ptsKeyFromLeague(live);
+  const nflPlayers = loadPlayers();
+  const nflSchedule = await loadNflSchedule(season);
+  const slots = lineupSlots(live.roster_positions || []);
+  const stashByRid = Object.create(null);
+  for (const r of rosters0 || []) {
+    stashByRid[Number(r.roster_id)] = new Set(
+      [...(r.reserve || []), ...(r.taxi || [])].map(String),
+    );
+  }
+  const lineupCtx = (w) => ({
+    slots,
+    players: nflPlayers,
+    gameByTeam: gameStateByTeam(nflSchedule, w),
+    stashByRid,
+  });
   if (bankWeek > lastOfficial && liveMatchups) {
     const [statsByPid, projByPid] = await Promise.all([
       loadWeekStatsByPid(season, bankWeek),
@@ -340,6 +371,7 @@ async function main() {
       statsByPid,
       projByPid,
       bankWeek,
+      lineupCtx(bankWeek),
     );
     livePairsForMc = livePairStates.filter((s) => !s.locked);
     const applied = applyInFlightWeekResults(
@@ -359,7 +391,7 @@ async function main() {
     scoredFormByRoster(
       leagueId,
       season,
-      bankWeek,
+      livePairsForMc.length ? lastOfficial : bankWeek,
       ptsKey,
     ),
   ]);
@@ -465,7 +497,7 @@ async function main() {
 
   // Monte Carlo remaining RS + playoffs — blend mean place into proj_finish
   // (multi-season calib: MC MAE beats the point book especially after W6).
-  const players = loadPlayers();
+  const players = nflPlayers;
   const projMuByRoster = await futureOptProjMuByRoster({
     season,
     weeks: rem.weeks,
@@ -483,7 +515,7 @@ async function main() {
         sleeperGet(`/league/${leagueId}/matchups/${w}`),
         fetchWeekProjections(season, w, ptsKey),
       ]);
-      pairProjections.push(...buildSlatePairProjections(rows, rosters, projBy, w));
+      pairProjections.push(...buildSlatePairProjections(rows, rosters, projBy, w, lineupCtx(w)));
     } catch {
       // Keep season-mu fallback for that week.
     }
@@ -569,6 +601,8 @@ async function main() {
       live_b: s.live_b,
       rem_mu_a: s.rem_mu_a,
       rem_mu_b: s.rem_mu_b,
+      subs_a: s.subs_a || [],
+      subs_b: s.subs_b || [],
       locked: false,
     }));
     book.live_locked_n = lockedN;

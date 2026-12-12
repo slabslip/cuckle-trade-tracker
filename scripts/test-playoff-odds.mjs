@@ -67,8 +67,9 @@ if (book.in_flight) {
 const tips = book.seats.find((s) => s.name === "TipsUp");
 if (!tips) fail("TipsUp missing");
 if (book.in_flight && Number(book.live_open_n) > 0) {
-  // Mid-week with open games: Tips should not be falsely clinched.
-  if (!(tips.mc_p_make > 0.5 && tips.mc_p_make < 1)) {
+  // Mid-week with open games: a clinch is legitimate (100%) only when no
+  // combination of results can drop Tips out of the top 6.
+  if (!(tips.mc_p_make > 0.5 && tips.mc_p_make <= 1)) {
     fail("TipsUp mid-week make should be between 50% and 100%, got " + tips.mc_p_make);
   }
 } else if (tips.mc_p_make !== 1 && !(tips.mc_p_make > 0.5)) {

@@ -10,6 +10,7 @@
  *   node build-projected-finish.mjs [league_id]
  */
 import { attachPlayoffPaths } from "./lib/playoff-paths.mjs";
+import { attachPlayoffScenarios } from "./lib/playoff-scenarios.mjs";
 import { existsSync, readFileSync } from "node:fs";
 import {
   DATA,
@@ -662,6 +663,7 @@ async function main() {
   }
 
   attachPlayoffPaths(book.seats || [], { lastRegularWeek: playoffStart - 1 });
+  attachPlayoffScenarios(book, { lastRegularWeek: playoffStart - 1 });
 
   writeUi("projected-finish.json", book);
   console.log(

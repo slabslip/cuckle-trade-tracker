@@ -1984,6 +1984,36 @@
       color: var(--text); line-height: 1.4;
     }
     .pf-why p:last-child { margin-bottom: 0; }
+    .po-scen .po-sub { color: var(--muted); }
+    .po-scen .po-sub b { color: var(--text); }
+    .po-goal {
+      display: flex; align-items: center; gap: 8px; margin: 12px 0 2px;
+      font-size: 0.74rem; font-weight: 850; letter-spacing: 0.07em; text-transform: uppercase;
+      color: var(--text);
+    }
+    .po-goal-ic {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 18px; height: 18px; border-radius: 50%;
+      background: var(--green); color: #0b1a12; font-size: 0.7rem; font-weight: 900;
+    }
+    .po-any { margin: 0 0 8px; font-size: 0.78rem; color: var(--muted); font-weight: 600; }
+    .po-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+    .po-list li { display: flex; align-items: flex-start; gap: 10px; }
+    .po-n {
+      flex: 0 0 auto; width: 20px; height: 20px; border-radius: 50%;
+      border: 1px solid var(--dim); color: var(--muted);
+      font-size: 0.68rem; font-weight: 750; display: inline-flex;
+      align-items: center; justify-content: center; margin-top: 1px;
+    }
+    .po-t { flex: 1 1 auto; font-size: 0.84rem; font-weight: 600; line-height: 1.35; color: var(--muted); }
+    .po-t b { color: var(--text); font-weight: 750; }
+    .po-t b.po-win { color: #4de0d0; }
+    .po-dot { color: var(--dim); }
+    .po-p {
+      flex: 0 0 auto; font-size: 0.84rem; font-weight: 800; color: var(--text);
+      font-variant-numeric: tabular-nums; margin-left: 6px;
+    }
+    .po-scen .po-foot { margin-top: 10px; font-size: 0.72rem; color: var(--dim); font-weight: 600; }
     .roster-duo {
       display: grid;
       grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -15667,8 +15697,47 @@
       return out;
     }
 
+    function playoffOddsScenPct(p) {
+      const r = Number(p);
+      if (!Number.isFinite(r) || r <= 0) return "<0.1%";
+      if (r < 0.001) return "<0.1%";
+      if (r < 0.1) return (r * 100).toFixed(1) + "%";
+      return Math.round(r * 100) + "%";
+    }
+
+    function playoffOddsScenarioHtml(seat) {
+      const sc = seat.scenarios;
+      const nm = esc(seat.name || "This team");
+      const bye = sc.goal === "bye";
+      let html = '<div class="pf-why po-scen">';
+      if (bye) {
+        html += '<p class="po-sub"><b>' + nm + "</b> is already in the playoffs.</p>";
+      } else {
+        html += '<p class="po-sub"><b>' + nm + "</b> — about a " + esc(playoffOddsPctWord(seat.mc_p_make))
+          + " shot at the top six.</p>";
+      }
+      html += '<div class="po-goal"><span class="po-goal-ic">' + (bye ? "»" : "✓") + "</span>"
+        + (bye ? "Clinches a 1st-round bye with" : "Clinches playoffs with") + "</div>";
+      html += '<div class="po-any">Any one of these · most likely first</div>';
+      html += '<ol class="po-list">';
+      (sc.rows || []).forEach(function (row, i) {
+        html += '<li><span class="po-n">' + (i + 1) + '</span><span class="po-t">'
+          + (row.atoms || []).map(function (a) {
+            return (a.k === "win" ? '<b class="po-win">' : "<b>") + esc(a.t) + "</b>";
+          }).join('<span class="po-dot"> • </span>')
+          + '</span><span class="po-p">' + esc(playoffOddsScenPct(row.p)) + "</span></li>";
+      });
+      html += "</ol>";
+      html += '<p class="po-foot">Percent = chance that scenario happens this week. They overlap.</p>';
+      html += "</div>";
+      return html;
+    }
+
     function playoffOddsDetailHtml(seat) {
       if (!seat) return "";
+      if (seat.scenarios && Array.isArray(seat.scenarios.rows) && seat.scenarios.rows.length) {
+        return playoffOddsScenarioHtml(seat);
+      }
       const need = seat.need || null;
       const pct = playoffOddsPctWord(seat.mc_p_make);
       const nm = esc(seat.name || "This team");

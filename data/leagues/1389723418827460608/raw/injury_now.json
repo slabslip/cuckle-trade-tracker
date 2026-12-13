@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-12",
-  "n": 27,
+  "as_of": "2026-12-13",
+  "n": 26,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -51,13 +51,6 @@
       "team": "SF",
       "pos": "WR"
     },
-    "5947": {
-      "name": "Jakobi Meyers",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "JAX",
-      "pos": "WR"
-    },
     "6786": {
       "name": "CeeDee Lamb",
       "injury_status": "Questionable",
@@ -95,8 +88,8 @@
     },
     "8205": {
       "name": "Isiah Pacheco",
-      "injury_status": "IR",
-      "status": "Inactive",
+      "injury_status": "Questionable",
+      "status": "Active",
       "team": "DET",
       "pos": "RB"
     },
@@ -109,7 +102,7 @@
     },
     "9487": {
       "name": "Parker Washington",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "JAX",
       "pos": "WR"
@@ -144,8 +137,8 @@
     },
     "11655": {
       "name": "Tyrone Tracy Jr.",
-      "injury_status": "IR",
-      "status": "Inactive",
+      "injury_status": "Questionable",
+      "status": "Active",
       "team": "NYG",
       "pos": "RB"
     },

@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-12",
-  "n": 83,
+  "as_of": "2026-12-13",
+  "n": 82,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -105,13 +105,6 @@
       "injury_status": "IR",
       "status": "Inactive",
       "team": "WAS",
-      "pos": "WR"
-    },
-    "5947": {
-      "name": "Jakobi Meyers",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "JAX",
       "pos": "WR"
     },
     "6786": {
@@ -242,8 +235,8 @@
     },
     "8205": {
       "name": "Isiah Pacheco",
-      "injury_status": "IR",
-      "status": "Inactive",
+      "injury_status": "Questionable",
+      "status": "Active",
       "team": "DET",
       "pos": "RB"
     },
@@ -270,8 +263,8 @@
     },
     "9225": {
       "name": "Tank Bigsby",
-      "injury_status": "IR",
-      "status": "Inactive",
+      "injury_status": "Questionable",
+      "status": "Active",
       "team": "PHI",
       "pos": "RB"
     },
@@ -291,7 +284,7 @@
     },
     "9487": {
       "name": "Parker Washington",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "JAX",
       "pos": "WR"
@@ -396,8 +389,8 @@
     },
     "11655": {
       "name": "Tyrone Tracy Jr.",
-      "injury_status": "IR",
-      "status": "Inactive",
+      "injury_status": "Questionable",
+      "status": "Active",
       "team": "NYG",
       "pos": "RB"
     },
@@ -571,7 +564,7 @@
     },
     "13424": {
       "name": "Seth McGowan",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "IND",
       "pos": "RB"

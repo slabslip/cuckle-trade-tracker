@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-13",
-  "n": 26,
+  "n": 23,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -9,19 +9,19 @@
       "team": "LAR",
       "pos": "WR"
     },
-    "2216": {
-      "name": "Mike Evans",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "SF",
-      "pos": "WR"
-    },
     "2505": {
       "name": "Darren Waller",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "CAR",
       "pos": "TE"
+    },
+    "4046": {
+      "name": "Patrick Mahomes",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "KC",
+      "pos": "QB"
     },
     "4881": {
       "name": "Lamar Jackson",
@@ -44,13 +44,6 @@
       "team": "NE",
       "pos": "WR"
     },
-    "5872": {
-      "name": "Deebo Samuel Sr.",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "SF",
-      "pos": "WR"
-    },
     "6786": {
       "name": "CeeDee Lamb",
       "injury_status": "Questionable",
@@ -60,7 +53,7 @@
     },
     "6790": {
       "name": "D'Andre Swift",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "CHI",
       "pos": "RB"
@@ -72,13 +65,6 @@
       "team": "PIT",
       "pos": "RB"
     },
-    "7553": {
-      "name": "Kyle Pitts Sr.",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "ATL",
-      "pos": "TE"
-    },
     "7588": {
       "name": "Javonte Williams",
       "injury_status": "Questionable",
@@ -86,16 +72,9 @@
       "team": "DAL",
       "pos": "RB"
     },
-    "8205": {
-      "name": "Isiah Pacheco",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "DET",
-      "pos": "RB"
-    },
     "9221": {
       "name": "Jahmyr Gibbs",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "DET",
       "pos": "RB"
@@ -114,13 +93,6 @@
       "team": "LAR",
       "pos": "WR"
     },
-    "9502": {
-      "name": "Tank Dell",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "HOU",
-      "pos": "WR"
-    },
     "11564": {
       "name": "Drake Maye",
       "injury_status": "Out",
@@ -128,18 +100,11 @@
       "team": "NE",
       "pos": "QB"
     },
-    "11604": {
-      "name": "Brock Bowers",
-      "injury_status": "Questionable",
+    "11729": {
+      "name": "Sione Vaki",
+      "injury_status": "Out",
       "status": "Active",
-      "team": "LV",
-      "pos": "TE"
-    },
-    "11655": {
-      "name": "Tyrone Tracy Jr.",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "NYG",
+      "team": "DET",
       "pos": "RB"
     },
     "12490": {
@@ -151,7 +116,7 @@
     },
     "12495": {
       "name": "Ollie Gordon II",
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "status": "Active",
       "team": "MIA",
       "pos": "RB"
@@ -177,11 +142,25 @@
       "team": "ARI",
       "pos": "RB"
     },
+    "13296": {
+      "name": "Caleb Douglas",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "MIA",
+      "pos": "WR"
+    },
     "13301": {
       "name": "Antonio Williams",
       "injury_status": "Out",
       "status": "Active",
       "team": "WAS",
+      "pos": "WR"
+    },
+    "13346": {
+      "name": "Denzel Boston",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "CLE",
       "pos": "WR"
     }
   }

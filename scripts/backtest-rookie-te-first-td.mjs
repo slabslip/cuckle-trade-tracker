@@ -2,7 +2,7 @@
 /**
  * Backtest: bet STAKE on each team's rookie TE to score the first TD of every game.
  *
- *   node scripts/backtest-rookie-te-first-td.mjs [season] [stake] [multiple]
+ *   node scripts/backtest-rookie-te-first-td.mjs [season] [stake] [multiple] [anytimeStake] [anytimeMultiple]
  *
  * One bet per team per completed game. A win pays stake * multiple profit
  * (multiple 10 = +1000). Sleeper weekly stats carry first_td for the player
@@ -16,6 +16,8 @@ import { DATA, loadNflPlayers, sleeperGet } from "../lib.mjs";
 const SEASON = process.argv[2] || "2026";
 const STAKE = Number(process.argv[3]) || 29;
 const MULT = Number(process.argv[4]) || 10;
+const ANY_STAKE = Number(process.argv[5]) || 40;
+const ANY_MULT = Number(process.argv[6]) || 4;
 
 const players = await loadNflPlayers();
 const sched = (await (await fetch(`https://api.sleeper.app/schedule/nfl/regular/${SEASON}`)).json())
@@ -62,8 +64,9 @@ for (const g of sched) {
     const played = Number(st.gp) > 0 || Number(st.gms_active) > 0;
     const first = (firstTdBy[g.week] || []).find((f) => f.team === g.home || f.team === g.away);
     const won = (firstTdBy[g.week] || []).some((f) => f.pid === te.pid);
+    const anytime = Number(st.anytime_tds) > 0;
     bets.push({
-      week: g.week, game: `${g.away}@${g.home}`, team, player: te.name, played, won,
+      week: g.week, game: `${g.away}@${g.home}`, team, player: te.name, played, won, anytime,
       pnl: won ? STAKE * MULT : -STAKE,
     });
   }
@@ -88,6 +91,28 @@ const summary = {
   rookies: Object.values(byTeam).map((r) => ({ team: r.team, name: r.name, snaps: r.snaps, tgt: r.tgt })),
   winning_bets: wins,
 };
+const anyHits = bets.filter((b) => b.anytime);
+const anytimeFor = (mult) => ({
+  multiple: mult,
+  net: anyHits.length * ANY_STAKE * mult - (bets.length - anyHits.length) * ANY_STAKE,
+});
+summary.anytime = {
+  stake: ANY_STAKE,
+  bets: bets.length,
+  wagered: bets.length * ANY_STAKE,
+  hits: anyHits.length,
+  hit_rate: anyHits.length / bets.length,
+  assumed: anytimeFor(ANY_MULT),
+  by_multiple: [2, 3, 4, 5, 6].map(anytimeFor),
+  break_even_multiple: (bets.length - anyHits.length) / anyHits.length,
+  voided_if_dnp: (() => {
+    const live = bets.filter((b) => b.played);
+    const h = live.filter((b) => b.anytime).length;
+    return { bets: live.length, hits: h, net: h * ANY_STAKE * ANY_MULT - (live.length - h) * ANY_STAKE };
+  })(),
+  tds_by_player: Object.entries(anyHits.reduce((a, b) => ((a[b.player] = (a[b.player] || 0) + 1), a), {})),
+};
+summary.combined_net = summary.net + summary.anytime.assumed.net;
 fs.mkdirSync(`${DATA}/research`, { recursive: true });
 fs.writeFileSync(`${DATA}/research/rookie-te-first-td-backtest.json`, JSON.stringify({ summary, bets }) + "\n");
 console.log(JSON.stringify(summary, null, 1));

@@ -2,7 +2,7 @@
 /**
  * Backtest: bet STAKE on each team's rookie TE to score the first TD of every game.
  *
- *   node scripts/backtest-rookie-te-first-td.mjs [season] [stake] [multiple] [anytimeStake] [anytimeMultiple]
+ *   node scripts/backtest-rookie-te-first-td.mjs [season] [stake] [multiple] [anytimeStake] [anytimeMultiple] [minSnapShare]
  *
  * One bet per team per completed game. A win pays stake * multiple profit
  * (multiple 10 = +1000). Sleeper weekly stats carry first_td for the player
@@ -18,6 +18,7 @@ const STAKE = Number(process.argv[3]) || 29;
 const MULT = Number(process.argv[4]) || 10;
 const ANY_STAKE = Number(process.argv[5]) || 40;
 const ANY_MULT = Number(process.argv[6]) || 4;
+const MIN_SNAP = process.argv[7] === undefined ? 0 : Number(process.argv[7]);
 
 const players = await loadNflPlayers();
 const sched = (await (await fetch(`https://api.sleeper.app/schedule/nfl/regular/${SEASON}`)).json())
@@ -64,9 +65,11 @@ for (const g of sched) {
     const played = Number(st.gp) > 0 || Number(st.gms_active) > 0;
     const first = (firstTdBy[g.week] || []).find((f) => f.team === g.home || f.team === g.away);
     const won = (firstTdBy[g.week] || []).some((f) => f.pid === te.pid);
+    const snapShare = Number(st.tm_off_snp) > 0 ? (Number(st.off_snp) || 0) / Number(st.tm_off_snp) : 0;
+    if (MIN_SNAP > 0 && snapShare < MIN_SNAP) continue;
     const anytime = Number(st.anytime_tds) > 0;
     bets.push({
-      week: g.week, game: `${g.away}@${g.home}`, team, player: te.name, played, won, anytime,
+      week: g.week, game: `${g.away}@${g.home}`, team, player: te.name, played, won, anytime, snapShare,
       pnl: won ? STAKE * MULT : -STAKE,
     });
   }
@@ -75,7 +78,7 @@ for (const g of sched) {
 const sum = (xs) => xs.reduce((a, b) => a + b, 0);
 const wins = bets.filter((b) => b.won);
 const summary = {
-  season: SEASON, stake: STAKE, multiple: MULT,
+  season: SEASON, stake: STAKE, multiple: MULT, min_snap_share: MIN_SNAP,
   completed_games: sched.length,
   teams_with_rookie_te: Object.keys(byTeam).length,
   bets: bets.length,

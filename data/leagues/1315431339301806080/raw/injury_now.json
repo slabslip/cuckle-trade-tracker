@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-13",
-  "n": 88,
+  "as_of": "2026-12-14",
+  "n": 92,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -72,13 +72,6 @@
       "team": "PHI",
       "pos": "TE"
     },
-    "5850": {
-      "name": "Josh Jacobs",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "GB",
-      "pos": "RB"
-    },
     "5859": {
       "name": "A.J. Brown",
       "injury_status": "IR",
@@ -141,6 +134,13 @@
       "status": "Inactive",
       "team": "BAL",
       "pos": "QB"
+    },
+    "7090": {
+      "name": "Darnell Mooney",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "NYG",
+      "pos": "WR"
     },
     "7567": {
       "name": "Kenny Gainwell",
@@ -247,6 +247,13 @@
       "team": "MIA",
       "pos": "RB"
     },
+    "9484": {
+      "name": "Tucker Kraft",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "GB",
+      "pos": "TE"
+    },
     "9486": {
       "name": "Dontayvion Wicks",
       "injury_status": "IR",
@@ -324,6 +331,13 @@
       "team": "NE",
       "pos": "QB"
     },
+    "11581": {
+      "name": "MarShawn Lloyd",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "GB",
+      "pos": "RB"
+    },
     "11589": {
       "name": "Trey Benson",
       "injury_status": "IR",
@@ -372,6 +386,13 @@
       "status": "Inactive",
       "team": "SEA",
       "pos": "RB"
+    },
+    "12483": {
+      "name": "Jack Bech",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "LV",
+      "pos": "WR"
     },
     "12484": {
       "name": "Jayden Higgins",
@@ -574,6 +595,13 @@
       "injury_status": "IR",
       "status": "Inactive",
       "team": "LAC",
+      "pos": "WR"
+    },
+    "13402": {
+      "name": "Skyler Bell",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "BUF",
       "pos": "WR"
     },
     "13404": {

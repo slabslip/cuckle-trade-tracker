@@ -1,0 +1,89 @@
+#!/usr/bin/env node
+/**
+ * Backtest: bet STAKE on each team's rookie TE to score the first TD of every game.
+ *
+ *   node scripts/backtest-rookie-te-first-td.mjs [season] [stake] [multiple]
+ *
+ * One bet per team per completed game. A win pays stake * multiple profit
+ * (multiple 10 = +1000). Sleeper weekly stats carry first_td for the player
+ * who scored the game's first touchdown. A team's rookie TE is the rookie
+ * (years_exp 0) TE on its roster with the most targets this season.
+ */
+import fs from "node:fs";
+import { DATA, loadNflPlayers, sleeperGet } from "../lib.mjs";
+
+const SEASON = process.argv[2] || "2026";
+const STAKE = Number(process.argv[3]) || 29;
+const MULT = Number(process.argv[4]) || 10;
+
+const players = await loadNflPlayers();
+const sched = (await (await fetch(`https://api.sleeper.app/schedule/nfl/regular/${SEASON}`)).json())
+  .filter((g) => g.status === "complete");
+const weeks = [...new Set(sched.map((g) => g.week))].sort((a, b) => a - b);
+
+const stats = {};
+for (const w of weeks) stats[w] = (await sleeperGet(`/stats/nfl/regular/${SEASON}/${w}`)) || {};
+
+const tgt = {};
+for (const w of weeks) for (const [pid, st] of Object.entries(stats[w])) tgt[pid] = (tgt[pid] || 0) + (Number(st.rec_tgt) || 0);
+
+const rookies = Object.entries(players)
+  .filter(([, p]) => p.position === "TE" && p.years_exp === 0 && p.team)
+  .map(([pid, p]) => ({ pid, name: p.full_name, team: p.team, tgt: tgt[pid] || 0, depth: p.depth_chart_order ?? 99 }));
+const byTeam = {};
+for (const r of rookies) {
+  const cur = byTeam[r.team];
+  if (!cur || r.tgt > cur.tgt || (r.tgt === cur.tgt && r.depth < cur.depth)) byTeam[r.team] = r;
+}
+
+const firstTdBy = {};
+for (const w of weeks) {
+  for (const [pid, st] of Object.entries(stats[w])) {
+    if (Number(st.first_td) > 0 && players[pid] && players[pid].team) {
+      (firstTdBy[w] ||= []).push({ pid, team: players[pid].team });
+    }
+  }
+}
+
+const bets = [];
+for (const g of sched) {
+  for (const team of [g.home, g.away]) {
+    const te = byTeam[team];
+    if (!te) continue;
+    const st = stats[g.week][te.pid] || {};
+    const played = Number(st.gp) > 0 || Number(st.gms_active) > 0;
+    const first = (firstTdBy[g.week] || []).find((f) => f.team === g.home || f.team === g.away);
+    const won = (firstTdBy[g.week] || []).some((f) => f.pid === te.pid);
+    bets.push({
+      week: g.week, game: `${g.away}@${g.home}`, team, player: te.name, played, won,
+      pnl: won ? STAKE * MULT : -STAKE,
+    });
+  }
+}
+
+const sum = (xs) => xs.reduce((a, b) => a + b, 0);
+const wins = bets.filter((b) => b.won);
+const summary = {
+  season: SEASON, stake: STAKE, multiple: MULT,
+  completed_games: sched.length,
+  teams_with_rookie_te: Object.keys(byTeam).length,
+  bets: bets.length,
+  wagered: bets.length * STAKE,
+  wins: wins.length,
+  net: sum(bets.map((b) => b.pnl)),
+  voided_if_dnp: (() => {
+    const live = bets.filter((b) => b.played);
+    return { bets: live.length, wagered: live.length * STAKE, wins: live.filter((b) => b.won).length,
+      net: sum(live.map((b) => b.pnl)) };
+  })(),
+  break_even_win_rate: 1 / (MULT + 1),
+  rookies: Object.values(byTeam).map((r) => ({ team: r.team, name: r.name, tgt: r.tgt })),
+  winning_bets: wins,
+};
+fs.mkdirSync(`${DATA}/research`, { recursive: true });
+fs.writeFileSync(`${DATA}/research/rookie-te-first-td-backtest.json`, JSON.stringify({ summary, bets }) + "\n");
+console.log(JSON.stringify(summary, null, 1));
+for (const w of weeks) {
+  const gs = sched.filter((g) => g.week === w).length;
+  console.error("week", w, "games", gs, "first_td holders", (firstTdBy[w] || []).length);
+}

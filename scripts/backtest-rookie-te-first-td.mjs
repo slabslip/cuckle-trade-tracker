@@ -7,7 +7,8 @@
  * One bet per team per completed game. A win pays stake * multiple profit
  * (multiple 10 = +1000). Sleeper weekly stats carry first_td for the player
  * who scored the game's first touchdown. A team's rookie TE is the rookie
- * (years_exp 0) TE on its roster with the most targets this season.
+ * (years_exp 0) TE on its roster with the most targets this season (offensive snaps break ties). Teams whose
+ * rookie TEs never took an offensive snap are skipped.
  */
 import fs from "node:fs";
 import { DATA, loadNflPlayers, sleeperGet } from "../lib.mjs";
@@ -25,15 +26,22 @@ const stats = {};
 for (const w of weeks) stats[w] = (await sleeperGet(`/stats/nfl/regular/${SEASON}/${w}`)) || {};
 
 const tgt = {};
-for (const w of weeks) for (const [pid, st] of Object.entries(stats[w])) tgt[pid] = (tgt[pid] || 0) + (Number(st.rec_tgt) || 0);
+const snaps = {};
+for (const w of weeks) {
+  for (const [pid, st] of Object.entries(stats[w])) {
+    tgt[pid] = (tgt[pid] || 0) + (Number(st.rec_tgt) || 0);
+    snaps[pid] = (snaps[pid] || 0) + (Number(st.off_snp) || 0);
+  }
+}
 
 const rookies = Object.entries(players)
   .filter(([, p]) => p.position === "TE" && p.years_exp === 0 && p.team)
-  .map(([pid, p]) => ({ pid, name: p.full_name, team: p.team, tgt: tgt[pid] || 0, depth: p.depth_chart_order ?? 99 }));
+  .filter(([pid]) => snaps[pid] > 0)
+  .map(([pid, p]) => ({ pid, name: p.full_name, team: p.team, tgt: tgt[pid] || 0, snaps: snaps[pid] || 0 }));
 const byTeam = {};
 for (const r of rookies) {
   const cur = byTeam[r.team];
-  if (!cur || r.tgt > cur.tgt || (r.tgt === cur.tgt && r.depth < cur.depth)) byTeam[r.team] = r;
+  if (!cur || r.tgt > cur.tgt || (r.tgt === cur.tgt && r.snaps > cur.snaps)) byTeam[r.team] = r;
 }
 
 const firstTdBy = {};
@@ -77,7 +85,7 @@ const summary = {
       net: sum(live.map((b) => b.pnl)) };
   })(),
   break_even_win_rate: 1 / (MULT + 1),
-  rookies: Object.values(byTeam).map((r) => ({ team: r.team, name: r.name, tgt: r.tgt })),
+  rookies: Object.values(byTeam).map((r) => ({ team: r.team, name: r.name, snaps: r.snaps, tgt: r.tgt })),
   winning_bets: wins,
 };
 fs.mkdirSync(`${DATA}/research`, { recursive: true });

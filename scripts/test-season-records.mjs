@@ -26,7 +26,7 @@ for (const need of [
   'closest("[data-season-records-open]")',
   'getLeagueJson("season-records.json")',
   "seasonRecordsOpenKey",
-  "const DATA_DASH_MAX = 32",
+  "const DATA_DASH_MAX = 33",
   'src.splice(after + 1, 0, "season_records")',
 ]) {
   if (!page.includes(need) && !gen.includes(need)) fail("missing: " + need);
@@ -36,8 +36,8 @@ for (const need of [
   const def = (page.match(/const DATA_DASH_DEFAULT = \[([\s\S]*?)\];/) || [])[1] || "";
   const doorIds = [...doors.matchAll(/"([a-z0-9_]+)"/g)].map((m) => m[1]);
   const defIds = [...def.matchAll(/"([a-z0-9_]+)"/g)].map((m) => m[1]);
-  if (doorIds.length !== 32 || defIds.length !== 32) {
-    fail("DATA_DOORS / DEFAULT must be 32 tiles, got " + doorIds.length + "/" + defIds.length);
+  if (doorIds.length !== 33 || defIds.length !== 33) {
+    fail("DATA_DOORS / DEFAULT must be 33 tiles, got " + doorIds.length + "/" + defIds.length);
   }
   if (doorIds[31] !== "season_records" || defIds[31] !== "season_records") {
     fail("Season records must be door tile 32");
@@ -73,7 +73,7 @@ if (!fs.existsSync(design)) fail("missing " + design);
 console.log(JSON.stringify({
   ok: true,
   lab: "Season records",
-  doors: 32,
+  doors: 33,
   n_seasons: book.n_seasons,
   n: book.n,
   top: book.seats.slice(0, 5).map((s) => ({

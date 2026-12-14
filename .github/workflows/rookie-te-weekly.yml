@@ -1,0 +1,79 @@
+# Weekly rookie TE touchdown board for Home: which price to look for before
+# betting each rookie TE anytime / first TD. Tuesday morning (Central) picks up
+# Monday night, Thursday morning refreshes before the week's lines move.
+# Reads Sleeper only. Never runs generate-page.mjs.
+name: rookie-te-weekly
+
+on:
+  schedule:
+    - cron: "30 13 * * 2"
+    - cron: "0 14 * * 4"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: league-sync-1315431339301806080
+  cancel-in-progress: false
+
+jobs:
+  board:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Cache Sleeper players dictionary
+        uses: actions/cache@v4
+        with:
+          path: data/players.nfl.json
+          key: players-nfl-${{ runner.os }}-v1
+          restore-keys: |
+            players-nfl-${{ runner.os }}-
+
+      - name: Ensure players.nfl.json
+        env:
+          SLEEPER_FRESH_PLAYERS: "1"
+        run: node ensure-players.mjs --fresh
+
+      - name: Build rookie TE board
+        env:
+          LEAGUE_ID: "1315431339301806080"
+        run: node build-rookie-te-bets.mjs "$LEAGUE_ID"
+
+      - name: Bust DATA_V when the board changed
+        run: |
+          set -e
+          if git diff --quiet -- data/leagues/*/ui/rookie-te-bets.json data/ui/rookie-te-bets.json; then
+            echo "No board change"
+            exit 0
+          fi
+          stamp="rookiete$(date -u +%Y%m%d%H%M%S)"
+          node scripts/bust-data-v.mjs "$stamp" "chuckle-shell-v$(date -u +%Y%m%d%H%M%S)-rookiete"
+
+      - name: Commit board if changed
+        run: |
+          set -e
+          git config user.name "cuckle-league-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add \
+            data/leagues/*/ui/rookie-te-bets.json \
+            data/ui/rookie-te-bets.json \
+            generate-page.mjs index.html sw.js || true
+          if git diff --cached --quiet; then
+            echo "No rookie TE board changes to commit"
+            exit 0
+          fi
+          git commit -m "Weekly rookie TE bet board."
+          for i in 1 2 3 4; do
+            git pull --rebase origin main && git push origin main && break
+            echo "push conflict, retry $i"
+            sleep $((i * 4))
+          done

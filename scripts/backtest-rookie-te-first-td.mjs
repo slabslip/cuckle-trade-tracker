@@ -38,7 +38,7 @@ for (const w of weeks) {
 
 const rookies = Object.entries(players)
   .filter(([, p]) => p.position === "TE" && p.years_exp === 0 && p.team)
-  .filter(([pid]) => snaps[pid] > 0)
+  .filter(([pid]) => process.env.ALL_ROOKIE_TES || snaps[pid] > 0)
   .map(([pid, p]) => ({ pid, name: p.full_name, team: p.team, tgt: tgt[pid] || 0, snaps: snaps[pid] || 0 }));
 const byTeam = {};
 for (const r of rookies) {

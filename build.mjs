@@ -70,6 +70,7 @@ const steps = [
   ["build-black-day.mjs", leagueId],
   ["build-season-records.mjs", leagueId],
   ["build-td-highs.mjs", leagueId],
+  ["build-rookie-te-bets.mjs", leagueId],
   ["build-median-monitor.mjs", leagueId],
   ["build-ring-leaders.mjs", leagueId],
   ["build-trade-web.mjs", leagueId],

@@ -1687,6 +1687,27 @@
     .home-desk-sub {
       margin: 0 0 8px; font-size: 0.75rem; line-height: 1.35; color: var(--muted);
     }
+    .home-bets { margin-top: 14px; }
+    .home-bet-row {
+      background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+      padding: 10px 14px; margin: 0 0 8px;
+      box-shadow: inset 3px 0 0 var(--lh-gold, #e0b44c);
+    }
+    .home-bet-row.home-bet-long { box-shadow: inset 3px 0 0 var(--dim); }
+    .home-bet-row.home-bet-pass,
+    .home-bet-row.home-bet-early { box-shadow: none; opacity: 0.72; }
+    .home-bet-top {
+      display: flex; justify-content: space-between; align-items: baseline; gap: 10px;
+      font-size: 0.9375rem; color: var(--text);
+    }
+    .home-bet-top span { font-size: 0.75rem; color: var(--muted); white-space: nowrap; }
+    .home-bet-odds {
+      display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 6px 0 0;
+      font-size: 0.8125rem; color: var(--muted);
+    }
+    .home-bet-odds b { color: var(--text); font-size: 0.9375rem; font-variant-numeric: tabular-nums; }
+    .home-bet-odds.home-bet-wait { font-size: 0.75rem; }
+    .home-bets-foot { margin: 8px 0 0; }
     .home-you { margin: 0 0 8px; }
     .home-you-stack { display: flex; flex-direction: column; align-items: flex-start; }
     button.home-you-plate {
@@ -5371,7 +5392,7 @@
     let lens = "t0";
     let runLens = "y2";
     let lensPicker = "trade";
-    const DATA_V = "tdhighs20261214150000";
+    const DATA_V = "rookiebets20261214160000";
     /**
      * League home's five lists, in one place. They used to be five accordion packs stacked down
      * the screen, each with its own header and any number of them expanded at once; they are now
@@ -5683,6 +5704,7 @@
     let cornerstoneTradesBook = null;
     let pipelineBook = null;
     let headToHeadBook = null;
+    let rookieTeBetsBook = null;
     let leagueLoadGen = 0;
     let cosmeticsEquip = { title: null, emblem: null };
     let cosmeticsBySeat = {};
@@ -13130,6 +13152,7 @@
       couldaWouldaShouldaQ = "";
       couldaWouldaShouldaPickKey = "";
       headToHeadBook = null;
+      rookieTeBetsBook = null;
       overnight = null;
       overnightLoading = false;
       overnightOpen = false;
@@ -13168,7 +13191,7 @@
       const gen = ++leagueLoadGen;
       const wantId = (activeLeague && activeLeague.sleeper_league_id) || "1315431339301806080";
       // Independent league JSON can load in parallel — sequential awaits were ~7 RTTs on cold boot.
-      const [membersRaw, leagueRaw, titlesRaw, marksRaw, newsRaw, votesRaw, picksRaw, cuffsRaw, calcRaw, cosRaw, peRaw, dirRaw, weekRaw, finishesRaw, projFinishRaw, seasonArcsRaw, managerArchRaw, bestBallHypeRaw, biggestChokerRaw, closestGamesRaw, hardestScheduleRaw, rosterChangesRaw, seasonUpsideRaw, blackDayRaw, seasonRecordsRaw, tdHighsRaw, medianMonitorRaw, mostSharedRaw, dayTradedRaw, assDenominatorRaw, tradeFirstsRaw, ringLeadersRaw, tradeWebRaw, couldaWouldaShouldaRaw, bestWaiverRaw, cornerstoneTradesRaw, pipelineRaw, headToHeadRaw] = await Promise.all([
+      const [membersRaw, leagueRaw, titlesRaw, marksRaw, newsRaw, votesRaw, picksRaw, cuffsRaw, calcRaw, cosRaw, peRaw, dirRaw, weekRaw, finishesRaw, projFinishRaw, seasonArcsRaw, managerArchRaw, bestBallHypeRaw, biggestChokerRaw, closestGamesRaw, hardestScheduleRaw, rosterChangesRaw, seasonUpsideRaw, blackDayRaw, seasonRecordsRaw, tdHighsRaw, medianMonitorRaw, mostSharedRaw, dayTradedRaw, assDenominatorRaw, tradeFirstsRaw, ringLeadersRaw, tradeWebRaw, couldaWouldaShouldaRaw, bestWaiverRaw, cornerstoneTradesRaw, pipelineRaw, headToHeadRaw, rookieTeBetsRaw] = await Promise.all([
         getLeagueJson("members.json"),
         getLeagueJson("league.json"),
         getLeagueJson("titles.json").catch(() => ({ titles: [] })),
@@ -13207,6 +13230,7 @@
         getLeagueJson("cornerstone-trades.json").catch(() => null),
         getLeagueJson("pipeline.json").catch(() => null),
         getLeagueJson("head-to-head.json").catch(() => null),
+        getLeagueJson("rookie-te-bets.json").catch(() => null),
       ]);
       if (gen !== leagueLoadGen) return;
       const nowId = (activeLeague && activeLeague.sleeper_league_id) || "1315431339301806080";
@@ -13384,6 +13408,10 @@
         headToHeadBook = headToHeadRaw && Number(headToHeadRaw.v) >= 1
           && headToHeadRaw.pairs ? headToHeadRaw : null;
       } catch (err) { headToHeadBook = null; }
+      try {
+        rookieTeBetsBook = rookieTeBetsRaw && Number(rookieTeBetsRaw.v) >= 1
+          && Array.isArray(rookieTeBetsRaw.tes) ? rookieTeBetsRaw : null;
+      } catch (err) { rookieTeBetsBook = null; }
       getLeagueJson("name-history.json").then(function (book) {
         nameHistoryBook = book && book.v === 1 && book.seats ? book : null;
         if (appScreen === "joinWelcome") render();
@@ -37274,7 +37302,62 @@
         + leagueTapeHtml()
         + homeTopDoorsHtml()
         + '<div class="lh-calc-slot">' + door + "</div>"
-        + homeDeskHtml();
+        + homeDeskHtml()
+        + homeRookieBetsHtml();
+    }
+
+    function rookieBetPlus(n) {
+      return "+" + Number(n).toLocaleString("en-US");
+    }
+
+    function rookieBetMatchup(g) {
+      if (!g) return "Bye";
+      const day = g.date
+        ? new Date(g.date + "T12:00:00Z").toLocaleDateString("en-US", { weekday: "short", timeZone: "UTC" })
+        : "";
+      return (g.home ? "vs " : "@ ") + g.opp + (g.live ? " · live" : day ? " · " + day : "");
+    }
+
+    function homeRookieBetsHtml() {
+      const book = rookieTeBetsBook;
+      if (!book || !book.tes || !book.tes.length) return "";
+      const ageDays = book.as_of
+        ? (Date.now() - new Date(book.as_of + "T12:00:00Z").getTime()) / 86400000
+        : 99;
+      if (!(ageDays <= 14)) return "";
+      const rows = book.tes.map(function (t) {
+        const bits = [
+          Math.round((t.snap_share || 0) * 100) + "% snaps",
+          Number(t.tgt_pg || 0).toFixed(1) + " tgt",
+          Number(t.rz_pg || 0).toFixed(1) + " red zone",
+        ];
+        const meta = bits.join(" · ") + " a game · " + (t.tds || 0) + " TD" + ((t.tds || 0) === 1 ? "" : "s")
+          + (t.first_tds ? ", " + t.first_tds + " first" : "");
+        let odds;
+        if (t.tier === "early") {
+          odds = '<p class="home-bet-odds home-bet-wait">Needs ' + book.min_games + " games of snaps (has " + t.games + ").</p>";
+        } else if (t.tier === "pass" || t.min_any == null) {
+          odds = '<p class="home-bet-odds home-bet-wait">Pass. No normal price pays enough.</p>';
+        } else {
+          odds = '<p class="home-bet-odds"><span>Anytime TD <b>' + rookieBetPlus(t.min_any) + "</b></span>"
+            + "<span>First TD <b>" + rookieBetPlus(t.min_first) + "</b></span></p>";
+        }
+        return '<div class="home-bet-row home-bet-' + esc(t.tier) + '">'
+          + '<div class="home-bet-top"><b>' + esc(t.name) + "</b>"
+          + "<span>" + esc(t.team) + " " + esc(rookieBetMatchup(t.next)) + "</span></div>"
+          + odds
+          + '<p class="home-desk-meta">' + esc(meta) + "</p>"
+          + "</div>";
+      }).join("");
+      const asOf = book.as_of
+        ? new Date(book.as_of + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" })
+        : "";
+      return '<section class="home-desk home-bets" aria-label="Rookie TE bets">'
+        + '<div class="home-desk-h">Rookie TE bets</div>'
+        + '<p class="home-desk-sub">Bet a rookie TE only if the book pays the price shown or better.' + (asOf ? " Updated " + esc(asOf) + "." : "") + "</p>"
+        + rows
+        + '<p class="home-desk-sub home-bets-foot">Price is break-even plus a 10% cushion, from targets and red-zone targets this season. Not betting advice.</p>'
+        + "</section>";
     }
 
     function homeTopDoorsHtml() {

@@ -1,12 +1,19 @@
 {
-  "as_of": "2026-12-14",
-  "n": 92,
+  "as_of": "2026-12-15",
+  "n": 97,
   "players": {
     "2133": {
       "name": "Davante Adams",
       "injury_status": "IR",
       "status": "Inactive",
       "team": "LAR",
+      "pos": "WR"
+    },
+    "2216": {
+      "name": "Mike Evans",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "SF",
       "pos": "WR"
     },
     "2505": {
@@ -29,6 +36,13 @@
       "status": "Inactive",
       "team": "CLE",
       "pos": "QB"
+    },
+    "4033": {
+      "name": "David Njoku",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "LAC",
+      "pos": "TE"
     },
     "4037": {
       "name": "Chris Godwin Jr.",
@@ -79,6 +93,13 @@
       "team": "NE",
       "pos": "WR"
     },
+    "5872": {
+      "name": "Deebo Samuel Sr.",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "SF",
+      "pos": "WR"
+    },
     "5892": {
       "name": "David Montgomery",
       "injury_status": "IR",
@@ -121,13 +142,6 @@
       "team": "PHI",
       "pos": "QB"
     },
-    "7021": {
-      "name": "Rico Dowdle",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "PIT",
-      "pos": "RB"
-    },
     "7083": {
       "name": "Tyler Huntley",
       "injury_status": "IR",
@@ -141,6 +155,13 @@
       "status": "Active",
       "team": "NYG",
       "pos": "WR"
+    },
+    "7527": {
+      "name": "Mac Jones",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "SF",
+      "pos": "QB"
     },
     "7567": {
       "name": "Kenny Gainwell",
@@ -289,6 +310,13 @@
       "team": "TEN",
       "pos": "RB"
     },
+    "10219": {
+      "name": "Chris Rodriguez Jr.",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "JAX",
+      "pos": "RB"
+    },
     "10222": {
       "name": "Jayden Reed",
       "injury_status": "IR",
@@ -407,13 +435,6 @@
       "status": "Inactive",
       "team": "LAR",
       "pos": "TE"
-    },
-    "12490": {
-      "name": "Bhayshul Tuten",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "JAX",
-      "pos": "RB"
     },
     "12495": {
       "name": "Ollie Gordon II",
@@ -534,6 +555,13 @@
       "team": "ARI",
       "pos": "RB"
     },
+    "13289": {
+      "name": "Drew Allar",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "PIT",
+      "pos": "QB"
+    },
     "13296": {
       "name": "Caleb Douglas",
       "injury_status": "Questionable",
@@ -617,6 +645,13 @@
       "status": "Inactive",
       "team": "SF",
       "pos": "WR"
+    },
+    "13423": {
+      "name": "Eli Heidenreich",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "PIT",
+      "pos": "RB"
     },
     "13424": {
       "name": "Seth McGowan",

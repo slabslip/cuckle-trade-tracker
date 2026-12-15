@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-15",
-  "n": 97,
+  "n": 98,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -155,6 +155,13 @@
       "status": "Active",
       "team": "NYG",
       "pos": "WR"
+    },
+    "7523": {
+      "name": "Trevor Lawrence",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "JAX",
+      "pos": "QB"
     },
     "7527": {
       "name": "Mac Jones",

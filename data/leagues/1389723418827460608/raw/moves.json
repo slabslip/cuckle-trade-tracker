@@ -12245,5 +12245,53 @@
     "drops": {
       "13297": 7
     }
+  },
+  {
+    "transaction_id": "1438574589893435392",
+    "type": "free_agent",
+    "league_id": "1389723418827460608",
+    "season": "2026",
+    "week": 14,
+    "created": 1797345418955,
+    "date": "2026-12-15",
+    "roster_ids": [
+      12
+    ],
+    "adds": {},
+    "drops": {
+      "11563": 12
+    }
+  },
+  {
+    "transaction_id": "1438558868069183488",
+    "type": "free_agent",
+    "league_id": "1389723418827460608",
+    "season": "2026",
+    "week": 14,
+    "created": 1797341670580,
+    "date": "2026-12-15",
+    "roster_ids": [
+      5
+    ],
+    "adds": {},
+    "drops": {
+      "13421": 5
+    }
+  },
+  {
+    "transaction_id": "1438558290807128064",
+    "type": "free_agent",
+    "league_id": "1389723418827460608",
+    "season": "2026",
+    "week": 14,
+    "created": 1797341532951,
+    "date": "2026-12-15",
+    "roster_ids": [
+      5
+    ],
+    "adds": {},
+    "drops": {
+      "11729": 5
+    }
   }
 ]

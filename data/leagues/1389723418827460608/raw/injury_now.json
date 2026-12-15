@@ -65,6 +65,13 @@
       "team": "CHI",
       "pos": "RB"
     },
+    "7523": {
+      "name": "Trevor Lawrence",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "JAX",
+      "pos": "QB"
+    },
     "7588": {
       "name": "Javonte Williams",
       "injury_status": "Questionable",
@@ -113,13 +120,6 @@
       "status": "Active",
       "team": "NE",
       "pos": "QB"
-    },
-    "11729": {
-      "name": "Sione Vaki",
-      "injury_status": "Out",
-      "status": "Active",
-      "team": "DET",
-      "pos": "RB"
     },
     "12495": {
       "name": "Ollie Gordon II",

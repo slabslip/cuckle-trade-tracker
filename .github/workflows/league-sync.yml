@@ -95,8 +95,17 @@ jobs:
             exit 0
           fi
           git commit -m "Sync league ${LEAGUE_ID} meter book."
+          pushed=0
           for i in 1 2 3 4; do
-            git pull --rebase origin main && git push origin main && break
+            if git push origin main; then
+              pushed=1
+              break
+            fi
             echo "push conflict, retry $i"
+            git pull --rebase --autostash origin main
             sleep $((i * 4))
           done
+          if [ "$pushed" != 1 ]; then
+            echo "League sync did not reach main"
+            exit 1
+          fi

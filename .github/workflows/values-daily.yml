@@ -94,16 +94,30 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add \
             data/ktc data/fc data/dd data/dp/latest \
-            data/value_curve.json data/value_snapshots.json \
+            data/value_curve.json data/value_curve_1qb.json data/value_snapshots.json \
             data/leagues data/ui \
             generate-page.mjs index.html sw.js || true
           if git diff --cached --quiet; then
             echo "No value-book changes to commit"
             exit 0
           fi
+          if ! git diff --quiet; then
+            echo "Unstaged tracked changes remain after staging the value book"
+            git diff --name-only
+            exit 1
+          fi
           git commit -m "Daily player-value snapshots and today-book reprice."
+          pushed=0
           for i in 1 2 3 4; do
-            git pull --rebase origin main && git push origin main && break
+            if git push origin main; then
+              pushed=1
+              break
+            fi
             echo "push conflict, retry $i"
+            git pull --rebase --autostash origin main
             sleep $((i * 4))
           done
+          if [ "$pushed" != 1 ]; then
+            echo "Value book did not reach main"
+            exit 1
+          fi

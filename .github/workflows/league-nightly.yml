@@ -76,7 +76,11 @@ jobs:
             data/ui/me \
             data/ui/calculator.json \
             data/ui/cuffs.json \
-            data/ui/marks.json; then
+            data/ui/marks.json \
+            data/leagues/*/ui/projected-finish.json \
+            data/leagues/*/ui/week-scores.json \
+            data/ui/projected-finish.json \
+            data/ui/week-scores.json; then
             echo "No tape / seat change"
             exit 0
           fi
@@ -98,8 +102,17 @@ jobs:
             exit 0
           fi
           git commit -m "Nightly Sleeper tape: trades, rosters, and seats."
+          pushed=0
           for i in 1 2 3 4; do
-            git pull --rebase origin main && git push origin main && break
+            if git push origin main; then
+              pushed=1
+              break
+            fi
             echo "push conflict, retry $i"
+            git pull --rebase --autostash origin main
             sleep $((i * 4))
           done
+          if [ "$pushed" != 1 ]; then
+            echo "Nightly tape did not reach main"
+            exit 1
+          fi

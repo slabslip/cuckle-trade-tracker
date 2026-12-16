@@ -85,8 +85,17 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/ui/news.json data/leagues/*/ui/news.json generate-page.mjs index.html
           git commit -m "Refresh news feed from shared tweets."
+          pushed=0
           for i in 1 2 3 4; do
-            git pull --rebase origin main && git push origin main && break
+            if git push origin main; then
+              pushed=1
+              break
+            fi
             echo "push conflict, retry $i"
+            git pull --rebase --autostash origin main
             sleep $((i * 4))
           done
+          if [ "$pushed" != 1 ]; then
+            echo "News feed did not reach main"
+            exit 1
+          fi

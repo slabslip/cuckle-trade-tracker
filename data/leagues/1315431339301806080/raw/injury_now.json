@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-15",
-  "n": 98,
+  "as_of": "2026-12-16",
+  "n": 100,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -245,6 +245,13 @@
       "injury_status": "IR",
       "status": "Inactive",
       "team": "KC",
+      "pos": "WR"
+    },
+    "8676": {
+      "name": "Rashid Shaheed",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "SEA",
       "pos": "WR"
     },
     "8698": {
@@ -532,6 +539,13 @@
       "injury_status": "Out",
       "status": "Active",
       "team": "NE",
+      "pos": "WR"
+    },
+    "13150": {
+      "name": "Darius Cooper",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "PHI",
       "pos": "WR"
     },
     "13272": {

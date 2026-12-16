@@ -31,6 +31,8 @@ import {
   mcSeatBlendWeight,
   bestBallScoreMu,
   simulateLosersBracketBestBall,
+  simulateSixTeamPlayoffs,
+  playoffLocksFromBracket,
   mulberry32,
   BEST_BALL_LIFT,
   DEFAULT_MC_SIMS,
@@ -405,6 +407,23 @@ assert.ok(mcBook.mc && mcBook.mc.n_sims === 400);
 assert.ok(mcBook.seats[0].mc_mean != null);
 assert.ok(mcBook.seats[0].mc_p10 <= mcBook.seats[0].mc_p90);
 assert.equal(mcBook.seats[0].name, "Alpha");
+
+// A finished playoff game stays finished: the locked winner takes the title
+// even when the other seed is the stronger scoring model.
+{
+  const locks = playoffLocksFromBracket([
+    { t1: 3, t2: 6, w: 6 },
+    { t1: 4, t2: 5, w: 5 },
+    { t1: 1, t2: 5, w: 5 },
+    { t1: 2, t2: 6, w: 6 },
+    { t1: 5, t2: 6, w: 6 },
+  ]);
+  const models = {};
+  for (let rid = 1; rid <= 6; rid++) models[String(rid)] = { mu: 200 - rid, sd: 1 };
+  const place = simulateSixTeamPlayoffs([1, 2, 3, 4, 5, 6], models, mulberry32(3), locks);
+  assert.equal(place.get(6), 1);
+  assert.equal(place.get(5), 2);
+}
 
 console.log("mc smoke", {
   lead: mc.by_roster["1"].mean_place,

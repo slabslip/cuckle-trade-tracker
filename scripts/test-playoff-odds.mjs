@@ -55,8 +55,17 @@ const book = JSON.parse(
 );
 if (!Array.isArray(book.seats) || book.seats.length < 2) fail("projected-finish seats missing");
 if (!book.seats.every((s) => s.mc_p_make != null && s.mc_p_bye != null
-  && s.mc_make_n != null && s.mc_bye_n != null)) {
-  fail("each seat needs exact mc_p_make/mc_p_bye + make_n/bye_n");
+  && s.mc_make_n != null && s.mc_bye_n != null
+  && s.mc_p_champ != null && s.mc_champ_n != null)) {
+  fail("each seat needs exact mc_p_make/mc_p_bye/mc_p_champ + make_n/bye_n/champ_n");
+}
+if (Number(book.remaining_games) === 0
+  && Number(book.official_week) >= (Number(book.playoff_week_start) || 15) - 1) {
+  const title = book.seats.reduce((n, s) => n + Number(s.mc_p_champ || 0), 0);
+  if (!(title > 0.99 && title < 1.01)) fail("playoff title odds must sum to 1, got " + title);
+  if (!page.includes("function playoffOddsTitleRace(") || !gen.includes("function playoffOddsTitleRace(")) {
+    fail("playoff odds must lead with title odds after the regular season");
+  }
 }
 if (book.in_flight) {
   if (!(book.live_open_n > 0) && !(book.live_locked_n >= 0)) {

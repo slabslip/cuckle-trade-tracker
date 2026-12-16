@@ -33,6 +33,7 @@ import {
 import {
   DEFAULT_MC_SIMS,
   attachMonteCarloToBook,
+  playoffLocksFromBracket,
 } from "./lib/projected-finish-mc.mjs";
 import {
   applyInFlightWeekResults,
@@ -571,7 +572,23 @@ async function main() {
     }
   }
 
-  if (bankWeek >= 1 && (rem.pairs.length || livePairsForMc.length)) {
+  // Regular season can be over while the playoff bracket is still open.
+  // Remaining RS pairs go to zero then, and odds still have to feed the tiles.
+  const regularSeasonDone = Number(lastOfficial) >= Number(playoffStart) - 1;
+  let playoffLocks = null;
+  if (regularSeasonDone) {
+    try {
+      const [winners, losers] = await Promise.all([
+        sleeperGet(`/league/${leagueId}/winners_bracket`),
+        sleeperGet(`/league/${leagueId}/losers_bracket`),
+      ]);
+      playoffLocks = playoffLocksFromBracket([].concat(winners || [], losers || []));
+    } catch (err) {
+      console.warn("playoff bracket locks skipped:", err && err.message ? err.message : err);
+      playoffLocks = null;
+    }
+  }
+  if (bankWeek >= 1 && (rem.pairs.length || livePairsForMc.length || regularSeasonDone)) {
     attachMonteCarloToBook(book, {
       seats: mcSeats,
       remainingPairs: rem.pairs,
@@ -581,6 +598,7 @@ async function main() {
       playoffWeekStart: playoffStart,
       nSims: DEFAULT_MC_SIMS,
       scenario,
+      playoffLocks,
     });
   }
 

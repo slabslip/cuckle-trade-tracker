@@ -5400,7 +5400,7 @@ const html = `<!DOCTYPE html>
     let lens = "t0";
     let runLens = "y2";
     let lensPicker = "trade";
-    const DATA_V = "nightly20261216185607";
+    const DATA_V = "league20261216213059";
     /**
      * League home's five lists, in one place. They used to be five accordion packs stacked down
      * the screen, each with its own header and any number of them expanded at once; they are now
@@ -5561,7 +5561,7 @@ const html = `<!DOCTYPE html>
       { id: "day_traded", lab: "Day traded", desk: "lists", group: "memory", size: "full", why: "Players most added and dropped on the wire. Ranked by adds + drops. Tap for the recent tape." },
       { id: "ass_denominator", lab: "Ass denominator", desk: "lists", group: "memory", size: "full", why: "Players held longest on the worst rosters — weighted days on bottom-half and sacko seats. Tap for the seat tape." },
       { id: "trade_firsts", lab: "Trade FIRSTS", desk: "lists", group: "memory", size: "full", why: "Pick a seat, then every deal where they sent a first-round draft pick." },
-      { id: "playoff_odds", lab: "Playoff odds", desk: "lists", group: "who", size: "full", why: "This season’s Monte Carlo odds to make the top six and to seed a first-round bye (1–2). Same paths as Expected finish." },
+      { id: "playoff_odds", lab: "Playoff odds", desk: "lists", group: "who", size: "full", why: "Monte Carlo odds to make the top six, seed a first-round bye, and win the title. After the regular season the tile leads with title odds. Same paths as Expected finish." },
       { id: "coulda_woulda_shoulda", lab: "Coulda woulda shoulda", desk: "lists", group: "memory", size: "full", why: "Search any drafted player. See who went 2 picks ahead and 2 picks behind in that draft." },
       { id: "roster_changes", lab: "Roster changes", desk: "lists", group: "memory", size: "full", why: "Week 1 starters vs current starters, side by side, with the same week’s projected scores. Tap a seat for both lineups." },
       { id: "season_upside", lab: "Season upside", desk: "lists", group: "who", size: "full", why: "Each seat’s season upside / baseline / downside — highest, average, and lowest weekly points. Possible = optimal lineup from the full roster (starters + sitting). Started = the set lineup. Tap for the week tape." },
@@ -6238,7 +6238,14 @@ const html = `<!DOCTYPE html>
       if (canon === "playoff_odds") {
         const seats = (projectedFinishBook && Array.isArray(projectedFinishBook.seats))
           ? projectedFinishBook.seats.slice() : [];
+        const titleRace = playoffOddsTitleRace();
         seats.sort(function (a, b) {
+          if (titleRace) {
+            return (Number(b.mc_p_champ) || 0) - (Number(a.mc_p_champ) || 0)
+              || (Number(b.mc_p_bye) || 0) - (Number(a.mc_p_bye) || 0)
+              || (Number(a.proj_finish) || 99) - (Number(b.proj_finish) || 99)
+              || String(a.name || "").localeCompare(String(b.name || ""));
+          }
           return (Number(b.mc_p_make) || 0) - (Number(a.mc_p_make) || 0)
             || (Number(b.mc_p_bye) || 0) - (Number(a.mc_p_bye) || 0)
             || (Number(a.proj_finish) || 99) - (Number(b.proj_finish) || 99)
@@ -6247,13 +6254,16 @@ const html = `<!DOCTYPE html>
         return seats.map(function (s, i) {
           const makeLab = fmtOddsPct(s.mc_p_make, s.mc_make_n, s.mc_n_sims);
           const byeLab = fmtOddsPct(s.mc_p_bye, s.mc_bye_n, s.mc_n_sims);
+          const titleLab = fmtOddsPct(s.mc_p_champ, s.mc_champ_n, s.mc_n_sims);
           const missLab = fmtOddsMissPct(s.mc_p_make, s.mc_make_n, s.mc_n_sims);
           return {
             key: String(s.user_id || s.name || i),
             name: s.name,
-            metric: makeLab,
-            sub: "Make top 6 · " + makeLab
-              + (missLab && missLab !== "0%" ? (" · miss · " + missLab) : "")
+            metric: titleRace ? titleLab : makeLab,
+            sub: (titleRace
+              ? ("Title · " + titleLab + " · make top 6 · " + makeLab)
+              : ("Make top 6 · " + makeLab
+                + (missLab && missLab !== "0%" ? (" · miss · " + missLab) : "")))
               + " · first-round bye · " + byeLab
               + (s.proj_finish != null ? (" · proj #" + s.proj_finish) : "")
               + " · tap for paths",
@@ -8839,12 +8849,19 @@ const html = `<!DOCTYPE html>
       } else       if (id === "playoff_odds") {
         const seats = (projectedFinishBook && Array.isArray(projectedFinishBook.seats))
           ? projectedFinishBook.seats.slice() : [];
+        const titleRace = playoffOddsTitleRace();
         seats.sort(function (a, b) {
+          if (titleRace) {
+            return (Number(b.mc_p_champ) || 0) - (Number(a.mc_p_champ) || 0)
+              || (Number(b.mc_p_bye) || 0) - (Number(a.mc_p_bye) || 0);
+          }
           return (Number(b.mc_p_make) || 0) - (Number(a.mc_p_make) || 0)
             || (Number(b.mc_p_bye) || 0) - (Number(a.mc_p_bye) || 0);
         });
         const lead = seats[0];
-        if (lead && Number.isFinite(Number(lead.mc_p_make))) {
+        if (titleRace && lead && Number.isFinite(Number(lead.mc_p_champ))) {
+          fig = receiptDoorLeadFig(lead.name, fmtOddsPct(lead.mc_p_champ, lead.mc_champ_n, lead.mc_n_sims));
+        } else if (lead && Number.isFinite(Number(lead.mc_p_make))) {
           fig = receiptDoorLeadFig(lead.name, fmtOddsPct(lead.mc_p_make, lead.mc_make_n, lead.mc_n_sims));
         }
       } else if (id === "coulda_woulda_shoulda") {
@@ -10706,8 +10723,11 @@ const html = `<!DOCTYPE html>
               + (lockedN != null ? lockedN + " locked" : "locked")
               + (openN != null ? (" · " + openN + " live with yet-to-play") : " · live residual"))
             : "")
-          + ". Mid-week games use the score as it stands plus remaining starter projections."
-          + " Big number is make %. Subline shows miss % when it isn’t zero. Tap a seat for path counts.";
+          + (playoffOddsTitleRace()
+            ? ". Regular season is done. Big number is title %. Finished playoff games stay locked."
+            : ". Mid-week games use the score as it stands plus remaining starter projections."
+              + " Big number is make %. Subline shows miss % when it isn’t zero.")
+          + " Tap a seat for path counts.";
       }
       else if (id === "coulda_woulda_shoulda") {
         const n = couldaWouldaShouldaBook && couldaWouldaShouldaBook.n_players;
@@ -15786,6 +15806,14 @@ const html = `<!DOCTYPE html>
       }
       return "Paths · MC mean #" + mean.toFixed(1) + band + t4 + makeLab + byeLab + champLab
         + (n ? (" · " + n + " sims") : "") + ".";
+    }
+
+    function playoffOddsTitleRace() {
+      const book = projectedFinishBook;
+      if (!book) return false;
+      const pws = Number(book.playoff_week_start) || 15;
+      const week = Number(book.official_week != null ? book.official_week : book.week) || 0;
+      return Number(book.remaining_games) === 0 && week >= pws - 1;
     }
 
     function playoffOddsPctWord(p) {
@@ -22083,11 +22111,21 @@ const html = `<!DOCTYPE html>
       if (id === "playoff_odds") {
         const seats = (projectedFinishBook && Array.isArray(projectedFinishBook.seats))
           ? projectedFinishBook.seats.slice() : [];
+        const titleRace = playoffOddsTitleRace();
         seats.sort(function (a, b) {
+          if (titleRace) {
+            return (Number(b.mc_p_champ) || 0) - (Number(a.mc_p_champ) || 0)
+              || (Number(b.mc_p_bye) || 0) - (Number(a.mc_p_bye) || 0);
+          }
           return (Number(b.mc_p_make) || 0) - (Number(a.mc_p_make) || 0)
             || (Number(b.mc_p_bye) || 0) - (Number(a.mc_p_bye) || 0);
         });
         const lead = seats[0];
+        if (titleRace) {
+          return dataDashHead(spec,
+            lead ? fmtOddsPct(lead.mc_p_champ, lead.mc_champ_n, lead.mc_n_sims) : "Open",
+            lead ? ((lead.name || "Lead") + " · title odds") : "Title odds · playoff bracket");
+        }
         return dataDashHead(spec,
           lead ? fmtOddsPct(lead.mc_p_make, lead.mc_make_n, lead.mc_n_sims) : "Open",
           lead ? ((lead.name || "Lead") + " · make / bye odds") : "Make top 6 · first-round bye");

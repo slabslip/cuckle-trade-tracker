@@ -31,6 +31,12 @@ need(!nightly.includes("node generate-page.mjs"), "nightly must never run genera
 need(daily.includes("--fresh-players --skip-snapshot --skip-page --skip-espn --skip-finishes --allow-revalue-fail"),
   "values-daily must still ship trades when revalue checks fail");
 need(daily.includes("1389723418827460608"), "values-daily must also reprice the GM book");
+need(daily.includes("data/value_curve_1qb.json"),
+  "values-daily must stage the 1QB curve or the rebase cannot push");
+need(daily.includes("Value book did not reach main"),
+  "values-daily must fail when the priced book never lands on main");
+need(nightly.includes("Nightly tape did not reach main"),
+  "nightly must fail when the tape never lands on main");
 need(!/node generate-page\.mjs/.test(daily), "values-daily must not execute generate-page.mjs");
 
 need(sync.includes("--skip-page --allow-revalue-fail"),

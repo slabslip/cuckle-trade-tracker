@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-16",
-  "n": 23,
+  "n": 26,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -37,6 +37,13 @@
       "team": "BAL",
       "pos": "QB"
     },
+    "5844": {
+      "name": "T.J. Hockenson",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "MIN",
+      "pos": "TE"
+    },
     "5859": {
       "name": "A.J. Brown",
       "injury_status": "IR",
@@ -51,6 +58,13 @@
       "team": "SF",
       "pos": "WR"
     },
+    "5967": {
+      "name": "Tony Pollard",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "TEN",
+      "pos": "RB"
+    },
     "6786": {
       "name": "CeeDee Lamb",
       "injury_status": "Questionable",
@@ -64,6 +78,13 @@
       "status": "Active",
       "team": "JAX",
       "pos": "QB"
+    },
+    "7553": {
+      "name": "Kyle Pitts Sr.",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "ATL",
+      "pos": "TE"
     },
     "7588": {
       "name": "Javonte Williams",
@@ -81,8 +102,8 @@
     },
     "9484": {
       "name": "Tucker Kraft",
-      "injury_status": "Out",
-      "status": "Active",
+      "injury_status": "IR",
+      "status": "Inactive",
       "team": "GB",
       "pos": "TE"
     },

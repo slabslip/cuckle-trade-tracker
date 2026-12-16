@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-16",
-  "n": 85,
+  "n": 89,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -79,6 +79,13 @@
       "team": "PHI",
       "pos": "TE"
     },
+    "5844": {
+      "name": "T.J. Hockenson",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "MIN",
+      "pos": "TE"
+    },
     "5859": {
       "name": "A.J. Brown",
       "injury_status": "IR",
@@ -106,6 +113,13 @@
       "status": "Inactive",
       "team": "WAS",
       "pos": "WR"
+    },
+    "5967": {
+      "name": "Tony Pollard",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "TEN",
+      "pos": "RB"
     },
     "6786": {
       "name": "CeeDee Lamb",
@@ -156,6 +170,13 @@
       "team": "SF",
       "pos": "QB"
     },
+    "7553": {
+      "name": "Kyle Pitts Sr.",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "ATL",
+      "pos": "TE"
+    },
     "7567": {
       "name": "Kenny Gainwell",
       "injury_status": "IR",
@@ -204,6 +225,13 @@
       "status": "Inactive",
       "team": "TEN",
       "pos": "WR"
+    },
+    "8136": {
+      "name": "Rachaad White",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "WAS",
+      "pos": "RB"
     },
     "8142": {
       "name": "Alec Pierce",
@@ -270,8 +298,8 @@
     },
     "9484": {
       "name": "Tucker Kraft",
-      "injury_status": "Out",
-      "status": "Active",
+      "injury_status": "IR",
+      "status": "Inactive",
       "team": "GB",
       "pos": "TE"
     },

@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-16",
-  "n": 24,
+  "n": 22,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -18,7 +18,7 @@
     },
     "2505": {
       "name": "Darren Waller",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "status": "Active",
       "team": "CAR",
       "pos": "TE"
@@ -58,13 +58,6 @@
       "team": "DAL",
       "pos": "WR"
     },
-    "6790": {
-      "name": "D'Andre Swift",
-      "injury_status": "Out",
-      "status": "Active",
-      "team": "CHI",
-      "pos": "RB"
-    },
     "7523": {
       "name": "Trevor Lawrence",
       "injury_status": "Questionable",
@@ -81,7 +74,7 @@
     },
     "9221": {
       "name": "Jahmyr Gibbs",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "status": "Active",
       "team": "DET",
       "pos": "RB"
@@ -95,7 +88,7 @@
     },
     "9487": {
       "name": "Parker Washington",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "status": "Active",
       "team": "JAX",
       "pos": "WR"
@@ -107,13 +100,6 @@
       "team": "LAR",
       "pos": "WR"
     },
-    "10219": {
-      "name": "Chris Rodriguez Jr.",
-      "injury_status": "Out",
-      "status": "Active",
-      "team": "JAX",
-      "pos": "RB"
-    },
     "11564": {
       "name": "Drake Maye",
       "injury_status": "Out",
@@ -123,14 +109,14 @@
     },
     "12495": {
       "name": "Ollie Gordon II",
-      "injury_status": "Out",
+      "injury_status": "Doubtful",
       "status": "Active",
       "team": "MIA",
       "pos": "RB"
     },
     "12512": {
       "name": "Quinshon Judkins",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "status": "Active",
       "team": "CLE",
       "pos": "RB"
@@ -158,14 +144,14 @@
     },
     "13301": {
       "name": "Antonio Williams",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "status": "Active",
       "team": "WAS",
       "pos": "WR"
     },
     "13346": {
       "name": "Denzel Boston",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "status": "Active",
       "team": "CLE",
       "pos": "WR"

@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-16",
-  "n": 22,
+  "n": 23,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -107,9 +107,16 @@
       "team": "NE",
       "pos": "QB"
     },
+    "11584": {
+      "name": "Bucky Irving",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "TB",
+      "pos": "RB"
+    },
     "12495": {
       "name": "Ollie Gordon II",
-      "injury_status": "Doubtful",
+      "injury_status": "Questionable",
       "status": "Active",
       "team": "MIA",
       "pos": "RB"

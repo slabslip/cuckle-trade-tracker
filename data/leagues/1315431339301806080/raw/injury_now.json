@@ -44,13 +44,6 @@
       "team": "LAC",
       "pos": "TE"
     },
-    "4037": {
-      "name": "Chris Godwin Jr.",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "TB",
-      "pos": "WR"
-    },
     "4046": {
       "name": "Patrick Mahomes",
       "injury_status": "Questionable",
@@ -352,6 +345,13 @@
       "team": "NE",
       "pos": "QB"
     },
+    "11584": {
+      "name": "Bucky Irving",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "TB",
+      "pos": "RB"
+    },
     "11589": {
       "name": "Trey Benson",
       "injury_status": "IR",
@@ -424,7 +424,7 @@
     },
     "12495": {
       "name": "Ollie Gordon II",
-      "injury_status": "Doubtful",
+      "injury_status": "Questionable",
       "status": "Active",
       "team": "MIA",
       "pos": "RB"

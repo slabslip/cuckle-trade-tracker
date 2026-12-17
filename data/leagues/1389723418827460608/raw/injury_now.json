@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-16",
-  "n": 26,
+  "as_of": "2026-12-17",
+  "n": 33,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -44,6 +44,13 @@
       "team": "MIN",
       "pos": "TE"
     },
+    "5850": {
+      "name": "Josh Jacobs",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "GB",
+      "pos": "RB"
+    },
     "5859": {
       "name": "A.J. Brown",
       "injury_status": "IR",
@@ -65,13 +72,6 @@
       "team": "TEN",
       "pos": "RB"
     },
-    "6786": {
-      "name": "CeeDee Lamb",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "DAL",
-      "pos": "WR"
-    },
     "7523": {
       "name": "Trevor Lawrence",
       "injury_status": "Questionable",
@@ -86,11 +86,11 @@
       "team": "ATL",
       "pos": "TE"
     },
-    "7588": {
-      "name": "Javonte Williams",
+    "8150": {
+      "name": "Kyren Williams",
       "injury_status": "Questionable",
       "status": "Active",
-      "team": "DAL",
+      "team": "LAR",
       "pos": "RB"
     },
     "9221": {
@@ -121,6 +121,20 @@
       "team": "LAR",
       "pos": "WR"
     },
+    "9502": {
+      "name": "Tank Dell",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "HOU",
+      "pos": "WR"
+    },
+    "9997": {
+      "name": "Zay Flowers",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "BAL",
+      "pos": "WR"
+    },
     "11564": {
       "name": "Drake Maye",
       "injury_status": "Out",
@@ -135,12 +149,40 @@
       "team": "TB",
       "pos": "RB"
     },
+    "11604": {
+      "name": "Brock Bowers",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "LV",
+      "pos": "TE"
+    },
+    "11625": {
+      "name": "Adonai Mitchell",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "NYJ",
+      "pos": "WR"
+    },
+    "12490": {
+      "name": "Bhayshul Tuten",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "JAX",
+      "pos": "RB"
+    },
     "12495": {
       "name": "Ollie Gordon II",
       "injury_status": "Questionable",
       "status": "Active",
       "team": "MIA",
       "pos": "RB"
+    },
+    "12506": {
+      "name": "Harold Fannin Jr.",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "CLE",
+      "pos": "TE"
     },
     "12512": {
       "name": "Quinshon Judkins",
@@ -155,6 +197,13 @@
       "status": "Active",
       "team": "CHI",
       "pos": "TE"
+    },
+    "12718": {
+      "name": "Konata Mumpfield",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "LAR",
+      "pos": "WR"
     },
     "13287": {
       "name": "Jeremiyah Love",

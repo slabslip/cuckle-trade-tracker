@@ -4,14 +4,14 @@
     "name": "BubbaCuckShremp",
     "two_way": 34,
     "incomplete": 0,
-    "pick_total": 9155,
-    "pick_per_trade": 269.2647058823529,
-    "even_total": 30931.551567070615,
-    "even_per_trade": 909.7515166785475,
+    "pick_total": 8537,
+    "pick_per_trade": 251.08823529411765,
+    "even_total": 31262.615746831572,
+    "even_per_trade": 919.4886984362228,
     "style": {
       "label": "Balanced",
       "now_share": 0.5151952645636324,
-      "horizon": -151.47058823529412,
+      "horizon": -78.55882352941177,
       "sold_picks_for_players": 13,
       "sold_players_for_picks": 7
     }
@@ -21,14 +21,14 @@
     "name": "KingHenryXXVI",
     "two_way": 27,
     "incomplete": 0,
-    "pick_total": 9008,
-    "pick_per_trade": 333.6296296296296,
-    "even_total": 11871.57017948389,
-    "even_per_trade": 439.68778442532926,
+    "pick_total": 7268,
+    "pick_per_trade": 269.18518518518516,
+    "even_total": 11414.673664632526,
+    "even_per_trade": 422.76569128268613,
     "style": {
       "label": "Balanced",
       "now_share": 0.8325004892687063,
-      "horizon": 401.0740740740741,
+      "horizon": 371.6296296296296,
       "sold_picks_for_players": 10,
       "sold_players_for_picks": 3
     }
@@ -38,14 +38,14 @@
     "name": "SF69erss",
     "two_way": 133,
     "incomplete": 1,
-    "pick_total": -8023,
-    "pick_per_trade": -60.32330827067669,
-    "even_total": 38605.597843863594,
-    "even_per_trade": 290.2676529613804,
+    "pick_total": -6460,
+    "pick_per_trade": -48.57142857142857,
+    "even_total": 39171.050330211365,
+    "even_per_trade": 294.519175415123,
     "style": {
-      "label": "Win-now",
+      "label": "Balanced",
       "now_share": 0.8065337255007781,
-      "horizon": -0.8636363636363636,
+      "horizon": 6.992424242424242,
       "sold_picks_for_players": 31,
       "sold_players_for_picks": 39
     }
@@ -55,14 +55,14 @@
     "name": "ChiefGumby",
     "two_way": 42,
     "incomplete": 0,
-    "pick_total": 3034,
-    "pick_per_trade": 72.23809523809524,
-    "even_total": 11675.475874770167,
-    "even_per_trade": 277.98752082786115,
+    "pick_total": 3459,
+    "pick_per_trade": 82.35714285714286,
+    "even_total": 11023.616185702644,
+    "even_per_trade": 262.46705204053916,
     "style": {
       "label": "Balanced",
       "now_share": 0.7613887952142867,
-      "horizon": 40.78048780487805,
+      "horizon": 39.21951219512195,
       "sold_picks_for_players": 5,
       "sold_players_for_picks": 15
     }
@@ -72,14 +72,14 @@
     "name": "DarkWingDucks2023",
     "two_way": 62,
     "incomplete": 0,
-    "pick_total": 14884,
-    "pick_per_trade": 240.06451612903226,
-    "even_total": 537.2939418307924,
-    "even_per_trade": 8.66603131985149,
+    "pick_total": 14129,
+    "pick_per_trade": 227.88709677419354,
+    "even_total": 1369.045217484832,
+    "even_per_trade": 22.081374475561805,
     "style": {
       "label": "Win-now",
       "now_share": 0.6804095736020407,
-      "horizon": -147.70967741935485,
+      "horizon": -133.75806451612902,
       "sold_picks_for_players": 15,
       "sold_players_for_picks": 14
     }
@@ -89,14 +89,14 @@
     "name": "TedCumberbatch",
     "two_way": 52,
     "incomplete": 0,
-    "pick_total": 112,
-    "pick_per_trade": 2.1538461538461537,
-    "even_total": -1435.8200511690625,
-    "even_per_trade": -27.611924060943508,
+    "pick_total": 985,
+    "pick_per_trade": 18.942307692307693,
+    "even_total": -1466.7111118739622,
+    "even_per_trade": -28.20598292065312,
     "style": {
       "label": "Balanced",
       "now_share": 0.7864743059814928,
-      "horizon": 428.3076923076923,
+      "horizon": 418.13461538461536,
       "sold_picks_for_players": 22,
       "sold_players_for_picks": 8
     }
@@ -106,14 +106,14 @@
     "name": "bigjberg",
     "two_way": 37,
     "incomplete": 0,
-    "pick_total": 1845,
-    "pick_per_trade": 49.86486486486486,
-    "even_total": -3447.159767706922,
-    "even_per_trade": -93.1664802082952,
+    "pick_total": 2603,
+    "pick_per_trade": 70.35135135135135,
+    "even_total": -3826.5871470695856,
+    "even_per_trade": -103.42127424512394,
     "style": {
       "label": "Balanced",
       "now_share": 0.8614194657308601,
-      "horizon": 583.7027027027027,
+      "horizon": 557.2972972972973,
       "sold_picks_for_players": 9,
       "sold_players_for_picks": 7
     }
@@ -123,14 +123,14 @@
     "name": "TrumanCooper",
     "two_way": 100,
     "incomplete": 1,
-    "pick_total": -24444,
-    "pick_per_trade": -242.01980198019803,
-    "even_total": -29721.718028570525,
-    "even_per_trade": -297.21718028570524,
+    "pick_total": -22621,
+    "pick_per_trade": -223.97029702970298,
+    "even_total": -30206.42636953864,
+    "even_per_trade": -302.0642636953864,
     "style": {
       "label": "Win-now",
       "now_share": 0.7712711276865333,
-      "horizon": -129.07142857142858,
+      "horizon": -109.94897959183673,
       "sold_picks_for_players": 32,
       "sold_players_for_picks": 19
     }
@@ -140,14 +140,14 @@
     "name": "ARae",
     "two_way": 69,
     "incomplete": 1,
-    "pick_total": -3238,
-    "pick_per_trade": -46.927536231884055,
-    "even_total": -23228.740413163556,
-    "even_per_trade": -336.6484117849791,
+    "pick_total": -4665,
+    "pick_per_trade": -67.6086956521739,
+    "even_total": -23102.561509623894,
+    "even_per_trade": -334.8197320235347,
     "style": {
       "label": "Win-now",
       "now_share": 0.577470835077326,
-      "horizon": -132.3235294117647,
+      "horizon": -174.77941176470588,
       "sold_picks_for_players": 9,
       "sold_players_for_picks": 28
     }
@@ -157,14 +157,14 @@
     "name": "TipsUp",
     "two_way": 74,
     "incomplete": 1,
-    "pick_total": -2333,
-    "pick_per_trade": -31.106666666666666,
-    "even_total": -34529.819899195434,
-    "even_per_trade": -466.61918782696534,
+    "pick_total": -3235,
+    "pick_per_trade": -43.13333333333333,
+    "even_total": -34402.71954967146,
+    "even_per_trade": -464.90161553610085,
     "style": {
       "label": "Win-now",
-      "now_share": 0.9098262343506834,
-      "horizon": -278.09589041095893,
+      "now_share": 0.9098360655737705,
+      "horizon": -291.83561643835617,
       "sold_picks_for_players": 13,
       "sold_players_for_picks": 19
     }

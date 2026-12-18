@@ -5456,6 +5456,60 @@
     }
   },
   {
+    "transaction_id": "1439459192296456192",
+    "direction": "in",
+    "to_user_id": "457784547094818816",
+    "to_roster_id": 2,
+    "kind": "player",
+    "asset_key": "player:1373",
+    "label": "Geno Smith"
+  },
+  {
+    "transaction_id": "1439459192296456192",
+    "direction": "in",
+    "to_user_id": "458723431387492352",
+    "to_roster_id": 8,
+    "kind": "player",
+    "asset_key": "player:11292",
+    "label": "Tommy DeVito"
+  },
+  {
+    "transaction_id": "1439459192296456192",
+    "direction": "in",
+    "to_user_id": "458723431387492352",
+    "to_roster_id": 8,
+    "kind": "player",
+    "asset_key": "player:13425",
+    "label": "Jalon Daniels"
+  },
+  {
+    "transaction_id": "1439459192296456192",
+    "direction": "out",
+    "from_user_id": "458723431387492352",
+    "from_roster_id": 8,
+    "kind": "player",
+    "asset_key": "player:1373",
+    "label": "Geno Smith"
+  },
+  {
+    "transaction_id": "1439459192296456192",
+    "direction": "out",
+    "from_user_id": "457784547094818816",
+    "from_roster_id": 2,
+    "kind": "player",
+    "asset_key": "player:11292",
+    "label": "Tommy DeVito"
+  },
+  {
+    "transaction_id": "1439459192296456192",
+    "direction": "out",
+    "from_user_id": "457784547094818816",
+    "from_roster_id": 2,
+    "kind": "player",
+    "asset_key": "player:13425",
+    "label": "Jalon Daniels"
+  },
+  {
     "transaction_id": "1270932897498419200",
     "direction": "in",
     "to_user_id": "458715702119886848",

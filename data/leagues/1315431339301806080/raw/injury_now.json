@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-17",
-  "n": 94,
+  "as_of": "2026-12-18",
+  "n": 92,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -9,16 +9,9 @@
       "team": "LAR",
       "pos": "WR"
     },
-    "2216": {
-      "name": "Mike Evans",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "SF",
-      "pos": "WR"
-    },
     "2505": {
       "name": "Darren Waller",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "status": "Active",
       "team": "CAR",
       "pos": "TE"
@@ -37,18 +30,25 @@
       "team": "CLE",
       "pos": "QB"
     },
-    "4046": {
-      "name": "Patrick Mahomes",
+    "4035": {
+      "name": "Alvin Kamara",
       "injury_status": "Questionable",
       "status": "Active",
-      "team": "KC",
-      "pos": "QB"
+      "team": "NO",
+      "pos": "RB"
     },
     "4137": {
       "name": "James Conner",
       "injury_status": "IR",
       "status": "Inactive",
       "team": "ARI",
+      "pos": "RB"
+    },
+    "4147": {
+      "name": "Samaje Perine",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "CIN",
       "pos": "RB"
     },
     "4881": {
@@ -67,7 +67,7 @@
     },
     "5022": {
       "name": "Dallas Goedert",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "PHI",
       "pos": "TE"
@@ -93,13 +93,6 @@
       "team": "NE",
       "pos": "WR"
     },
-    "5872": {
-      "name": "Deebo Samuel Sr.",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "SF",
-      "pos": "WR"
-    },
     "5892": {
       "name": "David Montgomery",
       "injury_status": "IR",
@@ -114,12 +107,19 @@
       "team": "WAS",
       "pos": "WR"
     },
-    "5967": {
-      "name": "Tony Pollard",
+    "6770": {
+      "name": "Joe Burrow",
       "injury_status": "Questionable",
       "status": "Active",
-      "team": "TEN",
-      "pos": "RB"
+      "team": "CIN",
+      "pos": "QB"
+    },
+    "6803": {
+      "name": "Brandon Aiyuk",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "WAS",
+      "pos": "WR"
     },
     "6826": {
       "name": "Cole Kmet",
@@ -170,6 +170,13 @@
       "team": "TB",
       "pos": "RB"
     },
+    "7611": {
+      "name": "Rhamondre Stevenson",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "NE",
+      "pos": "RB"
+    },
     "8110": {
       "name": "Jake Ferguson",
       "injury_status": "Questionable",
@@ -198,26 +205,12 @@
       "team": "TEN",
       "pos": "WR"
     },
-    "8136": {
-      "name": "Rachaad White",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "WAS",
-      "pos": "RB"
-    },
     "8142": {
       "name": "Alec Pierce",
       "injury_status": "IR",
       "status": "Inactive",
       "team": "IND",
       "pos": "WR"
-    },
-    "8150": {
-      "name": "Kyren Williams",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "LAR",
-      "pos": "RB"
     },
     "8154": {
       "name": "Brian Robinson Jr.",
@@ -253,6 +246,13 @@
       "status": "Inactive",
       "team": "KC",
       "pos": "WR"
+    },
+    "8205": {
+      "name": "Isiah Pacheco",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "DET",
+      "pos": "RB"
     },
     "8698": {
       "name": "Jake Tonges",
@@ -296,18 +296,18 @@
       "team": "PHI",
       "pos": "WR"
     },
-    "9487": {
-      "name": "Parker Washington",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "JAX",
-      "pos": "WR"
-    },
     "9493": {
       "name": "Puka Nacua",
       "injury_status": "IR",
       "status": "Inactive",
       "team": "LAR",
+      "pos": "WR"
+    },
+    "9501": {
+      "name": "DeMario Douglas",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "NE",
       "pos": "WR"
     },
     "9502": {
@@ -322,6 +322,13 @@
       "injury_status": "IR",
       "status": "Inactive",
       "team": "TEN",
+      "pos": "RB"
+    },
+    "9753": {
+      "name": "Zach Charbonnet",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "SEA",
       "pos": "RB"
     },
     "9997": {
@@ -399,13 +406,6 @@
       "injury_status": "IR",
       "status": "Inactive",
       "team": "MIA",
-      "pos": "WR"
-    },
-    "11625": {
-      "name": "Adonai Mitchell",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "NYJ",
       "pos": "WR"
     },
     "11626": {
@@ -501,7 +501,7 @@
     },
     "12509": {
       "name": "Tre' Harris",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "LAC",
       "pos": "WR"
@@ -555,13 +555,6 @@
       "team": "NO",
       "pos": "QB"
     },
-    "12718": {
-      "name": "Konata Mumpfield",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "LAR",
-      "pos": "WR"
-    },
     "13272": {
       "name": "Carson Beck",
       "injury_status": "Questionable",
@@ -583,13 +576,6 @@
       "team": "ARI",
       "pos": "RB"
     },
-    "13296": {
-      "name": "Caleb Douglas",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "MIA",
-      "pos": "WR"
-    },
     "13301": {
       "name": "Antonio Williams",
       "injury_status": "Questionable",
@@ -603,6 +589,13 @@
       "status": "Active",
       "team": "HOU",
       "pos": "TE"
+    },
+    "13320": {
+      "name": "Zachariah Branch",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "ATL",
+      "pos": "WR"
     },
     "13346": {
       "name": "Denzel Boston",
@@ -638,13 +631,6 @@
       "status": "Inactive",
       "team": "SF",
       "pos": "WR"
-    },
-    "13424": {
-      "name": "Seth McGowan",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "IND",
-      "pos": "RB"
     },
     "13434": {
       "name": "Will Kacmarek",

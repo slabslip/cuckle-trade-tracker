@@ -2,16 +2,16 @@
   {
     "user_id": "458723431387492352",
     "name": "BubbaCuckShremp",
-    "two_way": 33,
+    "two_way": 34,
     "incomplete": 0,
-    "pick_total": 9404,
-    "pick_per_trade": 284.969696969697,
-    "even_total": 30993.45156707061,
-    "even_per_trade": 939.1955020324427,
+    "pick_total": 9155,
+    "pick_per_trade": 269.2647058823529,
+    "even_total": 30931.551567070615,
+    "even_per_trade": 909.7515166785475,
     "style": {
       "label": "Balanced",
-      "now_share": 0.5151252617139557,
-      "horizon": -156.06060606060606,
+      "now_share": 0.5151952645636324,
+      "horizon": -151.47058823529412,
       "sold_picks_for_players": 13,
       "sold_players_for_picks": 7
     }
@@ -40,8 +40,8 @@
     "incomplete": 1,
     "pick_total": -8023,
     "pick_per_trade": -60.32330827067669,
-    "even_total": 38253.597843863594,
-    "even_per_trade": 287.621036420027,
+    "even_total": 38605.597843863594,
+    "even_per_trade": 290.2676529613804,
     "style": {
       "label": "Win-now",
       "now_share": 0.8065337255007781,
@@ -142,8 +142,8 @@
     "incomplete": 1,
     "pick_total": -3238,
     "pick_per_trade": -46.927536231884055,
-    "even_total": -22876.740413163556,
-    "even_per_trade": -331.5469625096168,
+    "even_total": -23228.740413163556,
+    "even_per_trade": -336.6484117849791,
     "style": {
       "label": "Win-now",
       "now_share": 0.577470835077326,
@@ -155,16 +155,16 @@
   {
     "user_id": "457784547094818816",
     "name": "TipsUp",
-    "two_way": 73,
+    "two_way": 74,
     "incomplete": 1,
-    "pick_total": -2582,
-    "pick_per_trade": -34.891891891891895,
-    "even_total": -34591.71989919543,
-    "even_per_trade": -473.85917670130726,
+    "pick_total": -2333,
+    "pick_per_trade": -31.106666666666666,
+    "even_total": -34529.819899195434,
+    "even_per_trade": -466.61918782696534,
     "style": {
       "label": "Win-now",
-      "now_share": 0.9095977262789681,
-      "horizon": -281.9583333333333,
+      "now_share": 0.9098262343506834,
+      "horizon": -278.09589041095893,
       "sold_picks_for_players": 13,
       "sold_players_for_picks": 19
     }

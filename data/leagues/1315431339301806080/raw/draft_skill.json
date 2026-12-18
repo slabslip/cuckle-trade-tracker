@@ -3758,8 +3758,8 @@
       "drafted_by": "BubbaCuckShremp",
       "startup": false,
       "pick_cost": 1605,
-      "player_today": 0,
-      "surplus": -1605,
+      "player_today": 352,
+      "surplus": -1253,
       "flag": null
     },
     {
@@ -10565,8 +10565,8 @@
       "name": "BubbaCuckShremp",
       "used": 33,
       "graded": 33,
-      "surplus": -28616,
-      "per_pick": -867.1515151515151,
+      "surplus": -28264,
+      "per_pick": -856.4848484848485,
       "best": {
         "player": "Joe Burrow",
         "season": "2020",

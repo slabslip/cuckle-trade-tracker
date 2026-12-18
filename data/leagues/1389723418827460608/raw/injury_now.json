@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-17",
-  "n": 34,
+  "as_of": "2026-12-18",
+  "n": 32,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -9,26 +9,26 @@
       "team": "LAR",
       "pos": "WR"
     },
-    "2216": {
-      "name": "Mike Evans",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "SF",
-      "pos": "WR"
-    },
     "2505": {
       "name": "Darren Waller",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "status": "Active",
       "team": "CAR",
       "pos": "TE"
     },
-    "4046": {
-      "name": "Patrick Mahomes",
+    "4035": {
+      "name": "Alvin Kamara",
       "injury_status": "Questionable",
       "status": "Active",
-      "team": "KC",
-      "pos": "QB"
+      "team": "NO",
+      "pos": "RB"
+    },
+    "4147": {
+      "name": "Samaje Perine",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "CIN",
+      "pos": "RB"
     },
     "4881": {
       "name": "Lamar Jackson",
@@ -58,19 +58,12 @@
       "team": "NE",
       "pos": "WR"
     },
-    "5872": {
-      "name": "Deebo Samuel Sr.",
+    "6770": {
+      "name": "Joe Burrow",
       "injury_status": "Questionable",
       "status": "Active",
-      "team": "SF",
-      "pos": "WR"
-    },
-    "5967": {
-      "name": "Tony Pollard",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "TEN",
-      "pos": "RB"
+      "team": "CIN",
+      "pos": "QB"
     },
     "7523": {
       "name": "Trevor Lawrence",
@@ -86,11 +79,11 @@
       "team": "ATL",
       "pos": "TE"
     },
-    "8150": {
-      "name": "Kyren Williams",
+    "7611": {
+      "name": "Rhamondre Stevenson",
       "injury_status": "Questionable",
       "status": "Active",
-      "team": "LAR",
+      "team": "NE",
       "pos": "RB"
     },
     "8154": {
@@ -98,6 +91,13 @@
       "injury_status": "IR",
       "status": "Inactive",
       "team": "ATL",
+      "pos": "RB"
+    },
+    "8205": {
+      "name": "Isiah Pacheco",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "DET",
       "pos": "RB"
     },
     "9221": {
@@ -114,18 +114,18 @@
       "team": "GB",
       "pos": "TE"
     },
-    "9487": {
-      "name": "Parker Washington",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "JAX",
-      "pos": "WR"
-    },
     "9493": {
       "name": "Puka Nacua",
       "injury_status": "IR",
       "status": "Inactive",
       "team": "LAR",
+      "pos": "WR"
+    },
+    "9501": {
+      "name": "DeMario Douglas",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "NE",
       "pos": "WR"
     },
     "9502": {
@@ -134,6 +134,13 @@
       "status": "Active",
       "team": "HOU",
       "pos": "WR"
+    },
+    "9753": {
+      "name": "Zach Charbonnet",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "SEA",
+      "pos": "RB"
     },
     "9997": {
       "name": "Zay Flowers",
@@ -162,13 +169,6 @@
       "status": "Active",
       "team": "LV",
       "pos": "TE"
-    },
-    "11625": {
-      "name": "Adonai Mitchell",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "NYJ",
-      "pos": "WR"
     },
     "12490": {
       "name": "Bhayshul Tuten",
@@ -205,26 +205,12 @@
       "team": "CHI",
       "pos": "TE"
     },
-    "12718": {
-      "name": "Konata Mumpfield",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "LAR",
-      "pos": "WR"
-    },
     "13287": {
       "name": "Jeremiyah Love",
       "injury_status": "IR",
       "status": "Inactive",
       "team": "ARI",
       "pos": "RB"
-    },
-    "13296": {
-      "name": "Caleb Douglas",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "MIA",
-      "pos": "WR"
     },
     "13301": {
       "name": "Antonio Williams",

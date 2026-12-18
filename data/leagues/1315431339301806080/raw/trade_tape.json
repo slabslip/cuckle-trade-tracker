@@ -9136,5 +9136,31 @@
         ]
       }
     }
+  },
+  {
+    "date": "2026-12-18",
+    "season": "2026",
+    "week": 15,
+    "transaction_id": "1439459192296456192",
+    "sides": {
+      "TipsUp": {
+        "in": [
+          "Geno Smith"
+        ],
+        "out": [
+          "Tommy DeVito",
+          "Jalon Daniels"
+        ]
+      },
+      "BubbaCuckShremp": {
+        "in": [
+          "Tommy DeVito",
+          "Jalon Daniels"
+        ],
+        "out": [
+          "Geno Smith"
+        ]
+      }
+    }
   }
 ]

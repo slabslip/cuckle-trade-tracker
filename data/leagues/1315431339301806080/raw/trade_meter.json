@@ -46520,6 +46520,859 @@
     "incomplete": false
   },
   {
+    "transaction_id": "1439459192296456192",
+    "date": "2026-12-18",
+    "season": "2026",
+    "week": 15,
+    "user_ids": [
+      "457784547094818816",
+      "458723431387492352"
+    ],
+    "names": [
+      "TipsUp",
+      "BubbaCuckShremp"
+    ],
+    "lenses": {
+      "realized": {
+        "sides": {
+          "457784547094818816": {
+            "name": "TipsUp",
+            "today": 255,
+            "sent_today": 6,
+            "today_delta": 249,
+            "t0": 255,
+            "t0_delta": 249,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "t0_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "Geno Smith",
+                "kind": "player",
+                "asset_key": "player:1373",
+                "value": 255,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "sent": [
+              {
+                "label": "Tommy DeVito",
+                "kind": "player",
+                "asset_key": "player:11292",
+                "value": 3,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "Jalon Daniels",
+                "kind": "player",
+                "asset_key": "player:13425",
+                "value": 3,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "t0_legs": [
+              {
+                "label": "Geno Smith",
+                "kind": "player",
+                "asset_key": "player:1373",
+                "value": 255,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              }
+            ]
+          },
+          "458723431387492352": {
+            "name": "BubbaCuckShremp",
+            "today": 6,
+            "sent_today": 255,
+            "today_delta": -249,
+            "t0": 6,
+            "t0_delta": -249,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "t0_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "Tommy DeVito",
+                "kind": "player",
+                "asset_key": "player:11292",
+                "value": 3,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "Jalon Daniels",
+                "kind": "player",
+                "asset_key": "player:13425",
+                "value": 3,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "sent": [
+              {
+                "label": "Geno Smith",
+                "kind": "player",
+                "asset_key": "player:1373",
+                "value": 255,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "t0_legs": [
+              {
+                "label": "Tommy DeVito",
+                "kind": "player",
+                "asset_key": "player:11292",
+                "value": 3,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "Jalon Daniels",
+                "kind": "player",
+                "asset_key": "player:13425",
+                "value": 3,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              }
+            ]
+          }
+        },
+        "year_ends": [
+          {
+            "as_of": "2026-12-17",
+            "points": {
+              "TipsUp": 255,
+              "BubbaCuckShremp": 6
+            }
+          }
+        ],
+        "t0_priced": true,
+        "incomplete": false
+      },
+      "pick": {
+        "sides": {
+          "457784547094818816": {
+            "name": "TipsUp",
+            "today": 255,
+            "sent_today": 6,
+            "today_delta": 249,
+            "t0": 255,
+            "t0_delta": 249,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "t0_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "Geno Smith",
+                "kind": "player",
+                "asset_key": "player:1373",
+                "value": 255,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "sent": [
+              {
+                "label": "Tommy DeVito",
+                "kind": "player",
+                "asset_key": "player:11292",
+                "value": 3,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "Jalon Daniels",
+                "kind": "player",
+                "asset_key": "player:13425",
+                "value": 3,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "t0_legs": [
+              {
+                "label": "Geno Smith",
+                "kind": "player",
+                "asset_key": "player:1373",
+                "value": 255,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              }
+            ]
+          },
+          "458723431387492352": {
+            "name": "BubbaCuckShremp",
+            "today": 6,
+            "sent_today": 255,
+            "today_delta": -249,
+            "t0": 6,
+            "t0_delta": -249,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "t0_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "Tommy DeVito",
+                "kind": "player",
+                "asset_key": "player:11292",
+                "value": 3,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "Jalon Daniels",
+                "kind": "player",
+                "asset_key": "player:13425",
+                "value": 3,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "sent": [
+              {
+                "label": "Geno Smith",
+                "kind": "player",
+                "asset_key": "player:1373",
+                "value": 255,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              }
+            ],
+            "t0_legs": [
+              {
+                "label": "Tommy DeVito",
+                "kind": "player",
+                "asset_key": "player:11292",
+                "value": 3,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              },
+              {
+                "label": "Jalon Daniels",
+                "kind": "player",
+                "asset_key": "player:13425",
+                "value": 3,
+                "flag": null,
+                "became": null,
+                "drafted_by": null
+              }
+            ]
+          }
+        },
+        "year_ends": [
+          {
+            "as_of": "2026-12-17",
+            "points": {
+              "TipsUp": 255,
+              "BubbaCuckShremp": 6
+            }
+          }
+        ],
+        "t0_priced": true,
+        "incomplete": false
+      },
+      "even": {
+        "sides": {
+          "457784547094818816": {
+            "name": "TipsUp",
+            "today": 2720.9,
+            "sent_today": 2659,
+            "today_delta": 61.90000000000009,
+            "t0": 3251.05,
+            "t0_delta": 1533.0500000000002,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "Geno Smith",
+                "kind": "player",
+                "asset_key": "player:1373",
+                "value": 2366,
+                "flag": null,
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 2827
+              }
+            ],
+            "sent": [
+              {
+                "label": "Tommy DeVito",
+                "kind": "player",
+                "asset_key": "player:11292",
+                "value": 1263,
+                "flag": null,
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 859
+              },
+              {
+                "label": "Jalon Daniels",
+                "kind": "player",
+                "asset_key": "player:13425",
+                "value": 1396,
+                "flag": null,
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 859
+              }
+            ],
+            "value_adjust": 354.9,
+            "value_adjust_sent": 0,
+            "t0_value_adjust": 424.05
+          },
+          "458723431387492352": {
+            "name": "BubbaCuckShremp",
+            "today": 2659,
+            "sent_today": 2720.9,
+            "today_delta": -61.90000000000009,
+            "t0": 1718,
+            "t0_delta": -1533.0500000000002,
+            "unpriced": 0,
+            "sent_unpriced": 0,
+            "incomplete": false,
+            "legs": [
+              {
+                "label": "Tommy DeVito",
+                "kind": "player",
+                "asset_key": "player:11292",
+                "value": 1263,
+                "flag": null,
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 859
+              },
+              {
+                "label": "Jalon Daniels",
+                "kind": "player",
+                "asset_key": "player:13425",
+                "value": 1396,
+                "flag": null,
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 859
+              }
+            ],
+            "sent": [
+              {
+                "label": "Geno Smith",
+                "kind": "player",
+                "asset_key": "player:1373",
+                "value": 2366,
+                "flag": null,
+                "became": null,
+                "drafted_by": null,
+                "value_flat": 2827
+              }
+            ],
+            "value_adjust": 0,
+            "value_adjust_sent": 354.9,
+            "t0_value_adjust": 0
+          }
+        },
+        "year_ends": [
+          {
+            "as_of": "2026-12-17",
+            "points": {
+              "TipsUp": 2827,
+              "BubbaCuckShremp": 1718
+            }
+          }
+        ],
+        "incomplete": false
+      },
+      "windows": {
+        "t0": {
+          "sides": {
+            "457784547094818816": {
+              "name": "TipsUp",
+              "today": 3251.05,
+              "sent_today": 1718,
+              "today_delta": 1533.0500000000002,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Geno Smith",
+                  "kind": "player",
+                  "asset_key": "player:1373",
+                  "value": 2827,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Tommy DeVito",
+                  "kind": "player",
+                  "asset_key": "player:11292",
+                  "value": 859,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Jalon Daniels",
+                  "kind": "player",
+                  "asset_key": "player:13425",
+                  "value": 859,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 424.05,
+              "value_adjust_sent": 0
+            },
+            "458723431387492352": {
+              "name": "BubbaCuckShremp",
+              "today": 1718,
+              "sent_today": 3251.05,
+              "today_delta": -1533.0500000000002,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Tommy DeVito",
+                  "kind": "player",
+                  "asset_key": "player:11292",
+                  "value": 859,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Jalon Daniels",
+                  "kind": "player",
+                  "asset_key": "player:13425",
+                  "value": 859,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Geno Smith",
+                  "kind": "player",
+                  "asset_key": "player:1373",
+                  "value": 2827,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 424.05
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        },
+        "y1": {
+          "sides": {
+            "457784547094818816": {
+              "name": "TipsUp",
+              "today": 3251.05,
+              "sent_today": 1718,
+              "today_delta": 1533.0500000000002,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Geno Smith",
+                  "kind": "player",
+                  "asset_key": "player:1373",
+                  "value": 2827,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Tommy DeVito",
+                  "kind": "player",
+                  "asset_key": "player:11292",
+                  "value": 859,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Jalon Daniels",
+                  "kind": "player",
+                  "asset_key": "player:13425",
+                  "value": 859,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 424.05,
+              "value_adjust_sent": 0
+            },
+            "458723431387492352": {
+              "name": "BubbaCuckShremp",
+              "today": 1718,
+              "sent_today": 3251.05,
+              "today_delta": -1533.0500000000002,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Tommy DeVito",
+                  "kind": "player",
+                  "asset_key": "player:11292",
+                  "value": 859,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Jalon Daniels",
+                  "kind": "player",
+                  "asset_key": "player:13425",
+                  "value": 859,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Geno Smith",
+                  "kind": "player",
+                  "asset_key": "player:1373",
+                  "value": 2827,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 424.05
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        },
+        "y2": {
+          "sides": {
+            "457784547094818816": {
+              "name": "TipsUp",
+              "today": 3251.05,
+              "sent_today": 1718,
+              "today_delta": 1533.0500000000002,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Geno Smith",
+                  "kind": "player",
+                  "asset_key": "player:1373",
+                  "value": 2827,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Tommy DeVito",
+                  "kind": "player",
+                  "asset_key": "player:11292",
+                  "value": 859,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Jalon Daniels",
+                  "kind": "player",
+                  "asset_key": "player:13425",
+                  "value": 859,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 424.05,
+              "value_adjust_sent": 0
+            },
+            "458723431387492352": {
+              "name": "BubbaCuckShremp",
+              "today": 1718,
+              "sent_today": 3251.05,
+              "today_delta": -1533.0500000000002,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Tommy DeVito",
+                  "kind": "player",
+                  "asset_key": "player:11292",
+                  "value": 859,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Jalon Daniels",
+                  "kind": "player",
+                  "asset_key": "player:13425",
+                  "value": 859,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Geno Smith",
+                  "kind": "player",
+                  "asset_key": "player:1373",
+                  "value": 2827,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 424.05
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        },
+        "y3": {
+          "sides": {
+            "457784547094818816": {
+              "name": "TipsUp",
+              "today": 3251.05,
+              "sent_today": 1718,
+              "today_delta": 1533.0500000000002,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Geno Smith",
+                  "kind": "player",
+                  "asset_key": "player:1373",
+                  "value": 2827,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Tommy DeVito",
+                  "kind": "player",
+                  "asset_key": "player:11292",
+                  "value": 859,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Jalon Daniels",
+                  "kind": "player",
+                  "asset_key": "player:13425",
+                  "value": 859,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 424.05,
+              "value_adjust_sent": 0
+            },
+            "458723431387492352": {
+              "name": "BubbaCuckShremp",
+              "today": 1718,
+              "sent_today": 3251.05,
+              "today_delta": -1533.0500000000002,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Tommy DeVito",
+                  "kind": "player",
+                  "asset_key": "player:11292",
+                  "value": 859,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Jalon Daniels",
+                  "kind": "player",
+                  "asset_key": "player:13425",
+                  "value": 859,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Geno Smith",
+                  "kind": "player",
+                  "asset_key": "player:1373",
+                  "value": 2827,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 424.05
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        },
+        "all": {
+          "sides": {
+            "457784547094818816": {
+              "name": "TipsUp",
+              "today": 3251.05,
+              "sent_today": 1718,
+              "today_delta": 1533.0500000000002,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Geno Smith",
+                  "kind": "player",
+                  "asset_key": "player:1373",
+                  "value": 2827,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Tommy DeVito",
+                  "kind": "player",
+                  "asset_key": "player:11292",
+                  "value": 859,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Jalon Daniels",
+                  "kind": "player",
+                  "asset_key": "player:13425",
+                  "value": 859,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 424.05,
+              "value_adjust_sent": 0
+            },
+            "458723431387492352": {
+              "name": "BubbaCuckShremp",
+              "today": 1718,
+              "sent_today": 3251.05,
+              "today_delta": -1533.0500000000002,
+              "unpriced": 0,
+              "sent_unpriced": 0,
+              "incomplete": false,
+              "snaps": 1,
+              "legs": [
+                {
+                  "label": "Tommy DeVito",
+                  "kind": "player",
+                  "asset_key": "player:11292",
+                  "value": 859,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                },
+                {
+                  "label": "Jalon Daniels",
+                  "kind": "player",
+                  "asset_key": "player:13425",
+                  "value": 859,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "sent": [
+                {
+                  "label": "Geno Smith",
+                  "kind": "player",
+                  "asset_key": "player:1373",
+                  "value": 2827,
+                  "flag": null,
+                  "became": null,
+                  "drafted_by": null
+                }
+              ],
+              "value_adjust": 0,
+              "value_adjust_sent": 424.05
+            }
+          },
+          "snaps": 1,
+          "incomplete": false
+        }
+      }
+    },
+    "incomplete": false
+  },
+  {
     "transaction_id": "1270932897498419200",
     "date": "2025-09-09",
     "season": "2025",
@@ -179832,9 +180685,9 @@
         "sides": {
           "457779824002330624": {
             "name": "SF69erss",
-            "today": 0,
+            "today": 352,
             "sent_today": 772,
-            "today_delta": -772,
+            "today_delta": -420,
             "t0": 1827,
             "t0_delta": 520,
             "unpriced": 0,
@@ -179845,7 +180698,7 @@
                 "label": "Pierre Strong Jr.",
                 "kind": "player",
                 "asset_key": "player:8116",
-                "value": 0,
+                "value": 352,
                 "flag": null,
                 "became": null,
                 "drafted_by": null,
@@ -179871,8 +180724,8 @@
           "458004578168729600": {
             "name": "ARae",
             "today": 772,
-            "sent_today": 0,
-            "today_delta": 772,
+            "sent_today": 352,
+            "today_delta": 420,
             "t0": 1307,
             "t0_delta": -520,
             "unpriced": 0,
@@ -179895,7 +180748,7 @@
                 "label": "Pierre Strong Jr.",
                 "kind": "player",
                 "asset_key": "player:8116",
-                "value": 0,
+                "value": 352,
                 "flag": null,
                 "became": null,
                 "drafted_by": null,

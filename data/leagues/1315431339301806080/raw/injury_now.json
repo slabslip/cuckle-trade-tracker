@@ -1,12 +1,19 @@
 {
   "as_of": "2026-12-18",
-  "n": 92,
+  "n": 94,
   "players": {
     "2133": {
       "name": "Davante Adams",
       "injury_status": "IR",
       "status": "Inactive",
       "team": "LAR",
+      "pos": "WR"
+    },
+    "2216": {
+      "name": "Mike Evans",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "SF",
       "pos": "WR"
     },
     "2505": {
@@ -91,6 +98,13 @@
       "injury_status": "IR",
       "status": "Inactive",
       "team": "NE",
+      "pos": "WR"
+    },
+    "5872": {
+      "name": "Deebo Samuel Sr.",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "SF",
       "pos": "WR"
     },
     "5892": {

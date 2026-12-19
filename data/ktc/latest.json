@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "source": "keeptradecut",
   "format": "superflex",
-  "fetched_at": "2026-12-18T16:22:37.613Z",
+  "fetched_at": "2026-12-19T15:30:22.872Z",
   "players": [
     {
       "name": "Jahmyr Gibbs",
@@ -29,7 +29,7 @@
       "team": "BUF",
       "pos": "QB",
       "age": 30.6,
-      "value": 9446,
+      "value": 9450,
       "ktc_rank": 3,
       "ktc_id": "365",
       "sleeper_id": "4984"
@@ -39,7 +39,7 @@
       "team": "ATL",
       "pos": "RB",
       "age": 24.9,
-      "value": 9020,
+      "value": 9027,
       "ktc_rank": 4,
       "ktc_id": "1414",
       "sleeper_id": "9509"
@@ -49,7 +49,7 @@
       "team": "CIN",
       "pos": "WR",
       "age": 26.8,
-      "value": 9012,
+      "value": 9008,
       "ktc_rank": 5,
       "ktc_id": "1004",
       "sleeper_id": "7564"
@@ -59,7 +59,7 @@
       "team": "CHI",
       "pos": "QB",
       "age": 25.1,
-      "value": 8493,
+      "value": 8485,
       "ktc_rank": 6,
       "ktc_id": "1550",
       "sleeper_id": "11560"
@@ -69,7 +69,7 @@
       "team": "CIN",
       "pos": "QB",
       "age": 30,
-      "value": 7925,
+      "value": 7914,
       "ktc_rank": 7,
       "ktc_id": "601",
       "sleeper_id": "6770"
@@ -79,7 +79,7 @@
       "team": "LVR",
       "pos": "TE",
       "age": 24,
-      "value": 7884,
+      "value": 7898,
       "ktc_rank": 8,
       "ktc_id": "1612",
       "sleeper_id": "11604"
@@ -89,7 +89,7 @@
       "team": "SFO",
       "pos": "QB",
       "age": 27,
-      "value": 7657,
+      "value": 7661,
       "ktc_rank": 9,
       "ktc_id": "1214",
       "sleeper_id": "8183"
@@ -99,7 +99,7 @@
       "team": "DET",
       "pos": "WR",
       "age": 27.1,
-      "value": 7640,
+      "value": 7639,
       "ktc_rank": 10,
       "ktc_id": "1010",
       "sleeper_id": "7547"
@@ -109,7 +109,7 @@
       "team": "DAL",
       "pos": "WR",
       "age": 27.7,
-      "value": 7418,
+      "value": 7417,
       "ktc_rank": 11,
       "ktc_id": "546",
       "sleeper_id": "6786"
@@ -119,7 +119,7 @@
       "team": "NEP",
       "pos": "QB",
       "age": 24.3,
-      "value": 7246,
+      "value": 7224,
       "ktc_rank": 12,
       "ktc_id": "1551",
       "sleeper_id": "11564"
@@ -129,7 +129,7 @@
       "team": "NYG",
       "pos": "WR",
       "age": 23.4,
-      "value": 7092,
+      "value": 7094,
       "ktc_rank": 13,
       "ktc_id": "1586",
       "sleeper_id": "11632"
@@ -139,7 +139,7 @@
       "team": "ARI",
       "pos": "TE",
       "age": 27.1,
-      "value": 7080,
+      "value": 7072,
       "ktc_rank": 14,
       "ktc_id": "1253",
       "sleeper_id": "8130"
@@ -149,7 +149,7 @@
       "team": "LAR",
       "pos": "WR",
       "age": 25.6,
-      "value": 7065,
+      "value": 7070,
       "ktc_rank": 15,
       "ktc_id": "1426",
       "sleeper_id": "9493"
@@ -159,7 +159,7 @@
       "team": "JAC",
       "pos": "QB",
       "age": 27.2,
-      "value": 6858,
+      "value": 6857,
       "ktc_rank": 16,
       "ktc_id": "1094",
       "sleeper_id": "7523"
@@ -169,7 +169,7 @@
       "team": "KCC",
       "pos": "RB",
       "age": 26.2,
-      "value": 6829,
+      "value": 6823,
       "ktc_rank": 17,
       "ktc_id": "1227",
       "sleeper_id": "8151"
@@ -179,7 +179,7 @@
       "team": "MIN",
       "pos": "WR",
       "age": 27.5,
-      "value": 6804,
+      "value": 6797,
       "ktc_rank": 18,
       "ktc_id": "542",
       "sleeper_id": "6794"
@@ -189,7 +189,7 @@
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 6549,
+      "value": 6534,
       "ktc_rank": null,
       "ktc_id": "1702",
       "pick_key": "pickval:2027:1:Early"
@@ -199,7 +199,7 @@
       "team": "TEN",
       "pos": "WR",
       "age": 21.9,
-      "value": 6462,
+      "value": 6488,
       "ktc_rank": 19,
       "ktc_id": "1959",
       "sleeper_id": "13279"
@@ -209,7 +209,7 @@
       "team": "GBP",
       "pos": "WR",
       "age": 23.4,
-      "value": 6460,
+      "value": 6465,
       "ktc_rank": 20,
       "ktc_id": "1775",
       "sleeper_id": "12501"
@@ -219,7 +219,7 @@
       "team": "KCC",
       "pos": "QB",
       "age": 31.2,
-      "value": 6256,
+      "value": 6253,
       "ktc_rank": 21,
       "ktc_id": "272",
       "sleeper_id": "4046"
@@ -229,7 +229,7 @@
       "team": "ATL",
       "pos": "WR",
       "age": 25.4,
-      "value": 6236,
+      "value": 6248,
       "ktc_rank": 22,
       "ktc_id": "1268",
       "sleeper_id": "8112"
@@ -239,48 +239,38 @@
       "team": "GBP",
       "pos": "QB",
       "age": 28.1,
-      "value": 6229,
+      "value": 6245,
       "ktc_rank": 23,
       "ktc_id": "596",
       "sleeper_id": "6804"
-    },
-    {
-      "name": "Jeremiyah Love",
-      "team": "ARI",
-      "pos": "RB",
-      "age": 21.5,
-      "value": 6224,
-      "ktc_rank": 24,
-      "ktc_id": "1934",
-      "sleeper_id": "13287"
     },
     {
       "name": "Tetairoa McMillan",
       "team": "CAR",
       "pos": "WR",
       "age": 23.7,
-      "value": 6221,
-      "ktc_rank": 25,
+      "value": 6225,
+      "ktc_rank": 24,
       "ktc_id": "1771",
       "sleeper_id": "12526"
     },
     {
-      "name": "Jayden Daniels",
-      "team": "WAS",
-      "pos": "QB",
-      "age": 26,
-      "value": 6198,
-      "ktc_rank": 26,
-      "ktc_id": "1552",
-      "sleeper_id": "11566"
+      "name": "Jeremiyah Love",
+      "team": "ARI",
+      "pos": "RB",
+      "age": 21.5,
+      "value": 6215,
+      "ktc_rank": 25,
+      "ktc_id": "1934",
+      "sleeper_id": "13287"
     },
     {
       "name": "Lamar Jackson",
       "team": "BAL",
       "pos": "QB",
       "age": 29.9,
-      "value": 6197,
-      "ktc_rank": 27,
+      "value": 6198,
+      "ktc_rank": 26,
       "ktc_id": "372",
       "sleeper_id": "4881"
     },
@@ -289,17 +279,27 @@
       "team": "BUF",
       "pos": "RB",
       "age": 27.2,
-      "value": 6191,
-      "ktc_rank": 28,
+      "value": 6197,
+      "ktc_rank": 27,
       "ktc_id": "1231",
       "sleeper_id": "8138"
+    },
+    {
+      "name": "Jayden Daniels",
+      "team": "WAS",
+      "pos": "QB",
+      "age": 26,
+      "value": 6188,
+      "ktc_rank": 28,
+      "ktc_id": "1552",
+      "sleeper_id": "11566"
     },
     {
       "name": "Ashton Jeanty",
       "team": "LVR",
       "pos": "RB",
       "age": 23,
-      "value": 6124,
+      "value": 6126,
       "ktc_rank": 29,
       "ktc_id": "1742",
       "sleeper_id": "12527"
@@ -309,7 +309,7 @@
       "team": "HOU",
       "pos": "QB",
       "age": 25.2,
-      "value": 6114,
+      "value": 6112,
       "ktc_rank": 30,
       "ktc_id": "1403",
       "sleeper_id": "9758"
@@ -319,7 +319,7 @@
       "team": "LVR",
       "pos": "QB",
       "age": 23.2,
-      "value": 6090,
+      "value": 6078,
       "ktc_rank": 31,
       "ktc_id": "1924",
       "sleeper_id": "13269"
@@ -339,7 +339,7 @@
       "team": "JAC",
       "pos": "WR",
       "age": 24.7,
-      "value": 5992,
+      "value": 5989,
       "ktc_rank": 33,
       "ktc_id": "1445",
       "sleeper_id": "9487"
@@ -349,7 +349,7 @@
       "team": "GBP",
       "pos": "WR",
       "age": 27.6,
-      "value": 5916,
+      "value": 5911,
       "ktc_rank": 34,
       "ktc_id": "1248",
       "sleeper_id": "8167"
@@ -359,7 +359,7 @@
       "team": "NOS",
       "pos": "WR",
       "age": 26.5,
-      "value": 5878,
+      "value": 5861,
       "ktc_rank": 35,
       "ktc_id": "1271",
       "sleeper_id": "8144"
@@ -369,7 +369,7 @@
       "team": "CHI",
       "pos": "WR",
       "age": 23,
-      "value": 5826,
+      "value": 5833,
       "ktc_rank": 36,
       "ktc_id": "1770",
       "sleeper_id": "12519"
@@ -379,37 +379,37 @@
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 5714,
+      "value": 5724,
       "ktc_rank": null,
       "ktc_id": "1882",
       "pick_key": "pickval:2028:1:Early"
-    },
-    {
-      "name": "George Pickens",
-      "team": "DAL",
-      "pos": "WR",
-      "age": 25.8,
-      "value": 5666,
-      "ktc_rank": 37,
-      "ktc_id": "1279",
-      "sleeper_id": "8137"
     },
     {
       "name": "De'Von Achane",
       "team": "MIA",
       "pos": "RB",
       "age": 25.2,
-      "value": 5665,
-      "ktc_rank": 38,
+      "value": 5680,
+      "ktc_rank": 37,
       "ktc_id": "1398",
       "sleeper_id": "9226"
+    },
+    {
+      "name": "George Pickens",
+      "team": "DAL",
+      "pos": "WR",
+      "age": 25.8,
+      "value": 5659,
+      "ktc_rank": 38,
+      "ktc_id": "1279",
+      "sleeper_id": "8137"
     },
     {
       "name": "Tee Higgins",
       "team": "CIN",
       "pos": "WR",
       "age": 27.9,
-      "value": 5646,
+      "value": 5637,
       "ktc_rank": 39,
       "ktc_id": "543",
       "sleeper_id": "6801"
@@ -419,7 +419,7 @@
       "team": "IND",
       "pos": "RB",
       "age": 27.9,
-      "value": 5585,
+      "value": 5590,
       "ktc_rank": 40,
       "ktc_id": "634",
       "sleeper_id": "6813"
@@ -429,37 +429,37 @@
       "team": "NYG",
       "pos": "QB",
       "age": 23.6,
-      "value": 5564,
+      "value": 5560,
       "ktc_rank": 41,
       "ktc_id": "1732",
       "sleeper_id": "12508"
-    },
-    {
-      "name": "Nico Collins",
-      "team": "HOU",
-      "pos": "WR",
-      "age": 27.7,
-      "value": 5542,
-      "ktc_rank": 42,
-      "ktc_id": "1040",
-      "sleeper_id": "7569"
     },
     {
       "name": "Jonah Coleman",
       "team": "DEN",
       "pos": "RB",
       "age": 23.3,
-      "value": 5538,
-      "ktc_rank": 43,
+      "value": 5535,
+      "ktc_rank": 42,
       "ktc_id": "1939",
       "sleeper_id": "13345"
+    },
+    {
+      "name": "Nico Collins",
+      "team": "HOU",
+      "pos": "WR",
+      "age": 27.7,
+      "value": 5525,
+      "ktc_rank": 43,
+      "ktc_id": "1040",
+      "sleeper_id": "7569"
     },
     {
       "name": "2027 Mid 1st",
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 5529,
+      "value": 5520,
       "ktc_rank": null,
       "ktc_id": "1703",
       "pick_key": "pickval:2027:1:Mid"
@@ -469,37 +469,37 @@
       "team": "NYJ",
       "pos": "WR",
       "age": 26.4,
-      "value": 5495,
+      "value": 5499,
       "ktc_rank": 44,
       "ktc_id": "1270",
       "sleeper_id": "8146"
-    },
-    {
-      "name": "Cam Ward",
-      "team": "TEN",
-      "pos": "QB",
-      "age": 24.6,
-      "value": 5432,
-      "ktc_rank": 45,
-      "ktc_id": "1730",
-      "sleeper_id": "12522"
     },
     {
       "name": "Christian McCaffrey",
       "team": "SFO",
       "pos": "RB",
       "age": 30.5,
-      "value": 5424,
-      "ktc_rank": 46,
+      "value": 5432,
+      "ktc_rank": 45,
       "ktc_id": "283",
       "sleeper_id": "4034"
+    },
+    {
+      "name": "Cam Ward",
+      "team": "TEN",
+      "pos": "QB",
+      "age": 24.6,
+      "value": 5431,
+      "ktc_rank": 46,
+      "ktc_id": "1730",
+      "sleeper_id": "12522"
     },
     {
       "name": "Bhayshul Tuten",
       "team": "JAC",
       "pos": "RB",
       "age": 23.8,
-      "value": 5384,
+      "value": 5375,
       "ktc_rank": 47,
       "ktc_id": "1752",
       "sleeper_id": "12490"
@@ -509,7 +509,7 @@
       "team": "CHI",
       "pos": "TE",
       "age": 22.7,
-      "value": 5345,
+      "value": 5353,
       "ktc_rank": 48,
       "ktc_id": "1804",
       "sleeper_id": "12517"
@@ -519,37 +519,37 @@
       "team": "CAR",
       "pos": "RB",
       "age": 27.5,
-      "value": 5325,
+      "value": 5333,
       "ktc_rank": 49,
       "ktc_id": "1014",
       "sleeper_id": "7594"
-    },
-    {
-      "name": "KC Concepcion",
-      "team": "CLE",
-      "pos": "WR",
-      "age": 22.2,
-      "value": 5285,
-      "ktc_rank": 50,
-      "ktc_id": "1963",
-      "sleeper_id": "13298"
     },
     {
       "name": "Bryce Young",
       "team": "CAR",
       "pos": "QB",
       "age": 25.4,
-      "value": 5279,
-      "ktc_rank": 51,
+      "value": 5294,
+      "ktc_rank": 50,
       "ktc_id": "1456",
       "sleeper_id": "9228"
+    },
+    {
+      "name": "KC Concepcion",
+      "team": "CLE",
+      "pos": "WR",
+      "age": 22.2,
+      "value": 5278,
+      "ktc_rank": 51,
+      "ktc_id": "1963",
+      "sleeper_id": "13298"
     },
     {
       "name": "Rome Odunze",
       "team": "CHI",
       "pos": "WR",
       "age": 24.5,
-      "value": 5270,
+      "value": 5251,
       "ktc_rank": 52,
       "ktc_id": "1587",
       "sleeper_id": "11620"
@@ -559,7 +559,7 @@
       "team": "DAL",
       "pos": "QB",
       "age": 33.4,
-      "value": 5212,
+      "value": 5206,
       "ktc_rank": 53,
       "ktc_id": "371",
       "sleeper_id": "3294"
@@ -569,7 +569,7 @@
       "team": "NOS",
       "pos": "WR",
       "age": 22.3,
-      "value": 5177,
+      "value": 5168,
       "ktc_rank": 54,
       "ktc_id": "1960",
       "sleeper_id": "13281"
@@ -579,7 +579,7 @@
       "team": "CLE",
       "pos": "TE",
       "age": 22.4,
-      "value": 5100,
+      "value": 5122,
       "ktc_rank": 55,
       "ktc_id": "1803",
       "sleeper_id": "12506"
@@ -589,57 +589,57 @@
       "team": "LAC",
       "pos": "RB",
       "age": 23.8,
-      "value": 5031,
+      "value": 5040,
       "ktc_rank": 56,
       "ktc_id": "1744",
       "sleeper_id": "12507"
-    },
-    {
-      "name": "DeVonta Smith",
-      "team": "PHI",
-      "pos": "WR",
-      "age": 28.1,
-      "value": 5002,
-      "ktc_rank": 57,
-      "ktc_id": "1005",
-      "sleeper_id": "7525"
     },
     {
       "name": "Blake Corum",
       "team": "LAR",
       "pos": "RB",
       "age": 26,
-      "value": 4994,
-      "ktc_rank": 58,
+      "value": 5007,
+      "ktc_rank": 57,
       "ktc_id": "1564",
       "sleeper_id": "11586"
     },
     {
-      "name": "Isaiah Likely",
-      "team": "NYG",
-      "pos": "TE",
-      "age": 26.7,
-      "value": 4975,
-      "ktc_rank": 59,
-      "ktc_id": "1257",
-      "sleeper_id": "8131"
+      "name": "DeVonta Smith",
+      "team": "PHI",
+      "pos": "WR",
+      "age": 28.1,
+      "value": 4998,
+      "ktc_rank": 58,
+      "ktc_id": "1005",
+      "sleeper_id": "7525"
     },
     {
       "name": "Justin Herbert",
       "team": "LAC",
       "pos": "QB",
       "age": 28.8,
-      "value": 4941,
-      "ktc_rank": 60,
+      "value": 4968,
+      "ktc_rank": 59,
       "ktc_id": "599",
       "sleeper_id": "6797"
+    },
+    {
+      "name": "Isaiah Likely",
+      "team": "NYG",
+      "pos": "TE",
+      "age": 26.7,
+      "value": 4968,
+      "ktc_rank": 60,
+      "ktc_id": "1257",
+      "sleeper_id": "8131"
     },
     {
       "name": "Javonte Williams",
       "team": "DAL",
       "pos": "RB",
       "age": 26.6,
-      "value": 4881,
+      "value": 4878,
       "ktc_rank": 61,
       "ktc_id": "1033",
       "sleeper_id": "7588"
@@ -649,7 +649,7 @@
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 4868,
+      "value": 4847,
       "ktc_rank": null,
       "ktc_id": "1883",
       "pick_key": "pickval:2028:1:Mid"
@@ -659,17 +659,27 @@
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 4852,
+      "value": 4847,
       "ktc_rank": null,
       "ktc_id": "2126",
       "pick_key": "pickval:2029:1:Early"
+    },
+    {
+      "name": "2027 Late 1st",
+      "team": null,
+      "pos": "PI",
+      "age": null,
+      "value": 4842,
+      "ktc_rank": null,
+      "ktc_id": "1704",
+      "pick_key": "pickval:2027:1:Late"
     },
     {
       "name": "Jared Goff",
       "team": "DET",
       "pos": "QB",
       "age": 32.2,
-      "value": 4843,
+      "value": 4840,
       "ktc_rank": 62,
       "ktc_id": "388",
       "sleeper_id": "3163"
@@ -679,27 +689,17 @@
       "team": "DET",
       "pos": "WR",
       "age": 25.7,
-      "value": 4829,
+      "value": 4835,
       "ktc_rank": 63,
       "ktc_id": "1273",
       "sleeper_id": "8148"
-    },
-    {
-      "name": "2027 Late 1st",
-      "team": null,
-      "pos": "PI",
-      "age": null,
-      "value": 4829,
-      "ktc_rank": null,
-      "ktc_id": "1704",
-      "pick_key": "pickval:2027:1:Late"
     },
     {
       "name": "Tyler Warren",
       "team": "IND",
       "pos": "TE",
       "age": 24.6,
-      "value": 4824,
+      "value": 4823,
       "ktc_rank": 64,
       "ktc_id": "1802",
       "sleeper_id": "12518"
@@ -709,7 +709,7 @@
       "team": "NYJ",
       "pos": "RB",
       "age": 25.5,
-      "value": 4815,
+      "value": 4820,
       "ktc_rank": 65,
       "ktc_id": "1224",
       "sleeper_id": "8155"
@@ -719,7 +719,7 @@
       "team": "CLE",
       "pos": "WR",
       "age": 23,
-      "value": 4796,
+      "value": 4792,
       "ktc_rank": 66,
       "ktc_id": "1962",
       "sleeper_id": "13346"
@@ -729,7 +729,7 @@
       "team": "TBB",
       "pos": "WR",
       "age": 24.2,
-      "value": 4789,
+      "value": 4782,
       "ktc_rank": 67,
       "ktc_id": "1781",
       "sleeper_id": "12514"
@@ -739,7 +739,7 @@
       "team": "LAC",
       "pos": "WR",
       "age": 25.1,
-      "value": 4675,
+      "value": 4673,
       "ktc_rank": 68,
       "ktc_id": "1598",
       "sleeper_id": "11635"
@@ -749,7 +749,7 @@
       "team": "CLE",
       "pos": "RB",
       "age": 23.1,
-      "value": 4647,
+      "value": 4625,
       "ktc_rank": 69,
       "ktc_id": "1751",
       "sleeper_id": "12512"
@@ -759,7 +759,7 @@
       "team": "DET",
       "pos": "TE",
       "age": 25.9,
-      "value": 4603,
+      "value": 4593,
       "ktc_rank": 70,
       "ktc_id": "1429",
       "sleeper_id": "10859"
@@ -769,7 +769,7 @@
       "team": "DEN",
       "pos": "QB",
       "age": 26.8,
-      "value": 4592,
+      "value": 4584,
       "ktc_rank": 71,
       "ktc_id": "1553",
       "sleeper_id": "11563"
@@ -779,7 +779,7 @@
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 4555,
+      "value": 4564,
       "ktc_rank": null,
       "ktc_id": "1884",
       "pick_key": "pickval:2028:1:Late"
@@ -789,7 +789,7 @@
       "team": "CHI",
       "pos": "RB",
       "age": 27.9,
-      "value": 4538,
+      "value": 4537,
       "ktc_rank": 72,
       "ktc_id": "639",
       "sleeper_id": "6790"
@@ -809,7 +809,7 @@
       "team": "KCC",
       "pos": "RB",
       "age": 23.2,
-      "value": 4521,
+      "value": 4532,
       "ktc_rank": 73,
       "ktc_id": "1936",
       "sleeper_id": "13337"
@@ -819,37 +819,37 @@
       "team": "PHI",
       "pos": "WR",
       "age": 22.5,
-      "value": 4520,
+      "value": 4531,
       "ktc_rank": 74,
       "ktc_id": "1961",
       "sleeper_id": "13294"
-    },
-    {
-      "name": "Omar Cooper Jr.",
-      "team": "NYJ",
-      "pos": "WR",
-      "age": 23,
-      "value": 4516,
-      "ktc_rank": 75,
-      "ktc_id": "1964",
-      "sleeper_id": "13276"
     },
     {
       "name": "Jalen Hurts",
       "team": "PHI",
       "pos": "QB",
       "age": 28.4,
-      "value": 4508,
-      "ktc_rank": 76,
+      "value": 4530,
+      "ktc_rank": 75,
       "ktc_id": "595",
       "sleeper_id": "6904"
+    },
+    {
+      "name": "Omar Cooper Jr.",
+      "team": "NYJ",
+      "pos": "WR",
+      "age": 23,
+      "value": 4511,
+      "ktc_rank": 76,
+      "ktc_id": "1964",
+      "sleeper_id": "13276"
     },
     {
       "name": "Zach Charbonnet",
       "team": "SEA",
       "pos": "RB",
       "age": 25.9,
-      "value": 4392,
+      "value": 4414,
       "ktc_rank": 77,
       "ktc_id": "1384",
       "sleeper_id": "9753"
@@ -859,7 +859,7 @@
       "team": "LAR",
       "pos": "RB",
       "age": 26.3,
-      "value": 4221,
+      "value": 4225,
       "ktc_rank": 78,
       "ktc_id": "1226",
       "sleeper_id": "8150"
@@ -869,57 +869,47 @@
       "team": "SFO",
       "pos": "TE",
       "age": 33.2,
-      "value": 4206,
+      "value": 4183,
       "ktc_rank": 79,
       "ktc_id": "298",
       "sleeper_id": "4217"
-    },
-    {
-      "name": "Tyler Shough",
-      "team": "NOS",
-      "pos": "QB",
-      "age": 27.2,
-      "value": 4173,
-      "ktc_rank": 80,
-      "ktc_id": "1739",
-      "sleeper_id": "12545"
     },
     {
       "name": "Jalen Coker",
       "team": "CAR",
       "pos": "WR",
       "age": 25.1,
-      "value": 4136,
-      "ktc_rank": 81,
+      "value": 4174,
+      "ktc_rank": 80,
       "ktc_id": "1653",
       "sleeper_id": "11646"
+    },
+    {
+      "name": "Tyler Shough",
+      "team": "NOS",
+      "pos": "QB",
+      "age": 27.2,
+      "value": 4160,
+      "ktc_rank": 81,
+      "ktc_id": "1739",
+      "sleeper_id": "12545"
     },
     {
       "name": "Antonio Williams",
       "team": "WAS",
       "pos": "WR",
       "age": 22.4,
-      "value": 4132,
+      "value": 4150,
       "ktc_rank": 82,
       "ktc_id": "1974",
       "sleeper_id": "13301"
-    },
-    {
-      "name": "Bucky Irving",
-      "team": "TBB",
-      "pos": "RB",
-      "age": 24.3,
-      "value": 4111,
-      "ktc_rank": 83,
-      "ktc_id": "1569",
-      "sleeper_id": "11584"
     },
     {
       "name": "2029 Late 1st",
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 4095,
+      "value": 4101,
       "ktc_rank": null,
       "ktc_id": "2128",
       "pick_key": "pickval:2029:1:Late"
@@ -929,8 +919,8 @@
       "team": "CIN",
       "pos": "RB",
       "age": 26.7,
-      "value": 4072,
-      "ktc_rank": 84,
+      "value": 4098,
+      "ktc_rank": 83,
       "ktc_id": "1396",
       "sleeper_id": "9224"
     },
@@ -939,17 +929,27 @@
       "team": "KCC",
       "pos": "WR",
       "age": 25.3,
-      "value": 4052,
-      "ktc_rank": 85,
+      "value": 4084,
+      "ktc_rank": 84,
       "ktc_id": "1440",
       "sleeper_id": "9500"
+    },
+    {
+      "name": "Rashee Rice",
+      "team": "KCC",
+      "pos": "WR",
+      "age": 26.6,
+      "value": 4066,
+      "ktc_rank": 85,
+      "ktc_id": "1447",
+      "sleeper_id": "10229"
     },
     {
       "name": "Jadarian Price",
       "team": "SEA",
       "pos": "RB",
       "age": 23.2,
-      "value": 4044,
+      "value": 4063,
       "ktc_rank": 86,
       "ktc_id": "1935",
       "sleeper_id": "13286"
@@ -959,28 +959,18 @@
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 4037,
+      "value": 4059,
       "ktc_rank": null,
       "ktc_id": "1705",
       "pick_key": "pickval:2027:2:Early"
-    },
-    {
-      "name": "Rashee Rice",
-      "team": "KCC",
-      "pos": "WR",
-      "age": 26.6,
-      "value": 4035,
-      "ktc_rank": 87,
-      "ktc_id": "1447",
-      "sleeper_id": "10229"
     },
     {
       "name": "Cam Skattebo",
       "team": "NYG",
       "pos": "RB",
       "age": 24.8,
-      "value": 3960,
-      "ktc_rank": 88,
+      "value": 3970,
+      "ktc_rank": 87,
       "ktc_id": "1745",
       "sleeper_id": "12481"
     },
@@ -989,28 +979,18 @@
       "team": "NYJ",
       "pos": "RB",
       "age": 22.9,
-      "value": 3959,
-      "ktc_rank": 89,
+      "value": 3966,
+      "ktc_rank": 88,
       "ktc_id": "1567",
       "sleeper_id": "11576"
-    },
-    {
-      "name": "Tucker Kraft",
-      "team": "GBP",
-      "pos": "TE",
-      "age": 26.1,
-      "value": 3922,
-      "ktc_rank": 90,
-      "ktc_id": "1418",
-      "sleeper_id": "9484"
     },
     {
       "name": "Michael Wilson",
       "team": "ARI",
       "pos": "WR",
       "age": 26.8,
-      "value": 3914,
-      "ktc_rank": 91,
+      "value": 3957,
+      "ktc_rank": 89,
       "ktc_id": "1421",
       "sleeper_id": "10232"
     },
@@ -1019,18 +999,28 @@
       "team": "NYJ",
       "pos": "TE",
       "age": 21.8,
-      "value": 3893,
-      "ktc_rank": 92,
+      "value": 3910,
+      "ktc_rank": 90,
       "ktc_id": "2005",
       "sleeper_id": "13330"
+    },
+    {
+      "name": "Tucker Kraft",
+      "team": "GBP",
+      "pos": "TE",
+      "age": 26.1,
+      "value": 3904,
+      "ktc_rank": 91,
+      "ktc_id": "1418",
+      "sleeper_id": "9484"
     },
     {
       "name": "Jaylen Warren",
       "team": "PIT",
       "pos": "RB",
       "age": 28.1,
-      "value": 3839,
-      "ktc_rank": 93,
+      "value": 3846,
+      "ktc_rank": 92,
       "ktc_id": "1201",
       "sleeper_id": "8228"
     },
@@ -1039,8 +1029,8 @@
       "team": "CHI",
       "pos": "RB",
       "age": 24.5,
-      "value": 3813,
-      "ktc_rank": 94,
+      "value": 3823,
+      "ktc_rank": 93,
       "ktc_id": "1766",
       "sleeper_id": "12534"
     },
@@ -1049,8 +1039,8 @@
       "team": "PHI",
       "pos": "RB",
       "age": 29.8,
-      "value": 3751,
-      "ktc_rank": 95,
+      "value": 3762,
+      "ktc_rank": 94,
       "ktc_id": "1",
       "sleeper_id": "4866"
     },
@@ -1059,28 +1049,28 @@
       "team": "MIA",
       "pos": "WR",
       "age": 23.3,
-      "value": 3650,
-      "ktc_rank": 96,
+      "value": 3712,
+      "ktc_rank": 95,
       "ktc_id": "2016",
       "sleeper_id": "13296"
     },
     {
-      "name": "Sam Darnold",
-      "team": "SEA",
-      "pos": "QB",
-      "age": 29.5,
-      "value": 3580,
-      "ktc_rank": 97,
-      "ktc_id": "331",
-      "sleeper_id": "4943"
+      "name": "Bucky Irving",
+      "team": "TBB",
+      "pos": "RB",
+      "age": 24.3,
+      "value": 3656,
+      "ktc_rank": 96,
+      "ktc_id": "1569",
+      "sleeper_id": "11584"
     },
     {
       "name": "Ty Simpson",
       "team": "LAR",
       "pos": "QB",
       "age": 24,
-      "value": 3580,
-      "ktc_rank": 98,
+      "value": 3622,
+      "ktc_rank": 97,
       "ktc_id": "1925",
       "sleeper_id": "13275"
     },
@@ -1089,17 +1079,27 @@
       "team": "NYG",
       "pos": "QB",
       "age": 23.9,
-      "value": 3550,
-      "ktc_rank": 99,
+      "value": 3567,
+      "ktc_rank": 98,
       "ktc_id": "1555",
       "sleeper_id": "11565"
+    },
+    {
+      "name": "Sam Darnold",
+      "team": "SEA",
+      "pos": "QB",
+      "age": 29.5,
+      "value": 3564,
+      "ktc_rank": 99,
+      "ktc_id": "331",
+      "sleeper_id": "4943"
     },
     {
       "name": "Ollie Gordon II",
       "team": "MIA",
       "pos": "RB",
       "age": 22.9,
-      "value": 3533,
+      "value": 3542,
       "ktc_rank": 100,
       "ktc_id": "1759",
       "sleeper_id": "12495"
@@ -1109,7 +1109,7 @@
       "team": "TBB",
       "pos": "QB",
       "age": 31.7,
-      "value": 3495,
+      "value": 3513,
       "ktc_rank": 101,
       "ktc_id": "215",
       "sleeper_id": "4892"
@@ -1119,7 +1119,7 @@
       "team": "NYG",
       "pos": "WR",
       "age": 23.3,
-      "value": 3483,
+      "value": 3489,
       "ktc_rank": 102,
       "ktc_id": "1973",
       "sleeper_id": "13285"
@@ -1129,7 +1129,7 @@
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 3476,
+      "value": 3469,
       "ktc_rank": null,
       "ktc_id": "1706",
       "pick_key": "pickval:2027:2:Mid"
@@ -1139,7 +1139,7 @@
       "team": "BUF",
       "pos": "WR",
       "age": 29.7,
-      "value": 3437,
+      "value": 3432,
       "ktc_rank": 103,
       "ktc_id": "304",
       "sleeper_id": "4983"
@@ -1149,77 +1149,77 @@
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 3433,
+      "value": 3432,
       "ktc_rank": null,
       "ktc_id": "1885",
       "pick_key": "pickval:2028:2:Early"
-    },
-    {
-      "name": "Rhamondre Stevenson",
-      "team": "NEP",
-      "pos": "RB",
-      "age": 28.8,
-      "value": 3414,
-      "ktc_rank": 104,
-      "ktc_id": "1036",
-      "sleeper_id": "7611"
-    },
-    {
-      "name": "Derrick Henry",
-      "team": "BAL",
-      "pos": "RB",
-      "age": 32.9,
-      "value": 3405,
-      "ktc_rank": 105,
-      "ktc_id": "296",
-      "sleeper_id": "3198"
     },
     {
       "name": "De'Zhaun Stribling",
       "team": "SFO",
       "pos": "WR",
       "age": 24,
-      "value": 3404,
-      "ktc_rank": 106,
+      "value": 3421,
+      "ktc_rank": 104,
       "ktc_id": "1976",
       "sleeper_id": "13417"
     },
     {
-      "name": "Germie Bernard",
-      "team": "PIT",
-      "pos": "WR",
-      "age": 23,
-      "value": 3399,
-      "ktc_rank": 107,
-      "ktc_id": "1965",
-      "sleeper_id": "13274"
+      "name": "Derrick Henry",
+      "team": "BAL",
+      "pos": "RB",
+      "age": 32.9,
+      "value": 3414,
+      "ktc_rank": 105,
+      "ktc_id": "296",
+      "sleeper_id": "3198"
     },
     {
       "name": "Jordan Addison",
       "team": "MIN",
       "pos": "WR",
       "age": 24.9,
-      "value": 3390,
-      "ktc_rank": 108,
+      "value": 3409,
+      "ktc_rank": 106,
       "ktc_id": "1420",
       "sleeper_id": "9756"
+    },
+    {
+      "name": "Rhamondre Stevenson",
+      "team": "NEP",
+      "pos": "RB",
+      "age": 28.8,
+      "value": 3404,
+      "ktc_rank": 107,
+      "ktc_id": "1036",
+      "sleeper_id": "7611"
     },
     {
       "name": "Tony Pollard",
       "team": "TEN",
       "pos": "RB",
       "age": 29.6,
-      "value": 3386,
-      "ktc_rank": 109,
+      "value": 3395,
+      "ktc_rank": 108,
       "ktc_id": "344",
       "sleeper_id": "5967"
+    },
+    {
+      "name": "Germie Bernard",
+      "team": "PIT",
+      "pos": "WR",
+      "age": 23,
+      "value": 3385,
+      "ktc_rank": 109,
+      "ktc_id": "1965",
+      "sleeper_id": "13274"
     },
     {
       "name": "TreVeyon Henderson",
       "team": "NEP",
       "pos": "RB",
       "age": 24.2,
-      "value": 3379,
+      "value": 3374,
       "ktc_rank": 110,
       "ktc_id": "1743",
       "sleeper_id": "12529"
@@ -1229,7 +1229,7 @@
       "team": "CLE",
       "pos": "QB",
       "age": 24.8,
-      "value": 3311,
+      "value": 3348,
       "ktc_rank": 111,
       "ktc_id": "1731",
       "sleeper_id": "12524"
@@ -1239,7 +1239,7 @@
       "team": "DEN",
       "pos": "WR",
       "age": 24,
-      "value": 3276,
+      "value": 3297,
       "ktc_rank": 112,
       "ktc_id": "1782",
       "sleeper_id": "12492"
@@ -1249,7 +1249,7 @@
       "team": "HOU",
       "pos": "WR",
       "age": 24.3,
-      "value": 3266,
+      "value": 3258,
       "ktc_rank": 113,
       "ktc_id": "1585",
       "sleeper_id": "11628"
@@ -1259,7 +1259,7 @@
       "team": "BUF",
       "pos": "TE",
       "age": 27.2,
-      "value": 3233,
+      "value": 3225,
       "ktc_rank": 114,
       "ktc_id": "1428",
       "sleeper_id": "10236"
@@ -1269,7 +1269,7 @@
       "team": "SFO",
       "pos": "RB",
       "age": 25.2,
-      "value": 3232,
+      "value": 3224,
       "ktc_rank": 115,
       "ktc_id": "1947",
       "sleeper_id": "13414"
@@ -1279,7 +1279,7 @@
       "team": "NOS",
       "pos": "RB",
       "age": 27.9,
-      "value": 3214,
+      "value": 3217,
       "ktc_rank": 116,
       "ktc_id": "1030",
       "sleeper_id": "7543"
@@ -1289,7 +1289,7 @@
       "team": "DEN",
       "pos": "RB",
       "age": 25.9,
-      "value": 3214,
+      "value": 3212,
       "ktc_rank": 117,
       "ktc_id": "1768",
       "sleeper_id": "12489"
@@ -1305,31 +1305,31 @@
       "sleeper_id": "5850"
     },
     {
-      "name": "2028 Mid 2nd",
-      "team": null,
-      "pos": "PI",
-      "age": null,
-      "value": 3210,
-      "ktc_rank": null,
-      "ktc_id": "1886",
-      "pick_key": "pickval:2028:2:Mid"
-    },
-    {
       "name": "Jaylen Waddle",
       "team": "DEN",
       "pos": "WR",
       "age": 28,
-      "value": 3204,
+      "value": 3207,
       "ktc_rank": 119,
       "ktc_id": "1007",
       "sleeper_id": "7526"
+    },
+    {
+      "name": "2028 Mid 2nd",
+      "team": null,
+      "pos": "PI",
+      "age": null,
+      "value": 3196,
+      "ktc_rank": null,
+      "ktc_id": "1886",
+      "pick_key": "pickval:2028:2:Mid"
     },
     {
       "name": "2027 Late 2nd",
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 3182,
+      "value": 3188,
       "ktc_rank": null,
       "ktc_id": "1707",
       "pick_key": "pickval:2027:2:Late"
@@ -1339,7 +1339,7 @@
       "team": "SFO",
       "pos": "WR",
       "age": 33.3,
-      "value": 3181,
+      "value": 3166,
       "ktc_rank": 120,
       "ktc_id": "275",
       "sleeper_id": "2216"
@@ -1349,130 +1349,140 @@
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 3148,
+      "value": 3151,
       "ktc_rank": null,
       "ktc_id": "2129",
       "pick_key": "pickval:2029:2:Early"
-    },
-    {
-      "name": "Alec Pierce",
-      "team": "IND",
-      "pos": "WR",
-      "age": 26.6,
-      "value": 3144,
-      "ktc_rank": 121,
-      "ktc_id": "1285",
-      "sleeper_id": "8142"
-    },
-    {
-      "name": "Kyle Pitts",
-      "team": "ATL",
-      "pos": "TE",
-      "age": 26.2,
-      "value": 3143,
-      "ktc_rank": 122,
-      "ktc_id": "1051",
-      "sleeper_id": "7553"
     },
     {
       "name": "Jacory Croskey-Merritt",
       "team": "WAS",
       "pos": "RB",
       "age": 25.7,
-      "value": 3135,
-      "ktc_rank": 123,
+      "value": 3138,
+      "ktc_rank": 121,
       "ktc_id": "1832",
       "sleeper_id": "12533"
     },
     {
-      "name": "Adonai Mitchell",
-      "team": "NYJ",
+      "name": "Kyle Pitts",
+      "team": "ATL",
+      "pos": "TE",
+      "age": 26.2,
+      "value": 3137,
+      "ktc_rank": 122,
+      "ktc_id": "1051",
+      "sleeper_id": "7553"
+    },
+    {
+      "name": "Alec Pierce",
+      "team": "IND",
       "pos": "WR",
-      "age": 24.2,
-      "value": 3122,
-      "ktc_rank": 124,
-      "ktc_id": "1597",
-      "sleeper_id": "11625"
+      "age": 26.6,
+      "value": 3136,
+      "ktc_rank": 123,
+      "ktc_id": "1285",
+      "sleeper_id": "8142"
     },
     {
       "name": "Anthony Richardson",
       "team": "IND",
       "pos": "QB",
       "age": 24.6,
-      "value": 3103,
-      "ktc_rank": 125,
+      "value": 3116,
+      "ktc_rank": 124,
       "ktc_id": "1405",
       "sleeper_id": "9229"
     },
     {
-      "name": "Davante Adams",
-      "team": "LAR",
+      "name": "Adonai Mitchell",
+      "team": "NYJ",
       "pos": "WR",
-      "age": 34,
-      "value": 3077,
-      "ktc_rank": 126,
-      "ktc_id": "277",
-      "sleeper_id": "2133"
+      "age": 24.2,
+      "value": 3101,
+      "ktc_rank": 125,
+      "ktc_id": "1597",
+      "sleeper_id": "11625"
     },
     {
       "name": "T.J. Hockenson",
       "team": "MIN",
       "pos": "TE",
       "age": 29.4,
-      "value": 3057,
-      "ktc_rank": 127,
+      "value": 3072,
+      "ktc_rank": 126,
       "ktc_id": "247",
       "sleeper_id": "5844"
     },
     {
-      "name": "Eli Raridon",
-      "team": "NEP",
-      "pos": "TE",
-      "age": 22.8,
-      "value": 3053,
-      "ktc_rank": 128,
-      "ktc_id": "2018",
-      "sleeper_id": "13421"
+      "name": "Davante Adams",
+      "team": "LAR",
+      "pos": "WR",
+      "age": 34,
+      "value": 3065,
+      "ktc_rank": 127,
+      "ktc_id": "277",
+      "sleeper_id": "2133"
     },
     {
       "name": "Brenton Strange",
       "team": "JAC",
       "pos": "TE",
       "age": 26,
-      "value": 3040,
-      "ktc_rank": 129,
+      "value": 3055,
+      "ktc_rank": 128,
       "ktc_id": "1461",
       "sleeper_id": "9480"
     },
     {
-      "name": "Ted Hurst",
-      "team": "TBB",
-      "pos": "WR",
-      "age": 22.4,
-      "value": 3029,
-      "ktc_rank": 130,
-      "ktc_id": "1982",
-      "sleeper_id": "13317"
+      "name": "Eli Raridon",
+      "team": "NEP",
+      "pos": "TE",
+      "age": 22.8,
+      "value": 3033,
+      "ktc_rank": 129,
+      "ktc_id": "2018",
+      "sleeper_id": "13421"
     },
     {
       "name": "A.J. Brown",
       "team": "NEP",
       "pos": "WR",
       "age": 29.5,
-      "value": 3020,
-      "ktc_rank": 131,
+      "value": 3023,
+      "ktc_rank": 130,
       "ktc_id": "217",
       "sleeper_id": "5859"
+    },
+    {
+      "name": "Ted Hurst",
+      "team": "TBB",
+      "pos": "WR",
+      "age": 22.4,
+      "value": 3023,
+      "ktc_rank": 131,
+      "ktc_id": "1982",
+      "sleeper_id": "13317"
     },
     {
       "name": "Brian Thomas Jr.",
       "team": "JAC",
       "pos": "WR",
       "age": 24.2,
-      "value": 3019,
+      "value": 3022,
       "ktc_rank": 132,
       "ktc_id": "1589",
       "sleeper_id": "11631"
+    },
+    {
+      "name": "Jayden Higgins",
+      "team": "HOU",
+      "pos": "WR",
+      "age": 24,
+      "value": 3015,
+      "ktc_rank": 133,
+      "ktc_id": "1783",
+      "sleeper_id": "12484"
     },
     {
       "name": "Matthew Stafford",
@@ -1480,7 +1490,7 @@
       "pos": "QB",
       "age": 38.8,
       "value": 3012,
-      "ktc_rank": 133,
+      "ktc_rank": 134,
       "ktc_id": "356",
       "sleeper_id": "421"
     },
@@ -1489,8 +1499,8 @@
       "team": "MIN",
       "pos": "QB",
       "age": 38.3,
-      "value": 2998,
-      "ktc_rank": 134,
+      "value": 2995,
+      "ktc_rank": 135,
       "ktc_id": "396",
       "sleeper_id": "1166"
     },
@@ -1499,108 +1509,88 @@
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 2996,
+      "value": 2992,
       "ktc_rank": null,
       "ktc_id": "1887",
       "pick_key": "pickval:2028:2:Late"
-    },
-    {
-      "name": "Jayden Higgins",
-      "team": "HOU",
-      "pos": "WR",
-      "age": 24,
-      "value": 2991,
-      "ktc_rank": 135,
-      "ktc_id": "1783",
-      "sleeper_id": "12484"
     },
     {
       "name": "Chris Bell",
       "team": "MIA",
       "pos": "WR",
       "age": 22.5,
-      "value": 2979,
+      "value": 2990,
       "ktc_rank": 136,
       "ktc_id": "1968",
       "sleeper_id": "13311"
-    },
-    {
-      "name": "2029 Mid 2nd",
-      "team": null,
-      "pos": "PI",
-      "age": null,
-      "value": 2968,
-      "ktc_rank": null,
-      "ktc_id": "2130",
-      "pick_key": "pickval:2029:2:Mid"
     },
     {
       "name": "Dylan Sampson",
       "team": "CLE",
       "pos": "RB",
       "age": 22.2,
-      "value": 2965,
+      "value": 2982,
       "ktc_rank": 137,
       "ktc_id": "1747",
       "sleeper_id": "12469"
     },
     {
-      "name": "Ja'Kobi Lane",
-      "team": "BAL",
-      "pos": "WR",
-      "age": 22.4,
-      "value": 2953,
-      "ktc_rank": 138,
-      "ktc_id": "1979",
-      "sleeper_id": "13293"
-    },
-    {
-      "name": "Mike Washington Jr.",
-      "team": "LVR",
-      "pos": "RB",
-      "age": 23.4,
-      "value": 2941,
-      "ktc_rank": 139,
-      "ktc_id": "1944",
-      "sleeper_id": "13305"
-    },
-    {
-      "name": "Terrance Ferguson",
-      "team": "LAR",
-      "pos": "TE",
-      "age": 23.8,
-      "value": 2937,
-      "ktc_rank": 140,
-      "ktc_id": "1807",
-      "sleeper_id": "12487"
+      "name": "2029 Mid 2nd",
+      "team": null,
+      "pos": "PI",
+      "age": null,
+      "value": 2969,
+      "ktc_rank": null,
+      "ktc_id": "2130",
+      "pick_key": "pickval:2029:2:Mid"
     },
     {
       "name": "Malik Willis",
       "team": "MIA",
       "pos": "QB",
       "age": 27.6,
-      "value": 2928,
-      "ktc_rank": 141,
+      "value": 2962,
+      "ktc_rank": 138,
       "ktc_id": "1210",
       "sleeper_id": "8161"
     },
     {
-      "name": "Joe Milton",
-      "team": "PHI",
-      "pos": "QB",
-      "age": 26.8,
-      "value": 2911,
-      "ktc_rank": 142,
-      "ktc_id": "1556",
-      "sleeper_id": "11557"
+      "name": "Ja'Kobi Lane",
+      "team": "BAL",
+      "pos": "WR",
+      "age": 22.4,
+      "value": 2957,
+      "ktc_rank": 139,
+      "ktc_id": "1979",
+      "sleeper_id": "13293"
+    },
+    {
+      "name": "Terrance Ferguson",
+      "team": "LAR",
+      "pos": "TE",
+      "age": 23.8,
+      "value": 2954,
+      "ktc_rank": 140,
+      "ktc_id": "1807",
+      "sleeper_id": "12487"
+    },
+    {
+      "name": "Mike Washington Jr.",
+      "team": "LVR",
+      "pos": "RB",
+      "age": 23.4,
+      "value": 2933,
+      "ktc_rank": 141,
+      "ktc_id": "1944",
+      "sleeper_id": "13305"
     },
     {
       "name": "Khalil Shakir",
       "team": "BUF",
       "pos": "WR",
       "age": 26.9,
-      "value": 2902,
-      "ktc_rank": 143,
+      "value": 2927,
+      "ktc_rank": 142,
       "ktc_id": "1278",
       "sleeper_id": "8134"
     },
@@ -1609,57 +1599,67 @@
       "team": "LVR",
       "pos": "TE",
       "age": 25.4,
-      "value": 2888,
-      "ktc_rank": 144,
+      "value": 2881,
+      "ktc_rank": 143,
       "ktc_id": "1427",
       "sleeper_id": "9482"
     },
     {
-      "name": "Eli Stowers",
+      "name": "Joe Milton",
       "team": "PHI",
-      "pos": "TE",
-      "age": 23.7,
-      "value": 2831,
-      "ktc_rank": 145,
-      "ktc_id": "2006",
-      "sleeper_id": "13349"
+      "pos": "QB",
+      "age": 26.8,
+      "value": 2873,
+      "ktc_rank": 144,
+      "ktc_id": "1556",
+      "sleeper_id": "11557"
     },
     {
       "name": "Sean Tucker",
       "team": "TBB",
       "pos": "RB",
       "age": 25.1,
-      "value": 2821,
-      "ktc_rank": 146,
+      "value": 2865,
+      "ktc_rank": 145,
       "ktc_id": "1400",
       "sleeper_id": "9506"
-    },
-    {
-      "name": "Woody Marks",
-      "team": "HOU",
-      "pos": "RB",
-      "age": 26,
-      "value": 2815,
-      "ktc_rank": 147,
-      "ktc_id": "1753",
-      "sleeper_id": "12474"
     },
     {
       "name": "Jakobi Meyers",
       "team": "JAC",
       "pos": "WR",
       "age": 30.1,
-      "value": 2813,
-      "ktc_rank": 148,
+      "value": 2829,
+      "ktc_rank": 146,
       "ktc_id": "13",
       "sleeper_id": "5947"
+    },
+    {
+      "name": "Eli Stowers",
+      "team": "PHI",
+      "pos": "TE",
+      "age": 23.7,
+      "value": 2826,
+      "ktc_rank": 147,
+      "ktc_id": "2006",
+      "sleeper_id": "13349"
+    },
+    {
+      "name": "Woody Marks",
+      "team": "HOU",
+      "pos": "RB",
+      "age": 26,
+      "value": 2808,
+      "ktc_rank": 148,
+      "ktc_id": "1753",
+      "sleeper_id": "12474"
     },
     {
       "name": "Tyler Allgeier",
       "team": "ARI",
       "pos": "RB",
       "age": 26.7,
-      "value": 2804,
+      "value": 2794,
       "ktc_rank": 149,
       "ktc_id": "1228",
       "sleeper_id": "8132"
@@ -1669,7 +1669,7 @@
       "team": "ATL",
       "pos": "QB",
       "age": 26.6,
-      "value": 2791,
+      "value": 2771,
       "ktc_rank": 150,
       "ktc_id": "1554",
       "sleeper_id": "11559"
@@ -1679,30 +1679,10 @@
       "team": "CAR",
       "pos": "RB",
       "age": 23.4,
-      "value": 2766,
+      "value": 2768,
       "ktc_rank": 151,
       "ktc_id": "1568",
       "sleeper_id": "11583"
-    },
-    {
-      "name": "2029 Late 2nd",
-      "team": null,
-      "pos": "PI",
-      "age": null,
-      "value": 2752,
-      "ktc_rank": null,
-      "ktc_id": "2131",
-      "pick_key": "pickval:2029:2:Late"
-    },
-    {
-      "name": "Travis Kelce",
-      "team": "KCC",
-      "pos": "TE",
-      "age": 37.2,
-      "value": 2745,
-      "ktc_rank": 152,
-      "ktc_id": "264",
-      "sleeper_id": "1466"
     },
     {
       "name": "2027 Early 3rd",
@@ -1715,61 +1695,81 @@
       "pick_key": "pickval:2027:3:Early"
     },
     {
-      "name": "Tre Tucker",
-      "team": "LVR",
-      "pos": "WR",
-      "age": 25.8,
-      "value": 2736,
-      "ktc_rank": 153,
-      "ktc_id": "1460",
-      "sleeper_id": "10213"
+      "name": "2029 Late 2nd",
+      "team": null,
+      "pos": "PI",
+      "age": null,
+      "value": 2741,
+      "ktc_rank": null,
+      "ktc_id": "2131",
+      "pick_key": "pickval:2029:2:Late"
+    },
+    {
+      "name": "Travis Kelce",
+      "team": "KCC",
+      "pos": "TE",
+      "age": 37.2,
+      "value": 2740,
+      "ktc_rank": 152,
+      "ktc_id": "264",
+      "sleeper_id": "1466"
     },
     {
       "name": "Tank Dell",
       "team": "HOU",
       "pos": "WR",
       "age": 27.1,
-      "value": 2729,
-      "ktc_rank": 154,
+      "value": 2740,
+      "ktc_rank": 153,
       "ktc_id": "1438",
       "sleeper_id": "9502"
-    },
-    {
-      "name": "DK Metcalf",
-      "team": "PIT",
-      "pos": "WR",
-      "age": 29,
-      "value": 2726,
-      "ktc_rank": 155,
-      "ktc_id": "224",
-      "sleeper_id": "5846"
     },
     {
       "name": "Xavier Worthy",
       "team": "KCC",
       "pos": "WR",
       "age": 23.6,
-      "value": 2721,
-      "ktc_rank": 156,
+      "value": 2734,
+      "ktc_rank": 154,
       "ktc_id": "1591",
       "sleeper_id": "11624"
     },
     {
-      "name": "Ricky Pearsall",
+      "name": "DK Metcalf",
+      "team": "PIT",
+      "pos": "WR",
+      "age": 29,
+      "value": 2729,
+      "ktc_rank": 155,
+      "ktc_id": "224",
+      "sleeper_id": "5846"
+    },
+    {
+      "name": "Tre Tucker",
+      "team": "LVR",
+      "pos": "WR",
+      "age": 25.8,
+      "value": 2719,
+      "ktc_rank": 156,
+      "ktc_id": "1460",
+      "sleeper_id": "10213"
+    },
+    {
+      "name": "Deebo Samuel",
       "team": "SFO",
       "pos": "WR",
-      "age": 26.3,
-      "value": 2720,
+      "age": 30.9,
+      "value": 2713,
       "ktc_rank": 157,
-      "ktc_id": "1593",
-      "sleeper_id": "11638"
+      "ktc_id": "383",
+      "sleeper_id": "5872"
     },
     {
       "name": "Jordan Mason",
       "team": "MIN",
       "pos": "RB",
       "age": 27.6,
-      "value": 2716,
+      "value": 2713,
       "ktc_rank": 158,
       "ktc_id": "1330",
       "sleeper_id": "8408"
@@ -1779,47 +1779,47 @@
       "team": "MIA",
       "pos": "WR",
       "age": 25.9,
-      "value": 2716,
+      "value": 2708,
       "ktc_rank": 159,
       "ktc_id": "1623",
       "sleeper_id": "11610"
-    },
-    {
-      "name": "Seth McGowan",
-      "team": "IND",
-      "pos": "RB",
-      "age": 25.1,
-      "value": 2715,
-      "ktc_rank": 160,
-      "ktc_id": "1937",
-      "sleeper_id": "13424"
-    },
-    {
-      "name": "Deebo Samuel",
-      "team": "SFO",
-      "pos": "WR",
-      "age": 30.9,
-      "value": 2712,
-      "ktc_rank": 161,
-      "ktc_id": "383",
-      "sleeper_id": "5872"
     },
     {
       "name": "Josh Cameron",
       "team": "JAC",
       "pos": "WR",
       "age": 23.7,
-      "value": 2711,
-      "ktc_rank": 162,
+      "value": 2706,
+      "ktc_rank": 160,
       "ktc_id": "1989",
       "sleeper_id": "13394"
+    },
+    {
+      "name": "Seth McGowan",
+      "team": "IND",
+      "pos": "RB",
+      "age": 25.1,
+      "value": 2703,
+      "ktc_rank": 161,
+      "ktc_id": "1937",
+      "sleeper_id": "13424"
+    },
+    {
+      "name": "Ricky Pearsall",
+      "team": "SFO",
+      "pos": "WR",
+      "age": 26.3,
+      "value": 2702,
+      "ktc_rank": 162,
+      "ktc_id": "1593",
+      "sleeper_id": "11638"
     },
     {
       "name": "Jayden Reed",
       "team": "GBP",
       "pos": "WR",
       "age": 26.6,
-      "value": 2704,
+      "value": 2701,
       "ktc_rank": 163,
       "ktc_id": "1419",
       "sleeper_id": "10222"
@@ -1829,7 +1829,7 @@
       "team": "TEN",
       "pos": "WR",
       "age": 25.9,
-      "value": 2702,
+      "value": 2700,
       "ktc_rank": 164,
       "ktc_id": "1274",
       "sleeper_id": "8126"
@@ -1839,7 +1839,7 @@
       "team": "SEA",
       "pos": "TE",
       "age": 24.6,
-      "value": 2702,
+      "value": 2696,
       "ktc_rank": 165,
       "ktc_id": "1629",
       "sleeper_id": "11603"
@@ -1849,18 +1849,28 @@
       "team": "SFO",
       "pos": "QB",
       "age": 28.3,
-      "value": 2693,
+      "value": 2687,
       "ktc_rank": 166,
       "ktc_id": "1018",
       "sleeper_id": "7527"
+    },
+    {
+      "name": "Stefon Diggs",
+      "team": "WAS",
+      "pos": "WR",
+      "age": 33,
+      "value": 2678,
+      "ktc_rank": 167,
+      "ktc_id": "262",
+      "sleeper_id": "2449"
     },
     {
       "name": "Carson Beck",
       "team": "ARI",
       "pos": "QB",
       "age": 25.1,
-      "value": 2681,
-      "ktc_rank": 167,
+      "value": 2672,
+      "ktc_rank": 168,
       "ktc_id": "1928",
       "sleeper_id": "13272"
     },
@@ -1869,8 +1879,8 @@
       "team": "NEP",
       "pos": "WR",
       "age": 26.7,
-      "value": 2675,
-      "ktc_rank": 168,
+      "value": 2666,
+      "ktc_rank": 169,
       "ktc_id": "1238",
       "sleeper_id": "8121"
     },
@@ -1879,27 +1889,17 @@
       "team": "TEN",
       "pos": "WR",
       "age": 23.5,
-      "value": 2671,
-      "ktc_rank": 169,
+      "value": 2665,
+      "ktc_rank": 170,
       "ktc_id": "1773",
       "sleeper_id": "12499"
-    },
-    {
-      "name": "Stefon Diggs",
-      "team": "WAS",
-      "pos": "WR",
-      "age": 33,
-      "value": 2669,
-      "ktc_rank": 170,
-      "ktc_id": "262",
-      "sleeper_id": "2449"
     },
     {
       "name": "Quentin Johnston",
       "team": "LAC",
       "pos": "WR",
       "age": 25.3,
-      "value": 2636,
+      "value": 2642,
       "ktc_rank": 171,
       "ktc_id": "1441",
       "sleeper_id": "9754"
@@ -1909,57 +1909,67 @@
       "team": "JAC",
       "pos": "WR",
       "age": 23.6,
-      "value": 2631,
+      "value": 2641,
       "ktc_rank": 172,
       "ktc_id": "1774",
       "sleeper_id": "12530"
-    },
-    {
-      "name": "Chigoziem Okonkwo",
-      "team": "WAS",
-      "pos": "TE",
-      "age": 27.3,
-      "value": 2628,
-      "ktc_rank": 173,
-      "ktc_id": "1320",
-      "sleeper_id": "8210"
-    },
-    {
-      "name": "Tre Harris",
-      "team": "LAC",
-      "pos": "WR",
-      "age": 24.8,
-      "value": 2620,
-      "ktc_rank": 174,
-      "ktc_id": "1772",
-      "sleeper_id": "12509"
     },
     {
       "name": "Terry McLaurin",
       "team": "WAS",
       "pos": "WR",
       "age": 31.2,
-      "value": 2619,
-      "ktc_rank": 175,
+      "value": 2628,
+      "ktc_rank": 173,
       "ktc_id": "328",
       "sleeper_id": "5927"
+    },
+    {
+      "name": "Chigoziem Okonkwo",
+      "team": "WAS",
+      "pos": "TE",
+      "age": 27.3,
+      "value": 2619,
+      "ktc_rank": 174,
+      "ktc_id": "1320",
+      "sleeper_id": "8210"
     },
     {
       "name": "Jaylin Noel",
       "team": "HOU",
       "pos": "WR",
       "age": 24.3,
-      "value": 2607,
-      "ktc_rank": 176,
+      "value": 2616,
+      "ktc_rank": 175,
       "ktc_id": "1780",
       "sleeper_id": "12536"
+    },
+    {
+      "name": "Tre Harris",
+      "team": "LAC",
+      "pos": "WR",
+      "age": 24.8,
+      "value": 2614,
+      "ktc_rank": 176,
+      "ktc_id": "1772",
+      "sleeper_id": "12509"
+    },
+    {
+      "name": "2027 Mid 3rd",
+      "team": null,
+      "pos": "PI",
+      "age": null,
+      "value": 2587,
+      "ktc_rank": null,
+      "ktc_id": "1709",
+      "pick_key": "pickval:2027:3:Mid"
     },
     {
       "name": "Cyrus Allen",
       "team": "KCC",
       "pos": "WR",
       "age": 23.8,
-      "value": 2588,
+      "value": 2582,
       "ktc_rank": 177,
       "ktc_id": "1980",
       "sleeper_id": "13413"
@@ -1969,10 +1979,20 @@
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 2577,
+      "value": 2580,
       "ktc_rank": null,
       "ktc_id": "1888",
       "pick_key": "pickval:2028:3:Early"
+    },
+    {
+      "name": "Harrison Wallace",
+      "team": "ARI",
+      "pos": "WR",
+      "age": 23.6,
+      "value": 2569,
+      "ktc_rank": 178,
+      "ktc_id": "2000",
+      "sleeper_id": "13670"
     },
     {
       "name": "Keon Coleman",
@@ -1980,127 +2000,117 @@
       "pos": "WR",
       "age": 23.6,
       "value": 2567,
-      "ktc_rank": 178,
+      "ktc_rank": 179,
       "ktc_id": "1588",
       "sleeper_id": "11637"
-    },
-    {
-      "name": "2027 Mid 3rd",
-      "team": null,
-      "pos": "PI",
-      "age": null,
-      "value": 2566,
-      "ktc_rank": null,
-      "ktc_id": "1709",
-      "pick_key": "pickval:2027:3:Mid"
-    },
-    {
-      "name": "Harrison Wallace",
-      "team": "ARI",
-      "pos": "WR",
-      "age": 23.6,
-      "value": 2563,
-      "ktc_rank": 179,
-      "ktc_id": "2000",
-      "sleeper_id": "13670"
-    },
-    {
-      "name": "Xavier Hutchinson",
-      "team": "HOU",
-      "pos": "WR",
-      "age": 26.5,
-      "value": 2560,
-      "ktc_rank": 180,
-      "ktc_id": "1454",
-      "sleeper_id": "10218"
     },
     {
       "name": "Mason Taylor",
       "team": "NYJ",
       "pos": "TE",
       "age": 22.6,
-      "value": 2556,
-      "ktc_rank": 181,
+      "value": 2562,
+      "ktc_rank": 180,
       "ktc_id": "1806",
       "sleeper_id": "12498"
-    },
-    {
-      "name": "Chimere Dike",
-      "team": "TEN",
-      "pos": "WR",
-      "age": 25,
-      "value": 2553,
-      "ktc_rank": 182,
-      "ktc_id": "1814",
-      "sleeper_id": "12540"
     },
     {
       "name": "Oronde Gadsden",
       "team": "LAC",
       "pos": "TE",
       "age": 23.5,
-      "value": 2546,
-      "ktc_rank": 183,
+      "value": 2558,
+      "ktc_rank": 181,
       "ktc_id": "1799",
       "sleeper_id": "12493"
+    },
+    {
+      "name": "Xavier Hutchinson",
+      "team": "HOU",
+      "pos": "WR",
+      "age": 26.5,
+      "value": 2557,
+      "ktc_rank": 182,
+      "ktc_id": "1454",
+      "sleeper_id": "10218"
+    },
+    {
+      "name": "Chimere Dike",
+      "team": "TEN",
+      "pos": "WR",
+      "age": 25,
+      "value": 2541,
+      "ktc_rank": 183,
+      "ktc_id": "1814",
+      "sleeper_id": "12540"
     },
     {
       "name": "Jack Bech",
       "team": "LVR",
       "pos": "WR",
       "age": 24,
-      "value": 2511,
+      "value": 2508,
       "ktc_rank": 184,
       "ktc_id": "1778",
       "sleeper_id": "12483"
-    },
-    {
-      "name": "David Montgomery",
-      "team": "HOU",
-      "pos": "RB",
-      "age": 29.5,
-      "value": 2502,
-      "ktc_rank": 185,
-      "ktc_id": "288",
-      "sleeper_id": "5892"
-    },
-    {
-      "name": "Ryan Flournoy",
-      "team": "DAL",
-      "pos": "WR",
-      "age": 27.1,
-      "value": 2502,
-      "ktc_rank": 186,
-      "ktc_id": "1642",
-      "sleeper_id": "11783"
     },
     {
       "name": "Jake Ferguson",
       "team": "DAL",
       "pos": "TE",
       "age": 27.9,
-      "value": 2496,
-      "ktc_rank": 187,
+      "value": 2507,
+      "ktc_rank": 185,
       "ktc_id": "1258",
       "sleeper_id": "8110"
+    },
+    {
+      "name": "Ryan Flournoy",
+      "team": "DAL",
+      "pos": "WR",
+      "age": 27.1,
+      "value": 2500,
+      "ktc_rank": 186,
+      "ktc_id": "1642",
+      "sleeper_id": "11783"
     },
     {
       "name": "2027 Late 3rd",
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 2494,
+      "value": 2500,
       "ktc_rank": null,
       "ktc_id": "1710",
       "pick_key": "pickval:2027:3:Late"
+    },
+    {
+      "name": "David Montgomery",
+      "team": "HOU",
+      "pos": "RB",
+      "age": 29.5,
+      "value": 2493,
+      "ktc_rank": 187,
+      "ktc_id": "288",
+      "sleeper_id": "5892"
+    },
+    {
+      "name": "Rico Dowdle",
+      "team": "PIT",
+      "pos": "RB",
+      "age": 28.5,
+      "value": 2493,
+      "ktc_rank": 188,
+      "ktc_id": "555",
+      "sleeper_id": "7021"
     },
     {
       "name": "Chris Rodriguez",
       "team": "JAC",
       "pos": "RB",
       "age": 26.2,
-      "value": 2493,
-      "ktc_rank": 188,
+      "value": 2490,
+      "ktc_rank": 189,
       "ktc_id": "1389",
       "sleeper_id": "10219"
     },
@@ -2109,27 +2119,17 @@
       "team": "DET",
       "pos": "WR",
       "age": 24.8,
-      "value": 2489,
-      "ktc_rank": 189,
+      "value": 2474,
+      "ktc_rank": 190,
       "ktc_id": "1813",
       "sleeper_id": "12535"
-    },
-    {
-      "name": "Rico Dowdle",
-      "team": "PIT",
-      "pos": "RB",
-      "age": 28.5,
-      "value": 2487,
-      "ktc_rank": 190,
-      "ktc_id": "555",
-      "sleeper_id": "7021"
     },
     {
       "name": "Jalen McMillan",
       "team": "TBB",
       "pos": "WR",
       "age": 25,
-      "value": 2460,
+      "value": 2463,
       "ktc_rank": 191,
       "ktc_id": "1599",
       "sleeper_id": "11618"
@@ -2139,7 +2139,7 @@
       "team": "LAR",
       "pos": "WR",
       "age": 24.1,
-      "value": 2455,
+      "value": 2456,
       "ktc_rank": 192,
       "ktc_id": "1830",
       "sleeper_id": "12718"
@@ -2159,18 +2159,28 @@
       "team": "TEN",
       "pos": "RB",
       "age": 22.9,
-      "value": 2431,
+      "value": 2425,
       "ktc_rank": 194,
       "ktc_id": "1938",
       "sleeper_id": "13288"
+    },
+    {
+      "name": "Zachariah Branch",
+      "team": "ATL",
+      "pos": "WR",
+      "age": 22.7,
+      "value": 2424,
+      "ktc_rank": 195,
+      "ktc_id": "1969",
+      "sleeper_id": "13320"
     },
     {
       "name": "Geno Smith",
       "team": "NYJ",
       "pos": "QB",
       "age": 36.2,
-      "value": 2427,
-      "ktc_rank": 195,
+      "value": 2418,
+      "ktc_rank": 196,
       "ktc_id": "671",
       "sleeper_id": "1373"
     },
@@ -2179,27 +2189,37 @@
       "team": "MIN",
       "pos": "RB",
       "age": 32,
-      "value": 2426,
-      "ktc_rank": 196,
+      "value": 2417,
+      "ktc_rank": 197,
       "ktc_id": "301",
       "sleeper_id": "4199"
     },
     {
-      "name": "Zachariah Branch",
-      "team": "ATL",
-      "pos": "WR",
-      "age": 22.7,
-      "value": 2423,
-      "ktc_rank": 197,
-      "ktc_id": "1969",
-      "sleeper_id": "13320"
+      "name": "Drew Allar",
+      "team": "PIT",
+      "pos": "QB",
+      "age": 22.8,
+      "value": 2400,
+      "ktc_rank": 198,
+      "ktc_id": "1930",
+      "sleeper_id": "13289"
+    },
+    {
+      "name": "2028 Mid 3rd",
+      "team": null,
+      "pos": "PI",
+      "age": null,
+      "value": 2391,
+      "ktc_rank": null,
+      "ktc_id": "1889",
+      "pick_key": "pickval:2028:3:Mid"
     },
     {
       "name": "2029 Early 3rd",
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 2396,
+      "value": 2389,
       "ktc_rank": null,
       "ktc_id": "2132",
       "pick_key": "pickval:2029:3:Early"
@@ -2209,67 +2229,47 @@
       "team": "PIT",
       "pos": "WR",
       "age": 25.5,
-      "value": 2394,
-      "ktc_rank": 198,
+      "value": 2388,
+      "ktc_rank": 199,
       "ktc_id": "1600",
       "sleeper_id": "11630"
-    },
-    {
-      "name": "2028 Mid 3rd",
-      "team": null,
-      "pos": "PI",
-      "age": null,
-      "value": 2394,
-      "ktc_rank": null,
-      "ktc_id": "1889",
-      "pick_key": "pickval:2028:3:Mid"
-    },
-    {
-      "name": "Drew Allar",
-      "team": "PIT",
-      "pos": "QB",
-      "age": 22.8,
-      "value": 2394,
-      "ktc_rank": 199,
-      "ktc_id": "1930",
-      "sleeper_id": "13289"
-    },
-    {
-      "name": "Demario Douglas",
-      "team": "NEP",
-      "pos": "WR",
-      "age": 26,
-      "value": 2391,
-      "ktc_rank": 200,
-      "ktc_id": "1468",
-      "sleeper_id": "9501"
-    },
-    {
-      "name": "Devaughn Vele",
-      "team": "NOS",
-      "pos": "WR",
-      "age": 29,
-      "value": 2385,
-      "ktc_rank": 201,
-      "ktc_id": "1643",
-      "sleeper_id": "11834"
     },
     {
       "name": "Tank Bigsby",
       "team": "PHI",
       "pos": "RB",
       "age": 25.3,
-      "value": 2377,
-      "ktc_rank": 202,
+      "value": 2380,
+      "ktc_rank": 200,
       "ktc_id": "1401",
       "sleeper_id": "9225"
+    },
+    {
+      "name": "Devaughn Vele",
+      "team": "NOS",
+      "pos": "WR",
+      "age": 29,
+      "value": 2379,
+      "ktc_rank": 201,
+      "ktc_id": "1643",
+      "sleeper_id": "11834"
+    },
+    {
+      "name": "Demario Douglas",
+      "team": "NEP",
+      "pos": "WR",
+      "age": 26,
+      "value": 2376,
+      "ktc_rank": 202,
+      "ktc_id": "1468",
+      "sleeper_id": "9501"
     },
     {
       "name": "2028 Late 3rd",
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 2360,
+      "value": 2361,
       "ktc_rank": null,
       "ktc_id": "1890",
       "pick_key": "pickval:2028:3:Late"
@@ -2285,31 +2285,31 @@
       "sleeper_id": "12502"
     },
     {
-      "name": "Drew Lock",
-      "team": "SEA",
-      "pos": "QB",
-      "age": 30.1,
-      "value": 2337,
-      "ktc_rank": 204,
-      "ktc_id": "33",
-      "sleeper_id": "5854"
-    },
-    {
       "name": "Kayshon Boutte",
       "team": "HOU",
       "pos": "WR",
       "age": 24.6,
-      "value": 2337,
-      "ktc_rank": 205,
+      "value": 2342,
+      "ktc_rank": 204,
       "ktc_id": "1446",
       "sleeper_id": "9504"
+    },
+    {
+      "name": "Drew Lock",
+      "team": "SEA",
+      "pos": "QB",
+      "age": 30.1,
+      "value": 2330,
+      "ktc_rank": 205,
+      "ktc_id": "33",
+      "sleeper_id": "5854"
     },
     {
       "name": "Kenneth Gainwell",
       "team": "TBB",
       "pos": "RB",
       "age": 27.8,
-      "value": 2336,
+      "value": 2330,
       "ktc_rank": 206,
       "ktc_id": "1032",
       "sleeper_id": "7567"
@@ -2319,7 +2319,7 @@
       "team": "MIN",
       "pos": "QB",
       "age": 29.4,
-      "value": 2314,
+      "value": 2308,
       "ktc_rank": 207,
       "ktc_id": "379",
       "sleeper_id": "5849"
@@ -2329,68 +2329,58 @@
       "team": "PHI",
       "pos": "WR",
       "age": 25.5,
-      "value": 2276,
+      "value": 2292,
       "ktc_rank": 208,
       "ktc_id": "1448",
       "sleeper_id": "9486"
-    },
-    {
-      "name": "Darnell Washington",
-      "team": "PIT",
-      "pos": "TE",
-      "age": 25.3,
-      "value": 2260,
-      "ktc_rank": 209,
-      "ktc_id": "1431",
-      "sleeper_id": "9479"
     },
     {
       "name": "Max Klare",
       "team": "LAR",
       "pos": "TE",
       "age": 23.4,
-      "value": 2259,
-      "ktc_rank": 210,
+      "value": 2277,
+      "ktc_rank": 209,
       "ktc_id": "2009",
       "sleeper_id": "13278"
-    },
-    {
-      "name": "Zavion Thomas",
-      "team": "CHI",
-      "pos": "WR",
-      "age": 22.8,
-      "value": 2247,
-      "ktc_rank": 211,
-      "ktc_id": "1983",
-      "sleeper_id": "13411"
     },
     {
       "name": "Hunter Henry",
       "team": "NEP",
       "pos": "TE",
       "age": 32,
-      "value": 2245,
-      "ktc_rank": 212,
+      "value": 2255,
+      "ktc_rank": 210,
       "ktc_id": "212",
       "sleeper_id": "3214"
     },
     {
-      "name": "Brian Robinson",
-      "team": "ATL",
-      "pos": "RB",
-      "age": 27.7,
-      "value": 2232,
-      "ktc_rank": 213,
-      "ktc_id": "1232",
-      "sleeper_id": "8154"
+      "name": "Darnell Washington",
+      "team": "PIT",
+      "pos": "TE",
+      "age": 25.3,
+      "value": 2254,
+      "ktc_rank": 211,
+      "ktc_id": "1431",
+      "sleeper_id": "9479"
+    },
+    {
+      "name": "Zavion Thomas",
+      "team": "CHI",
+      "pos": "WR",
+      "age": 22.8,
+      "value": 2244,
+      "ktc_rank": 212,
+      "ktc_id": "1983",
+      "sleeper_id": "13411"
     },
     {
       "name": "Justice Hill",
       "team": "BAL",
       "pos": "RB",
       "age": 29.1,
-      "value": 2231,
-      "ktc_rank": 214,
+      "value": 2228,
+      "ktc_rank": 213,
       "ktc_id": "368",
       "sleeper_id": "5995"
     },
@@ -2399,8 +2389,8 @@
       "team": "NOS",
       "pos": "TE",
       "age": 30.2,
-      "value": 2231,
-      "ktc_rank": 215,
+      "value": 2228,
+      "ktc_rank": 214,
       "ktc_id": "575",
       "sleeper_id": "7002"
     },
@@ -2409,68 +2399,88 @@
       "team": "TBB",
       "pos": "QB",
       "age": 24.1,
-      "value": 2230,
-      "ktc_rank": 216,
+      "value": 2224,
+      "ktc_rank": 215,
       "ktc_id": "1931",
       "sleeper_id": "13425"
+    },
+    {
+      "name": "Brian Robinson",
+      "team": "ATL",
+      "pos": "RB",
+      "age": 27.7,
+      "value": 2220,
+      "ktc_rank": 216,
+      "ktc_id": "1232",
+      "sleeper_id": "8154"
     },
     {
       "name": "2029 Mid 3rd",
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 2207,
+      "value": 2201,
       "ktc_rank": null,
       "ktc_id": "2133",
       "pick_key": "pickval:2029:3:Mid"
-    },
-    {
-      "name": "Rachaad White",
-      "team": "WAS",
-      "pos": "RB",
-      "age": 27.9,
-      "value": 2200,
-      "ktc_rank": 217,
-      "ktc_id": "1180",
-      "sleeper_id": "8136"
     },
     {
       "name": "Dallas Goedert",
       "team": "PHI",
       "pos": "TE",
       "age": 32,
-      "value": 2181,
-      "ktc_rank": 218,
+      "value": 2193,
+      "ktc_rank": 217,
       "ktc_id": "382",
       "sleeper_id": "5022"
-    },
-    {
-      "name": "Kedon Slovis",
-      "team": "ARI",
-      "pos": "QB",
-      "age": 25.7,
-      "value": 2181,
-      "ktc_rank": 219,
-      "ktc_id": "1621",
-      "sleeper_id": "11648"
     },
     {
       "name": "Keaton Mitchell",
       "team": "LAC",
       "pos": "RB",
       "age": 24.9,
-      "value": 2180,
-      "ktc_rank": 220,
+      "value": 2189,
+      "ktc_rank": 218,
       "ktc_id": "1393",
       "sleeper_id": "9511"
+    },
+    {
+      "name": "Rachaad White",
+      "team": "WAS",
+      "pos": "RB",
+      "age": 27.9,
+      "value": 2185,
+      "ktc_rank": 219,
+      "ktc_id": "1180",
+      "sleeper_id": "8136"
+    },
+    {
+      "name": "Kedon Slovis",
+      "team": "ARI",
+      "pos": "QB",
+      "age": 25.7,
+      "value": 2184,
+      "ktc_rank": 220,
+      "ktc_id": "1621",
+      "sleeper_id": "11648"
+    },
+    {
+      "name": "Chris Brazzell II",
+      "team": "CAR",
+      "pos": "WR",
+      "age": 23.1,
+      "value": 2170,
+      "ktc_rank": 221,
+      "ktc_id": "1971",
+      "sleeper_id": "13353"
     },
     {
       "name": "Michael Pittman",
       "team": "PIT",
       "pos": "WR",
       "age": 29.2,
-      "value": 2179,
-      "ktc_rank": 221,
+      "value": 2167,
+      "ktc_rank": 222,
       "ktc_id": "536",
       "sleeper_id": "6819"
     },
@@ -2479,47 +2489,37 @@
       "team": "TEN",
       "pos": "RB",
       "age": 25.5,
-      "value": 2164,
-      "ktc_rank": 222,
+      "value": 2161,
+      "ktc_rank": 223,
       "ktc_id": "1417",
       "sleeper_id": "9508"
-    },
-    {
-      "name": "Chris Brazzell II",
-      "team": "CAR",
-      "pos": "WR",
-      "age": 23.1,
-      "value": 2164,
-      "ktc_rank": 223,
-      "ktc_id": "1971",
-      "sleeper_id": "13353"
-    },
-    {
-      "name": "Kevin Coleman",
-      "team": "MIA",
-      "pos": "WR",
-      "age": 23.3,
-      "value": 2162,
-      "ktc_rank": 224,
-      "ktc_id": "1990",
-      "sleeper_id": "13338"
     },
     {
       "name": "Jalen Milroe",
       "team": "SEA",
       "pos": "QB",
       "age": 24,
-      "value": 2152,
-      "ktc_rank": 225,
+      "value": 2161,
+      "ktc_rank": 224,
       "ktc_id": "1733",
       "sleeper_id": "12510"
+    },
+    {
+      "name": "Kevin Coleman",
+      "team": "MIA",
+      "pos": "WR",
+      "age": 23.3,
+      "value": 2159,
+      "ktc_rank": 225,
+      "ktc_id": "1990",
+      "sleeper_id": "13338"
     },
     {
       "name": "Spencer Rattler",
       "team": "NOS",
       "pos": "QB",
       "age": 26.2,
-      "value": 2135,
+      "value": 2129,
       "ktc_rank": 226,
       "ktc_id": "1557",
       "sleeper_id": "11562"
@@ -2549,47 +2549,37 @@
       "team": "BAL",
       "pos": "WR",
       "age": 23.6,
-      "value": 2085,
+      "value": 2091,
       "ktc_rank": 229,
       "ktc_id": "1967",
       "sleeper_id": "13268"
-    },
-    {
-      "name": "2029 Late 3rd",
-      "team": null,
-      "pos": "PI",
-      "age": null,
-      "value": 2081,
-      "ktc_rank": null,
-      "ktc_id": "2134",
-      "pick_key": "pickval:2029:3:Late"
-    },
-    {
-      "name": "Tory Horton",
-      "team": "SEA",
-      "pos": "WR",
-      "age": 24,
-      "value": 2079,
-      "ktc_rank": 230,
-      "ktc_id": "1798",
-      "sleeper_id": "12497"
     },
     {
       "name": "Cade Otton",
       "team": "TBB",
       "pos": "TE",
       "age": 27.7,
-      "value": 2077,
-      "ktc_rank": 231,
+      "value": 2089,
+      "ktc_rank": 230,
       "ktc_id": "1261",
       "sleeper_id": "8111"
+    },
+    {
+      "name": "Tory Horton",
+      "team": "SEA",
+      "pos": "WR",
+      "age": 24,
+      "value": 2083,
+      "ktc_rank": 231,
+      "ktc_id": "1798",
+      "sleeper_id": "12497"
     },
     {
       "name": "Mike Gesicki",
       "team": "CIN",
       "pos": "TE",
       "age": 31.2,
-      "value": 2075,
+      "value": 2072,
       "ktc_rank": 232,
       "ktc_id": "330",
       "sleeper_id": "4993"
@@ -2599,7 +2589,7 @@
       "team": "CLE",
       "pos": "WR",
       "age": 27.6,
-      "value": 2075,
+      "value": 2072,
       "ktc_rank": 233,
       "ktc_id": "545",
       "sleeper_id": "6783"
@@ -2615,24 +2605,34 @@
       "sleeper_id": "12547"
     },
     {
-      "name": "Kaleb Johnson",
-      "team": "GBP",
-      "pos": "RB",
-      "age": 23.3,
-      "value": 2062,
-      "ktc_rank": 235,
-      "ktc_id": "1748",
-      "sleeper_id": "12504"
+      "name": "2029 Late 3rd",
+      "team": null,
+      "pos": "PI",
+      "age": null,
+      "value": 2063,
+      "ktc_rank": null,
+      "ktc_id": "2134",
+      "pick_key": "pickval:2029:3:Late"
     },
     {
       "name": "Troy Franklin",
       "team": "DEN",
       "pos": "WR",
       "age": 23.8,
-      "value": 2057,
-      "ktc_rank": 236,
+      "value": 2060,
+      "ktc_rank": 235,
       "ktc_id": "1590",
       "sleeper_id": "11627"
+    },
+    {
+      "name": "Mark Andrews",
+      "team": "BAL",
+      "pos": "TE",
+      "age": 31.3,
+      "value": 2053,
+      "ktc_rank": 236,
+      "ktc_id": "366",
+      "sleeper_id": "5012"
     },
     {
       "name": "Rashid Shaheed",
@@ -2645,84 +2645,84 @@
       "sleeper_id": "8676"
     },
     {
-      "name": "Mark Andrews",
-      "team": "BAL",
-      "pos": "TE",
-      "age": 31.3,
-      "value": 2047,
+      "name": "Audric Estime",
+      "team": "NOS",
+      "pos": "RB",
+      "age": 23.3,
+      "value": 2053,
       "ktc_rank": 238,
-      "ktc_id": "366",
-      "sleeper_id": "5012"
+      "ktc_id": "1566",
+      "sleeper_id": "11579"
+    },
+    {
+      "name": "Kaleb Johnson",
+      "team": "GBP",
+      "pos": "RB",
+      "age": 23.3,
+      "value": 2047,
+      "ktc_rank": 239,
+      "ktc_id": "1748",
+      "sleeper_id": "12504"
     },
     {
       "name": "Dalton Schultz",
       "team": "HOU",
       "pos": "TE",
       "age": 30.4,
-      "value": 2046,
-      "ktc_rank": 239,
+      "value": 2034,
+      "ktc_rank": 240,
       "ktc_id": "487",
       "sleeper_id": "5001"
-    },
-    {
-      "name": "Audric Estime",
-      "team": "NOS",
-      "pos": "RB",
-      "age": 23.3,
-      "value": 2044,
-      "ktc_rank": 240,
-      "ktc_id": "1566",
-      "sleeper_id": "11579"
-    },
-    {
-      "name": "Brandon Aiyuk",
-      "team": "WAS",
-      "pos": "WR",
-      "age": 28.8,
-      "value": 2028,
-      "ktc_rank": 241,
-      "ktc_id": "538",
-      "sleeper_id": "6803"
     },
     {
       "name": "Tez Johnson",
       "team": "TBB",
       "pos": "WR",
       "age": 24.6,
-      "value": 2016,
-      "ktc_rank": 242,
+      "value": 2031,
+      "ktc_rank": 241,
       "ktc_id": "1779",
       "sleeper_id": "12485"
+    },
+    {
+      "name": "Brandon Aiyuk",
+      "team": "WAS",
+      "pos": "WR",
+      "age": 28.8,
+      "value": 2025,
+      "ktc_rank": 242,
+      "ktc_id": "538",
+      "sleeper_id": "6803"
     },
     {
       "name": "Kimani Vidal",
       "team": "LAC",
       "pos": "RB",
       "age": 25.3,
-      "value": 2012,
+      "value": 2018,
       "ktc_rank": 243,
       "ktc_id": "1636",
       "sleeper_id": "11647"
-    },
-    {
-      "name": "Treylon Burks",
-      "team": "WAS",
-      "pos": "WR",
-      "age": 26.7,
-      "value": 2000,
-      "ktc_rank": 244,
-      "ktc_id": "1269",
-      "sleeper_id": "8135"
     },
     {
       "name": "Sione Vaki",
       "team": "DET",
       "pos": "RB",
       "age": 25.4,
-      "value": 1990,
-      "ktc_rank": 245,
+      "value": 1987,
+      "ktc_rank": 244,
       "ktc_id": "1627",
       "sleeper_id": "11729"
+    },
+    {
+      "name": "Treylon Burks",
+      "team": "WAS",
+      "pos": "WR",
+      "age": 26.7,
+      "value": 1985,
+      "ktc_rank": 245,
+      "ktc_id": "1269",
+      "sleeper_id": "8135"
     },
     {
       "name": "Keenan Allen",
@@ -2735,22 +2735,12 @@
       "sleeper_id": "1479"
     },
     {
-      "name": "Jaylin Lane",
-      "team": "WAS",
-      "pos": "WR",
-      "age": 24.6,
-      "value": 1952,
-      "ktc_rank": 247,
-      "ktc_id": "1816",
-      "sleeper_id": "12641"
-    },
-    {
       "name": "Daniel Jones",
       "team": "ATL",
       "pos": "QB",
       "age": 29.6,
-      "value": 1948,
-      "ktc_rank": 248,
+      "value": 1960,
+      "ktc_rank": 247,
       "ktc_id": "87",
       "sleeper_id": "5870"
     },
@@ -2759,7 +2749,7 @@
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 1946,
+      "value": 1955,
       "ktc_rank": null,
       "ktc_id": "1711",
       "pick_key": "pickval:2027:4:Early"
@@ -2769,47 +2759,57 @@
       "team": "SEA",
       "pos": "RB",
       "age": 27.6,
-      "value": 1945,
-      "ktc_rank": 249,
+      "value": 1951,
+      "ktc_rank": 248,
       "ktc_id": "1515",
       "sleeper_id": "11435"
     },
     {
-      "name": "Courtland Sutton",
-      "team": "DEN",
+      "name": "Jaylin Lane",
+      "team": "WAS",
       "pos": "WR",
-      "age": 31.2,
-      "value": 1936,
-      "ktc_rank": 250,
-      "ktc_id": "226",
-      "sleeper_id": "5045"
-    },
-    {
-      "name": "Chris Godwin",
-      "team": "TBB",
-      "pos": "WR",
-      "age": 30.8,
-      "value": 1933,
-      "ktc_rank": 251,
-      "ktc_id": "299",
-      "sleeper_id": "4037"
+      "age": 24.6,
+      "value": 1943,
+      "ktc_rank": 249,
+      "ktc_id": "1816",
+      "sleeper_id": "12641"
     },
     {
       "name": "Savion Williams",
       "team": "GBP",
       "pos": "WR",
       "age": 25.1,
-      "value": 1933,
-      "ktc_rank": 252,
+      "value": 1939,
+      "ktc_rank": 250,
       "ktc_id": "1796",
       "sleeper_id": "12482"
+    },
+    {
+      "name": "Chris Godwin",
+      "team": "TBB",
+      "pos": "WR",
+      "age": 30.8,
+      "value": 1934,
+      "ktc_rank": 251,
+      "ktc_id": "299",
+      "sleeper_id": "4037"
+    },
+    {
+      "name": "Courtland Sutton",
+      "team": "DEN",
+      "pos": "WR",
+      "age": 31.2,
+      "value": 1933,
+      "ktc_rank": 252,
+      "ktc_id": "226",
+      "sleeper_id": "5045"
     },
     {
       "name": "Rashod Bateman",
       "team": "BAL",
       "pos": "WR",
       "age": 27,
-      "value": 1927,
+      "value": 1924,
       "ktc_rank": 253,
       "ktc_id": "1070",
       "sleeper_id": "7571"
@@ -2829,10 +2829,20 @@
       "team": "SFO",
       "pos": "WR",
       "age": 24.8,
-      "value": 1909,
+      "value": 1918,
       "ktc_rank": 255,
       "ktc_id": "1817",
       "sleeper_id": "12634"
+    },
+    {
+      "name": "Cade Klubnik",
+      "team": "NYJ",
+      "pos": "QB",
+      "age": 23.2,
+      "value": 1903,
+      "ktc_rank": 256,
+      "ktc_id": "1929",
+      "sleeper_id": "13303"
     },
     {
       "name": "Greg Dulcich",
@@ -2840,26 +2850,16 @@
       "pos": "TE",
       "age": 26.7,
       "value": 1900,
-      "ktc_rank": 256,
+      "ktc_rank": 257,
       "ktc_id": "1256",
       "sleeper_id": "8172"
-    },
-    {
-      "name": "Cade Klubnik",
-      "team": "NYJ",
-      "pos": "QB",
-      "age": 23.2,
-      "value": 1900,
-      "ktc_rank": 257,
-      "ktc_id": "1929",
-      "sleeper_id": "13303"
     },
     {
       "name": "2027 Mid 4th",
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 1887,
+      "value": 1891,
       "ktc_rank": null,
       "ktc_id": "1712",
       "pick_key": "pickval:2027:4:Mid"
@@ -2869,7 +2869,7 @@
       "team": "NYG",
       "pos": "RB",
       "age": 27.1,
-      "value": 1883,
+      "value": 1881,
       "ktc_rank": 258,
       "ktc_id": "1632",
       "sleeper_id": "11655"
@@ -2879,38 +2879,18 @@
       "team": "PHI",
       "pos": "RB",
       "age": 24.3,
-      "value": 1871,
+      "value": 1877,
       "ktc_rank": 259,
       "ktc_id": "1572",
       "sleeper_id": "11577"
-    },
-    {
-      "name": "Efton Chism",
-      "team": "NEP",
-      "pos": "WR",
-      "age": 25.1,
-      "value": 1867,
-      "ktc_rank": 260,
-      "ktc_id": "1838",
-      "sleeper_id": "12542"
-    },
-    {
-      "name": "Corey Kiner",
-      "team": "NEP",
-      "pos": "RB",
-      "age": 24.9,
-      "value": 1864,
-      "ktc_rank": 261,
-      "ktc_id": "1842",
-      "sleeper_id": "12491"
     },
     {
       "name": "Skyler Bell",
       "team": "BUF",
       "pos": "WR",
       "age": 24.4,
-      "value": 1862,
-      "ktc_rank": 262,
+      "value": 1868,
+      "ktc_rank": 260,
       "ktc_id": "1970",
       "sleeper_id": "13402"
     },
@@ -2919,18 +2899,48 @@
       "team": "SEA",
       "pos": "TE",
       "age": 23.7,
-      "value": 1861,
-      "ktc_rank": 263,
+      "value": 1864,
+      "ktc_rank": 261,
       "ktc_id": "1808",
       "sleeper_id": "12521"
+    },
+    {
+      "name": "Efton Chism",
+      "team": "NEP",
+      "pos": "WR",
+      "age": 25.1,
+      "value": 1861,
+      "ktc_rank": 262,
+      "ktc_id": "1838",
+      "sleeper_id": "12542"
+    },
+    {
+      "name": "Corey Kiner",
+      "team": "NEP",
+      "pos": "RB",
+      "age": 24.9,
+      "value": 1861,
+      "ktc_rank": 263,
+      "ktc_id": "1842",
+      "sleeper_id": "12491"
+    },
+    {
+      "name": "Colby Parkinson",
+      "team": "LAR",
+      "pos": "TE",
+      "age": 27.9,
+      "value": 1851,
+      "ktc_rank": 264,
+      "ktc_id": "565",
+      "sleeper_id": "6865"
     },
     {
       "name": "Demond Claiborne",
       "team": "MIN",
       "pos": "RB",
       "age": 23.2,
-      "value": 1848,
-      "ktc_rank": 264,
+      "value": 1842,
+      "ktc_rank": 265,
       "ktc_id": "1943",
       "sleeper_id": "13347"
     },
@@ -2939,27 +2949,17 @@
       "team": "CIN",
       "pos": "RB",
       "age": 31.2,
-      "value": 1847,
-      "ktc_rank": 265,
+      "value": 1839,
+      "ktc_rank": 266,
       "ktc_id": "785",
       "sleeper_id": "4147"
-    },
-    {
-      "name": "Colby Parkinson",
-      "team": "LAR",
-      "pos": "TE",
-      "age": 27.9,
-      "value": 1845,
-      "ktc_rank": 266,
-      "ktc_id": "565",
-      "sleeper_id": "6865"
     },
     {
       "name": "J.K. Dobbins",
       "team": "JAC",
       "pos": "RB",
       "age": 28,
-      "value": 1831,
+      "value": 1837,
       "ktc_rank": 267,
       "ktc_id": "636",
       "sleeper_id": "6806"
@@ -2969,7 +2969,7 @@
       "team": "KCC",
       "pos": "WR",
       "age": 26.4,
-      "value": 1829,
+      "value": 1835,
       "ktc_rank": 268,
       "ktc_id": "1246",
       "sleeper_id": "8188"
@@ -2979,7 +2979,7 @@
       "team": "CAR",
       "pos": "TE",
       "age": 26.5,
-      "value": 1820,
+      "value": 1829,
       "ktc_rank": 269,
       "ktc_id": "1054",
       "sleeper_id": "7694"
@@ -2989,70 +2989,70 @@
       "team": "CHI",
       "pos": "TE",
       "age": 27.8,
-      "value": 1817,
+      "value": 1811,
       "ktc_rank": 270,
       "ktc_id": "569",
       "sleeper_id": "6826"
-    },
-    {
-      "name": "Trevor Etienne",
-      "team": "CAR",
-      "pos": "RB",
-      "age": 22.4,
-      "value": 1808,
-      "ktc_rank": 271,
-      "ktc_id": "1756",
-      "sleeper_id": "12531"
-    },
-    {
-      "name": "MarShawn Lloyd",
-      "team": "GBP",
-      "pos": "RB",
-      "age": 25.9,
-      "value": 1807,
-      "ktc_rank": 272,
-      "ktc_id": "1575",
-      "sleeper_id": "11581"
-    },
-    {
-      "name": "Mason Rudolph",
-      "team": "PIT",
-      "pos": "QB",
-      "age": 31.4,
-      "value": 1806,
-      "ktc_rank": 273,
-      "ktc_id": "110",
-      "sleeper_id": "4972"
     },
     {
       "name": "2028 Early 4th",
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 1806,
+      "value": 1810,
       "ktc_rank": null,
       "ktc_id": "1891",
       "pick_key": "pickval:2028:4:Early"
     },
     {
-      "name": "2027 Late 4th",
-      "team": null,
-      "pos": "PI",
-      "age": null,
-      "value": 1791,
-      "ktc_rank": null,
-      "ktc_id": "1713",
-      "pick_key": "pickval:2027:4:Late"
+      "name": "Trevor Etienne",
+      "team": "CAR",
+      "pos": "RB",
+      "age": 22.4,
+      "value": 1805,
+      "ktc_rank": 271,
+      "ktc_id": "1756",
+      "sleeper_id": "12531"
+    },
+    {
+      "name": "Mason Rudolph",
+      "team": "PIT",
+      "pos": "QB",
+      "age": 31.4,
+      "value": 1803,
+      "ktc_rank": 272,
+      "ktc_id": "110",
+      "sleeper_id": "4972"
+    },
+    {
+      "name": "MarShawn Lloyd",
+      "team": "GBP",
+      "pos": "RB",
+      "age": 25.9,
+      "value": 1795,
+      "ktc_rank": 273,
+      "ktc_id": "1575",
+      "sleeper_id": "11581"
     },
     {
       "name": "Kaytron Allen",
       "team": "MIA",
       "pos": "RB",
       "age": 23.9,
-      "value": 1785,
+      "value": 1793,
       "ktc_rank": 274,
       "ktc_id": "1940",
       "sleeper_id": "13405"
+    },
+    {
+      "name": "2027 Late 4th",
+      "team": null,
+      "pos": "PI",
+      "age": null,
+      "value": 1789,
+      "ktc_rank": null,
+      "ktc_id": "1713",
+      "pick_key": "pickval:2027:4:Late"
     },
     {
       "name": "Kyle McCord",
@@ -3075,34 +3075,34 @@
       "sleeper_id": "12511"
     },
     {
-      "name": "2028 Mid 4th",
-      "team": null,
-      "pos": "PI",
-      "age": null,
-      "value": 1749,
-      "ktc_rank": null,
-      "ktc_id": "1892",
-      "pick_key": "pickval:2028:4:Mid"
-    },
-    {
-      "name": "Dohnte Meyers",
-      "team": "CIN",
-      "pos": "WR",
-      "age": 26.4,
-      "value": 1749,
-      "ktc_rank": 277,
-      "ktc_id": "2070",
-      "sleeper_id": "13264"
-    },
-    {
       "name": "Marvin Mims",
       "team": "DEN",
       "pos": "WR",
       "age": 24.7,
-      "value": 1743,
-      "ktc_rank": 278,
+      "value": 1752,
+      "ktc_rank": 277,
       "ktc_id": "1442",
       "sleeper_id": "9494"
+    },
+    {
+      "name": "Oscar Delp",
+      "team": "NOS",
+      "pos": "TE",
+      "age": 23.4,
+      "value": 1745,
+      "ktc_rank": 278,
+      "ktc_id": "2013",
+      "sleeper_id": "13319"
+    },
+    {
+      "name": "2028 Mid 4th",
+      "team": null,
+      "pos": "PI",
+      "age": null,
+      "value": 1743,
+      "ktc_rank": null,
+      "ktc_id": "1892",
+      "pick_key": "pickval:2028:4:Mid"
     },
     {
       "name": "Sam Roush",
@@ -3115,84 +3115,84 @@
       "sleeper_id": "13322"
     },
     {
-      "name": "Myles Price",
-      "team": "MIN",
+      "name": "Dohnte Meyers",
+      "team": "CIN",
       "pos": "WR",
-      "age": 25,
+      "age": 26.4,
       "value": 1737,
       "ktc_rank": 280,
-      "ktc_id": "1906",
-      "sleeper_id": "13075"
+      "ktc_id": "2070",
+      "sleeper_id": "13264"
     },
     {
       "name": "Bryce Lance",
       "team": "NOS",
       "pos": "WR",
       "age": 24.3,
-      "value": 1732,
+      "value": 1735,
       "ktc_rank": 281,
       "ktc_id": "1981",
       "sleeper_id": "13420"
     },
     {
-      "name": "Oscar Delp",
-      "team": "NOS",
-      "pos": "TE",
-      "age": 23.4,
-      "value": 1730,
-      "ktc_rank": 282,
-      "ktc_id": "2013",
-      "sleeper_id": "13319"
-    },
-    {
-      "name": "Adam Randall",
-      "team": "BAL",
-      "pos": "RB",
-      "age": 22.4,
+      "name": "Myles Price",
+      "team": "MIN",
+      "pos": "WR",
+      "age": 25,
       "value": 1723,
-      "ktc_rank": 283,
-      "ktc_id": "2026",
-      "sleeper_id": "13302"
-    },
-    {
-      "name": "Tyler Higbee",
-      "team": "LAR",
-      "pos": "TE",
-      "age": 34,
-      "value": 1710,
-      "ktc_rank": 284,
-      "ktc_id": "159",
-      "sleeper_id": "3271"
-    },
-    {
-      "name": "Bam Knight",
-      "team": "ARI",
-      "pos": "RB",
-      "age": 25.7,
-      "value": 1705,
-      "ktc_rank": 285,
-      "ktc_id": "1186",
-      "sleeper_id": "8122"
+      "ktc_rank": 282,
+      "ktc_id": "1906",
+      "sleeper_id": "13075"
     },
     {
       "name": "Raheim Sanders",
       "team": "CLE",
       "pos": "RB",
       "age": 24.5,
-      "value": 1703,
-      "ktc_rank": 286,
+      "value": 1721,
+      "ktc_rank": 283,
       "ktc_id": "1762",
       "sleeper_id": "12472"
+    },
+    {
+      "name": "Tyler Higbee",
+      "team": "LAR",
+      "pos": "TE",
+      "age": 34,
+      "value": 1716,
+      "ktc_rank": 284,
+      "ktc_id": "159",
+      "sleeper_id": "3271"
+    },
+    {
+      "name": "Adam Randall",
+      "team": "BAL",
+      "pos": "RB",
+      "age": 22.4,
+      "value": 1714,
+      "ktc_rank": 285,
+      "ktc_id": "2026",
+      "sleeper_id": "13302"
     },
     {
       "name": "Jalen Royals",
       "team": "KCC",
       "pos": "WR",
       "age": 23.8,
-      "value": 1700,
-      "ktc_rank": 287,
+      "value": 1697,
+      "ktc_rank": 286,
       "ktc_id": "1786",
       "sleeper_id": "12505"
+    },
+    {
+      "name": "Bam Knight",
+      "team": "ARI",
+      "pos": "RB",
+      "age": 25.7,
+      "value": 1693,
+      "ktc_rank": 287,
+      "ktc_id": "1186",
+      "sleeper_id": "8122"
     },
     {
       "name": "Darren Waller",
@@ -3209,7 +3209,7 @@
       "team": "NOS",
       "pos": "RB",
       "age": 31.4,
-      "value": 1660,
+      "value": 1666,
       "ktc_rank": 289,
       "ktc_id": "282",
       "sleeper_id": "4035"
@@ -3219,57 +3219,57 @@
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 1656,
+      "value": 1665,
       "ktc_rank": null,
       "ktc_id": "2135",
       "pick_key": "pickval:2029:4:Early"
-    },
-    {
-      "name": "Jordan James",
-      "team": "SFO",
-      "pos": "RB",
-      "age": 22.7,
-      "value": 1654,
-      "ktc_rank": 290,
-      "ktc_id": "1755",
-      "sleeper_id": "12467"
     },
     {
       "name": "Ben Sinnott",
       "team": "WAS",
       "pos": "TE",
       "age": 24.5,
-      "value": 1652,
-      "ktc_rank": 291,
+      "value": 1658,
+      "ktc_rank": 290,
       "ktc_id": "1615",
       "sleeper_id": "11596"
     },
     {
-      "name": "Jalen Nailor",
-      "team": "LVR",
-      "pos": "WR",
-      "age": 27.8,
-      "value": 1649,
-      "ktc_rank": 292,
-      "ktc_id": "1245",
-      "sleeper_id": "8180"
+      "name": "Jordan James",
+      "team": "SFO",
+      "pos": "RB",
+      "age": 22.7,
+      "value": 1651,
+      "ktc_rank": 291,
+      "ktc_id": "1755",
+      "sleeper_id": "12467"
     },
     {
       "name": "Noah Gray",
       "team": "KCC",
       "pos": "TE",
       "age": 27.6,
-      "value": 1639,
-      "ktc_rank": 293,
+      "value": 1645,
+      "ktc_rank": 292,
       "ktc_id": "1059",
       "sleeper_id": "7828"
+    },
+    {
+      "name": "Jalen Nailor",
+      "team": "LVR",
+      "pos": "WR",
+      "age": 27.8,
+      "value": 1640,
+      "ktc_rank": 293,
+      "ktc_id": "1245",
+      "sleeper_id": "8180"
     },
     {
       "name": "Isaiah Davis",
       "team": "NYJ",
       "pos": "RB",
       "age": 24.8,
-      "value": 1630,
+      "value": 1633,
       "ktc_rank": 294,
       "ktc_id": "1635",
       "sleeper_id": "11571"
@@ -3279,7 +3279,7 @@
       "team": "DAL",
       "pos": "RB",
       "age": 24.5,
-      "value": 1629,
+      "value": 1623,
       "ktc_rank": 295,
       "ktc_id": "1386",
       "sleeper_id": "9757"
@@ -3289,18 +3289,28 @@
       "team": "IND",
       "pos": "RB",
       "age": 23.3,
-      "value": 1622,
+      "value": 1613,
       "ktc_rank": 296,
       "ktc_id": "1760",
       "sleeper_id": "12471"
+    },
+    {
+      "name": "Reggie Virgil",
+      "team": "ARI",
+      "pos": "WR",
+      "age": 22.6,
+      "value": 1610,
+      "ktc_rank": 297,
+      "ktc_id": "1988",
+      "sleeper_id": "13297"
     },
     {
       "name": "Isaiah Bond",
       "team": "CLE",
       "pos": "WR",
       "age": 22.8,
-      "value": 1606,
-      "ktc_rank": 297,
+      "value": 1609,
+      "ktc_rank": 298,
       "ktc_id": "1776",
       "sleeper_id": "12503"
     },
@@ -3309,28 +3319,28 @@
       "team": "MIN",
       "pos": "WR",
       "age": 23.8,
-      "value": 1605,
-      "ktc_rank": 298,
+      "value": 1599,
+      "ktc_rank": 299,
       "ktc_id": "1797",
       "sleeper_id": "12496"
     },
     {
-      "name": "Reggie Virgil",
-      "team": "ARI",
-      "pos": "WR",
-      "age": 22.6,
-      "value": 1601,
-      "ktc_rank": 299,
-      "ktc_id": "1988",
-      "sleeper_id": "13297"
+      "name": "Ray Davis",
+      "team": "BUF",
+      "pos": "RB",
+      "age": 27.1,
+      "value": 1588,
+      "ktc_rank": 300,
+      "ktc_id": "1574",
+      "sleeper_id": "11575"
     },
     {
       "name": "Jahan Dotson",
       "team": "ATL",
       "pos": "WR",
       "age": 26.7,
-      "value": 1590,
-      "ktc_rank": 300,
+      "value": 1587,
+      "ktc_rank": 301,
       "ktc_id": "1272",
       "sleeper_id": "8119"
     },
@@ -3339,26 +3349,16 @@
       "team": "LAR",
       "pos": "WR",
       "age": 24.9,
-      "value": 1588,
-      "ktc_rank": 301,
-      "ktc_id": "1966"
-    },
-    {
-      "name": "Ray Davis",
-      "team": "BUF",
-      "pos": "RB",
-      "age": 27.1,
-      "value": 1582,
+      "value": 1579,
       "ktc_rank": 302,
-      "ktc_id": "1574",
-      "sleeper_id": "11575"
+      "ktc_id": "1966"
     },
     {
       "name": "2028 Late 4th",
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 1572,
+      "value": 1569,
       "ktc_rank": null,
       "ktc_id": "1893",
       "pick_key": "pickval:2028:4:Late"
@@ -3368,17 +3368,47 @@
       "team": "BAL",
       "pos": "TE",
       "age": 24.8,
-      "value": 1549,
+      "value": 1543,
       "ktc_rank": 303,
       "ktc_id": "2020"
+    },
+    {
+      "name": "Devin Singletary",
+      "team": "NYG",
+      "pos": "RB",
+      "age": 29.3,
+      "value": 1529,
+      "ktc_rank": 304,
+      "ktc_id": "238",
+      "sleeper_id": "6130"
+    },
+    {
+      "name": "Roschon Johnson",
+      "team": "CHI",
+      "pos": "RB",
+      "age": 25.9,
+      "value": 1528,
+      "ktc_rank": 305,
+      "ktc_id": "1390",
+      "sleeper_id": "10235"
+    },
+    {
+      "name": "Nate Boerkircher",
+      "team": "JAC",
+      "pos": "TE",
+      "age": 25.3,
+      "value": 1528,
+      "ktc_rank": 306,
+      "ktc_id": "2014",
+      "sleeper_id": "13299"
     },
     {
       "name": "LeQuint Allen",
       "team": "JAC",
       "pos": "RB",
       "age": 22.4,
-      "value": 1533,
-      "ktc_rank": 304,
+      "value": 1524,
+      "ktc_rank": 307,
       "ktc_id": "1761",
       "sleeper_id": "12544"
     },
@@ -3387,8 +3417,8 @@
       "team": "CIN",
       "pos": "WR",
       "age": 27.2,
-      "value": 1526,
-      "ktc_rank": 305,
+      "value": 1520,
+      "ktc_rank": 308,
       "ktc_id": "1422",
       "sleeper_id": "10226"
     },
@@ -3397,47 +3427,17 @@
       "team": "IND",
       "pos": "WR",
       "age": 23.9,
-      "value": 1523,
-      "ktc_rank": 306,
+      "value": 1517,
+      "ktc_rank": 309,
       "ktc_id": "1972",
       "sleeper_id": "13333"
-    },
-    {
-      "name": "Nate Boerkircher",
-      "team": "JAC",
-      "pos": "TE",
-      "age": 25.3,
-      "value": 1522,
-      "ktc_rank": 307,
-      "ktc_id": "2014",
-      "sleeper_id": "13299"
-    },
-    {
-      "name": "Roschon Johnson",
-      "team": "CHI",
-      "pos": "RB",
-      "age": 25.9,
-      "value": 1519,
-      "ktc_rank": 308,
-      "ktc_id": "1390",
-      "sleeper_id": "10235"
-    },
-    {
-      "name": "Devin Singletary",
-      "team": "NYG",
-      "pos": "RB",
-      "age": 29.3,
-      "value": 1518,
-      "ktc_rank": 309,
-      "ktc_id": "238",
-      "sleeper_id": "6130"
     },
     {
       "name": "Mack Hollins",
       "team": "NEP",
       "pos": "WR",
       "age": 33.2,
-      "value": 1509,
+      "value": 1503,
       "ktc_rank": 310,
       "ktc_id": "767",
       "sleeper_id": "4177"
@@ -3447,7 +3447,7 @@
       "team": "ARI",
       "pos": "RB",
       "age": 24.4,
-      "value": 1497,
+      "value": 1500,
       "ktc_rank": 311,
       "ktc_id": "1565",
       "sleeper_id": "11589"
@@ -3457,7 +3457,7 @@
       "team": "CHI",
       "pos": "QB",
       "age": 26.5,
-      "value": 1495,
+      "value": 1498,
       "ktc_rank": 312,
       "ktc_id": "1478",
       "sleeper_id": "11256"
@@ -3467,30 +3467,30 @@
       "team": "LAR",
       "pos": "WR",
       "age": 27.2,
-      "value": 1471,
+      "value": 1469,
       "ktc_rank": 313,
       "ktc_id": "1078",
       "sleeper_id": "7562"
-    },
-    {
-      "name": "Dont'e Thornton",
-      "team": "LVR",
-      "pos": "WR",
-      "age": 24,
-      "value": 1464,
-      "ktc_rank": 314,
-      "ktc_id": "1787",
-      "sleeper_id": "12541"
     },
     {
       "name": "Isaiah Williams",
       "team": "NYJ",
       "pos": "WR",
       "age": 25.9,
-      "value": 1457,
-      "ktc_rank": 315,
+      "value": 1460,
+      "ktc_rank": 314,
       "ktc_id": "1601",
       "sleeper_id": "11608"
+    },
+    {
+      "name": "Dont'e Thornton",
+      "team": "LVR",
+      "pos": "WR",
+      "age": 24,
+      "value": 1458,
+      "ktc_rank": 315,
+      "ktc_id": "1787",
+      "sleeper_id": "12541"
     },
     {
       "name": "Dawson Knox",
@@ -3503,14 +3503,24 @@
       "sleeper_id": "5906"
     },
     {
-      "name": "Evan Engram",
-      "team": "DEN",
+      "name": "Josh Cuevas",
+      "team": "BAL",
       "pos": "TE",
-      "age": 32.3,
-      "value": 1452,
+      "age": 23.2,
+      "value": 1453,
       "ktc_rank": 317,
-      "ktc_id": "229",
-      "sleeper_id": "4066"
+      "ktc_id": "2025",
+      "sleeper_id": "13273"
+    },
+    {
+      "name": "Theo Johnson",
+      "team": "NYG",
+      "pos": "TE",
+      "age": 25.8,
+      "value": 1452,
+      "ktc_rank": 318,
+      "ktc_id": "1620",
+      "sleeper_id": "11597"
     },
     {
       "name": "Devontez Walker",
@@ -3518,36 +3528,26 @@
       "pos": "WR",
       "age": 25.5,
       "value": 1450,
-      "ktc_rank": 318,
+      "ktc_rank": 319,
       "ktc_id": "1592",
       "sleeper_id": "11629"
     },
     {
-      "name": "Theo Johnson",
-      "team": "NYG",
+      "name": "Evan Engram",
+      "team": "DEN",
       "pos": "TE",
-      "age": 25.8,
-      "value": 1449,
-      "ktc_rank": 319,
-      "ktc_id": "1620",
-      "sleeper_id": "11597"
-    },
-    {
-      "name": "Josh Cuevas",
-      "team": "BAL",
-      "pos": "TE",
-      "age": 23.2,
-      "value": 1447,
+      "age": 32.3,
+      "value": 1443,
       "ktc_rank": 320,
-      "ktc_id": "2025",
-      "sleeper_id": "13273"
+      "ktc_id": "229",
+      "sleeper_id": "4066"
     },
     {
       "name": "2029 Mid 4th",
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 1428,
+      "value": 1437,
       "ktc_rank": null,
       "ktc_id": "2136",
       "pick_key": "pickval:2029:4:Mid"
@@ -3563,22 +3563,12 @@
       "sleeper_id": "11600"
     },
     {
-      "name": "Justin Fields",
-      "team": "KCC",
-      "pos": "QB",
-      "age": 27.8,
-      "value": 1423,
-      "ktc_rank": 322,
-      "ktc_id": "1015",
-      "sleeper_id": "7591"
-    },
-    {
       "name": "David Njoku",
       "team": "LAC",
       "pos": "TE",
       "age": 30.4,
       "value": 1422,
-      "ktc_rank": 323,
+      "ktc_rank": 322,
       "ktc_id": "252",
       "sleeper_id": "4033"
     },
@@ -3587,17 +3577,27 @@
       "team": "CLE",
       "pos": "QB",
       "age": 31.2,
-      "value": 1416,
-      "ktc_rank": 324,
+      "value": 1419,
+      "ktc_rank": 323,
       "ktc_id": "261",
       "sleeper_id": "4017"
+    },
+    {
+      "name": "Justin Fields",
+      "team": "KCC",
+      "pos": "QB",
+      "age": 27.8,
+      "value": 1417,
+      "ktc_rank": 324,
+      "ktc_id": "1015",
+      "sleeper_id": "7591"
     },
     {
       "name": "Ty Johnson",
       "team": "BUF",
       "pos": "RB",
       "age": 29.2,
-      "value": 1411,
+      "value": 1414,
       "ktc_rank": 325,
       "ktc_id": "6",
       "sleeper_id": "6039"
@@ -3607,7 +3607,7 @@
       "team": "DET",
       "pos": "RB",
       "age": 27.8,
-      "value": 1410,
+      "value": 1412,
       "ktc_rank": 326,
       "ktc_id": "1266",
       "sleeper_id": "8205"
@@ -3617,7 +3617,7 @@
       "team": "NOS",
       "pos": "WR",
       "age": 23,
-      "value": 1399,
+      "value": 1396,
       "ktc_rank": 327,
       "ktc_id": "2003",
       "sleeper_id": "13533"
@@ -3627,37 +3627,37 @@
       "team": "SEA",
       "pos": "WR",
       "age": 33.5,
-      "value": 1371,
+      "value": 1366,
       "ktc_rank": 328,
       "ktc_id": "310",
       "sleeper_id": "4039"
-    },
-    {
-      "name": "Kalif Raymond",
-      "team": "CHI",
-      "pos": "WR",
-      "age": 32.4,
-      "value": 1359,
-      "ktc_rank": 329,
-      "ktc_id": "822",
-      "sleeper_id": "3634"
     },
     {
       "name": "Xavier Legette",
       "team": "CAR",
       "pos": "WR",
       "age": 25.9,
-      "value": 1354,
-      "ktc_rank": 330,
+      "value": 1360,
+      "ktc_rank": 329,
       "ktc_id": "1610",
       "sleeper_id": "11626"
+    },
+    {
+      "name": "Kalif Raymond",
+      "team": "CHI",
+      "pos": "WR",
+      "age": 32.4,
+      "value": 1356,
+      "ktc_rank": 330,
+      "ktc_id": "822",
+      "sleeper_id": "3634"
     },
     {
       "name": "Marlin Klein",
       "team": "HOU",
       "pos": "TE",
       "age": 24.2,
-      "value": 1351,
+      "value": 1354,
       "ktc_rank": 331,
       "ktc_id": "2015",
       "sleeper_id": "13307"
@@ -3673,12 +3673,22 @@
       "sleeper_id": "7083"
     },
     {
+      "name": "Xavier Restrepo",
+      "team": "TEN",
+      "pos": "WR",
+      "age": 24.7,
+      "value": 1328,
+      "ktc_rank": 333,
+      "ktc_id": "1777",
+      "sleeper_id": "12520"
+    },
+    {
       "name": "Luke McCaffrey",
       "team": "WAS",
       "pos": "WR",
       "age": 25.7,
-      "value": 1324,
-      "ktc_rank": 333,
+      "value": 1316,
+      "ktc_rank": 334,
       "ktc_id": "1606",
       "sleeper_id": "11650"
     },
@@ -3687,40 +3697,30 @@
       "team": "SFO",
       "pos": "TE",
       "age": 27.4,
-      "value": 1312,
-      "ktc_rank": 334,
+      "value": 1306,
+      "ktc_rank": 335,
       "ktc_id": "1356",
       "sleeper_id": "8698"
-    },
-    {
-      "name": "Xavier Restrepo",
-      "team": "TEN",
-      "pos": "WR",
-      "age": 24.7,
-      "value": 1310,
-      "ktc_rank": 335,
-      "ktc_id": "1777",
-      "sleeper_id": "12520"
-    },
-    {
-      "name": "Jameis Winston",
-      "team": "NYG",
-      "pos": "QB",
-      "age": 32.9,
-      "value": 1298,
-      "ktc_rank": 336,
-      "ktc_id": "413",
-      "sleeper_id": "2306"
     },
     {
       "name": "Marcus Mariota",
       "team": "WAS",
       "pos": "QB",
       "age": 33.1,
-      "value": 1289,
-      "ktc_rank": 337,
+      "value": 1295,
+      "ktc_rank": 336,
       "ktc_id": "23",
       "sleeper_id": "2307"
+    },
+    {
+      "name": "Jameis Winston",
+      "team": "NYG",
+      "pos": "QB",
+      "age": 32.9,
+      "value": 1295,
+      "ktc_rank": 337,
+      "ktc_id": "413",
+      "sleeper_id": "2306"
     },
     {
       "name": "Devin Neal",
@@ -3743,12 +3743,22 @@
       "sleeper_id": "13282"
     },
     {
+      "name": "Quinn Ewers",
+      "team": "JAC",
+      "pos": "QB",
+      "age": 23.6,
+      "value": 1280,
+      "ktc_rank": 340,
+      "ktc_id": "1734",
+      "sleeper_id": "12500"
+    },
+    {
       "name": "Colbie Young",
       "team": "CIN",
       "pos": "WR",
       "age": 24.4,
-      "value": 1281,
-      "ktc_rank": 340,
+      "value": 1278,
+      "ktc_rank": 341,
       "ktc_id": "2004",
       "sleeper_id": "13477"
     },
@@ -3758,37 +3768,37 @@
       "pos": "WR",
       "age": 26.4,
       "value": 1276,
-      "ktc_rank": 341,
+      "ktc_rank": 342,
       "ktc_id": "1276",
       "sleeper_id": "8147"
+    },
+    {
+      "name": "Mitchell Evans",
+      "team": "CAR",
+      "pos": "TE",
+      "age": 23.7,
+      "value": 1271,
+      "ktc_rank": 343,
+      "ktc_id": "1809",
+      "sleeper_id": "12473"
     },
     {
       "name": "Malik Benson",
       "team": "LVR",
       "pos": "WR",
       "age": 24.2,
-      "value": 1276,
-      "ktc_rank": 342,
+      "value": 1271,
+      "ktc_rank": 344,
       "ktc_id": "2040",
       "sleeper_id": "13329"
-    },
-    {
-      "name": "Quinn Ewers",
-      "team": "JAC",
-      "pos": "QB",
-      "age": 23.6,
-      "value": 1274,
-      "ktc_rank": 343,
-      "ktc_id": "1734",
-      "sleeper_id": "12500"
     },
     {
       "name": "Luke Musgrave",
       "team": "GBP",
       "pos": "TE",
       "age": 26.3,
-      "value": 1272,
-      "ktc_rank": 344,
+      "value": 1269,
+      "ktc_rank": 345,
       "ktc_id": "1430",
       "sleeper_id": "9481"
     },
@@ -3798,29 +3808,9 @@
       "pos": "TE",
       "age": 25.9,
       "value": 1268,
-      "ktc_rank": 345,
+      "ktc_rank": 346,
       "ktc_id": "1434",
       "sleeper_id": "10214"
-    },
-    {
-      "name": "Mitchell Evans",
-      "team": "CAR",
-      "pos": "TE",
-      "age": 23.7,
-      "value": 1265,
-      "ktc_rank": 346,
-      "ktc_id": "1809",
-      "sleeper_id": "12473"
-    },
-    {
-      "name": "Tyler Goodson",
-      "team": "DAL",
-      "pos": "RB",
-      "age": 26.1,
-      "value": 1263,
-      "ktc_rank": 347,
-      "ktc_id": "1189",
-      "sleeper_id": "8207"
     },
     {
       "name": "Brenen Thompson",
@@ -3828,46 +3818,56 @@
       "pos": "WR",
       "age": 23.4,
       "value": 1262,
-      "ktc_rank": 348,
+      "ktc_rank": 347,
       "ktc_id": "1991",
       "sleeper_id": "13380"
+    },
+    {
+      "name": "Tyler Goodson",
+      "team": "DAL",
+      "pos": "RB",
+      "age": 26.1,
+      "value": 1260,
+      "ktc_rank": 348,
+      "ktc_id": "1189",
+      "sleeper_id": "8207"
     },
     {
       "name": "Jordan Whittington",
       "team": "LAR",
       "pos": "WR",
       "age": 26.2,
-      "value": 1257,
+      "value": 1258,
       "ktc_rank": 349,
       "ktc_id": "1604",
       "sleeper_id": "11623"
-    },
-    {
-      "name": "Eli Heidenreich",
-      "team": "PIT",
-      "pos": "RB",
-      "age": 23.5,
-      "value": 1254,
-      "ktc_rank": 350,
-      "ktc_id": "2036",
-      "sleeper_id": "13423"
     },
     {
       "name": "Taylen Green",
       "team": "CLE",
       "pos": "QB",
       "age": 24.2,
-      "value": 1249,
-      "ktc_rank": 351,
+      "value": 1252,
+      "ktc_rank": 350,
       "ktc_id": "2029",
       "sleeper_id": "13306"
+    },
+    {
+      "name": "Eli Heidenreich",
+      "team": "PIT",
+      "pos": "RB",
+      "age": 23.5,
+      "value": 1251,
+      "ktc_rank": 351,
+      "ktc_id": "2036",
+      "sleeper_id": "13423"
     },
     {
       "name": "Elijah Higgins",
       "team": "ARI",
       "pos": "TE",
       "age": 26.1,
-      "value": 1247,
+      "value": 1250,
       "ktc_rank": 352,
       "ktc_id": "1469",
       "sleeper_id": "10231"
@@ -3877,7 +3877,7 @@
       "team": null,
       "pos": "PI",
       "age": null,
-      "value": 1247,
+      "value": 1242,
       "ktc_rank": null,
       "ktc_id": "2137",
       "pick_key": "pickval:2029:4:Late"
@@ -3897,47 +3897,47 @@
       "team": "DAL",
       "pos": "TE",
       "age": 27,
-      "value": 1222,
+      "value": 1225,
       "ktc_rank": 354,
       "ktc_id": "1618",
       "sleeper_id": "11593"
-    },
-    {
-      "name": "Joshua Palmer",
-      "team": "BUF",
-      "pos": "WR",
-      "age": 27.2,
-      "value": 1221,
-      "ktc_rank": 355,
-      "ktc_id": "1065",
-      "sleeper_id": "7670"
-    },
-    {
-      "name": "Darnell Mooney",
-      "team": "NYG",
-      "pos": "WR",
-      "age": 29.1,
-      "value": 1219,
-      "ktc_rank": 356,
-      "ktc_id": "911",
-      "sleeper_id": "7090"
     },
     {
       "name": "Jacob Cowing",
       "team": "SFO",
       "pos": "WR",
       "age": 25.9,
-      "value": 1216,
-      "ktc_rank": 357,
+      "value": 1219,
+      "ktc_rank": 355,
       "ktc_id": "1611",
       "sleeper_id": "11616"
+    },
+    {
+      "name": "Darnell Mooney",
+      "team": "NYG",
+      "pos": "WR",
+      "age": 29.1,
+      "value": 1216,
+      "ktc_rank": 356,
+      "ktc_id": "911",
+      "sleeper_id": "7090"
+    },
+    {
+      "name": "Joshua Palmer",
+      "team": "BUF",
+      "pos": "WR",
+      "age": 27.2,
+      "value": 1215,
+      "ktc_rank": 357,
+      "ktc_id": "1065",
+      "sleeper_id": "7670"
     },
     {
       "name": "Riley Leonard",
       "team": "IND",
       "pos": "QB",
       "age": 24.2,
-      "value": 1209,
+      "value": 1212,
       "ktc_rank": 358,
       "ktc_id": "1735",
       "sleeper_id": "12470"
@@ -3947,28 +3947,18 @@
       "team": "KCC",
       "pos": "QB",
       "age": 24.8,
-      "value": 1205,
+      "value": 1211,
       "ktc_rank": 359,
       "ktc_id": "1927",
       "sleeper_id": "13404"
-    },
-    {
-      "name": "Jahdae Walker",
-      "team": "CHI",
-      "pos": "WR",
-      "age": 24.4,
-      "value": 1197,
-      "ktc_rank": 360,
-      "ktc_id": "1904",
-      "sleeper_id": "13079"
     },
     {
       "name": "Chris Brooks",
       "team": "GBP",
       "pos": "RB",
       "age": 26.9,
-      "value": 1193,
-      "ktc_rank": 361,
+      "value": 1196,
+      "ktc_rank": 360,
       "ktc_id": "1490",
       "sleeper_id": "11370"
     },
@@ -3977,20 +3967,20 @@
       "team": "KCC",
       "pos": "RB",
       "age": 23.7,
-      "value": 1189,
-      "ktc_rank": 362,
+      "value": 1192,
+      "ktc_rank": 361,
       "ktc_id": "1749",
       "sleeper_id": "12455"
     },
     {
-      "name": "Max Hurleman",
-      "team": "PIT",
+      "name": "Jahdae Walker",
+      "team": "CHI",
       "pos": "WR",
-      "age": 25.2,
-      "value": 1180,
-      "ktc_rank": 363,
-      "ktc_id": "2149",
-      "sleeper_id": "13200"
+      "age": 24.4,
+      "value": 1188,
+      "ktc_rank": 362,
+      "ktc_id": "1904",
+      "sleeper_id": "13079"
     },
     {
       "name": "Charlie Kolar",
@@ -3998,16 +3988,26 @@
       "pos": "TE",
       "age": 27.8,
       "value": 1178,
-      "ktc_rank": 364,
+      "ktc_rank": 363,
       "ktc_id": "1254",
       "sleeper_id": "8127"
+    },
+    {
+      "name": "Max Hurleman",
+      "team": "PIT",
+      "pos": "WR",
+      "age": 25.2,
+      "value": 1174,
+      "ktc_rank": 364,
+      "ktc_id": "2149",
+      "sleeper_id": "13200"
     },
     {
       "name": "George Holani",
       "team": "SEA",
       "pos": "RB",
       "age": 27,
-      "value": 1176,
+      "value": 1167,
       "ktc_rank": 365,
       "ktc_id": "1579",
       "sleeper_id": "12048"
@@ -4023,92 +4023,82 @@
       "sleeper_id": "9230"
     },
     {
-      "name": "Noah Fant",
-      "team": "NOS",
-      "pos": "TE",
-      "age": 29.1,
-      "value": 1163,
-      "ktc_rank": 367,
-      "ktc_id": "243",
-      "sleeper_id": "5857"
-    },
-    {
       "name": "Justin Joly",
       "team": "MIA",
       "pos": "TE",
       "age": 22.4,
-      "value": 1155,
-      "ktc_rank": 368,
+      "value": 1164,
+      "ktc_rank": 367,
       "ktc_id": "2010",
       "sleeper_id": "13400"
+    },
+    {
+      "name": "Noah Fant",
+      "team": "NOS",
+      "pos": "TE",
+      "age": 29.1,
+      "value": 1157,
+      "ktc_rank": 368,
+      "ktc_id": "243",
+      "sleeper_id": "5857"
     },
     {
       "name": "KeAndre Lambert-Smith",
       "team": "LAC",
       "pos": "WR",
       "age": 25.2,
-      "value": 1151,
+      "value": 1154,
       "ktc_rank": 369,
       "ktc_id": "1818",
       "sleeper_id": "12670"
-    },
-    {
-      "name": "Malachi Corley",
-      "team": "CLE",
-      "pos": "WR",
-      "age": 24.7,
-      "value": 1138,
-      "ktc_rank": 370,
-      "ktc_id": "1607",
-      "sleeper_id": "11617"
     },
     {
       "name": "Jaydon Blue",
       "team": "PHI",
       "pos": "RB",
       "age": 22.9,
-      "value": 1138,
-      "ktc_rank": 371,
+      "value": 1144,
+      "ktc_rank": 370,
       "ktc_id": "1769",
       "sleeper_id": "12457"
     },
     {
-      "name": "Erick All",
-      "team": "CIN",
-      "pos": "TE",
-      "age": 26.2,
-      "value": 1126,
-      "ktc_rank": 372,
-      "ktc_id": "1616",
-      "sleeper_id": "11592"
+      "name": "Malachi Corley",
+      "team": "CLE",
+      "pos": "WR",
+      "age": 24.7,
+      "value": 1135,
+      "ktc_rank": 371,
+      "ktc_id": "1607",
+      "sleeper_id": "11617"
     },
     {
       "name": "Kameron Johnson",
       "team": "TBB",
       "pos": "WR",
       "age": 24.8,
-      "value": 1125,
-      "ktc_rank": 373,
+      "value": 1128,
+      "ktc_rank": 372,
       "ktc_id": "1701",
       "sleeper_id": "11994"
     },
     {
-      "name": "Jauan Jennings",
-      "team": null,
-      "pos": "WR",
-      "age": 29.4,
-      "value": 1123,
-      "ktc_rank": 374,
-      "ktc_id": "576",
-      "sleeper_id": "7049"
+      "name": "Erick All",
+      "team": "CIN",
+      "pos": "TE",
+      "age": 26.2,
+      "value": 1127,
+      "ktc_rank": 373,
+      "ktc_id": "1616",
+      "sleeper_id": "11592"
     },
     {
       "name": "Tahj Brooks",
       "team": "CIN",
       "pos": "RB",
       "age": 24.6,
-      "value": 1121,
-      "ktc_rank": 375,
+      "value": 1127,
+      "ktc_rank": 374,
       "ktc_id": "1758",
       "sleeper_id": "12543"
     },
@@ -4118,9 +4108,19 @@
       "pos": "WR",
       "age": 27.8,
       "value": 1120,
-      "ktc_rank": 376,
+      "ktc_rank": 375,
       "ktc_id": "1247",
       "sleeper_id": "8117"
+    },
+    {
+      "name": "Jauan Jennings",
+      "team": null,
+      "pos": "WR",
+      "age": 29.4,
+      "value": 1114,
+      "ktc_rank": 376,
+      "ktc_id": "576",
+      "sleeper_id": "7049"
     },
     {
       "name": "Austin Ekeler",
@@ -4143,54 +4143,44 @@
       "sleeper_id": "13434"
     },
     {
-      "name": "Dyami Brown",
-      "team": "WAS",
-      "pos": "WR",
-      "age": 27.1,
-      "value": 1089,
+      "name": "Jaleel McLaughlin",
+      "team": "LAC",
+      "pos": "RB",
+      "age": 26.2,
+      "value": 1084,
       "ktc_rank": 379,
-      "ktc_id": "1069",
-      "sleeper_id": "7587"
+      "ktc_id": "1486",
+      "sleeper_id": "11439"
     },
     {
       "name": "Kendrick Bourne",
       "team": "ARI",
       "pos": "WR",
       "age": 31.4,
-      "value": 1082,
+      "value": 1080,
       "ktc_rank": 380,
       "ktc_id": "153",
       "sleeper_id": "4454"
     },
     {
-      "name": "Jaleel McLaughlin",
-      "team": "LAC",
-      "pos": "RB",
-      "age": 26.2,
-      "value": 1074,
+      "name": "Dyami Brown",
+      "team": "WAS",
+      "pos": "WR",
+      "age": 27.1,
+      "value": 1080,
       "ktc_rank": 381,
-      "ktc_id": "1486",
-      "sleeper_id": "11439"
+      "ktc_id": "1069",
+      "sleeper_id": "7587"
     },
     {
       "name": "Jarquez Hunter",
       "team": "NOS",
       "pos": "RB",
       "age": 24,
-      "value": 1070,
+      "value": 1073,
       "ktc_rank": 382,
       "ktc_id": "1764",
       "sleeper_id": "11569"
-    },
-    {
-      "name": "Gardner Minshew",
-      "team": "ARI",
-      "pos": "QB",
-      "age": 30.6,
-      "value": 1065,
-      "ktc_rank": 383,
-      "ktc_id": "47",
-      "sleeper_id": "6011"
     },
     {
       "name": "KaVontae Turpin",
@@ -4198,29 +4188,9 @@
       "pos": "WR",
       "age": 30.4,
       "value": 1065,
-      "ktc_rank": 384,
+      "ktc_rank": 383,
       "ktc_id": "1336",
       "sleeper_id": "8917"
-    },
-    {
-      "name": "Emari Demercado",
-      "team": "HOU",
-      "pos": "RB",
-      "age": 27.9,
-      "value": 1063,
-      "ktc_rank": 385,
-      "ktc_id": "1481",
-      "sleeper_id": "11199"
-    },
-    {
-      "name": "Christian Kirk",
-      "team": "SFO",
-      "pos": "WR",
-      "age": 30.1,
-      "value": 1061,
-      "ktc_rank": 386,
-      "ktc_id": "221",
-      "sleeper_id": "4950"
     },
     {
       "name": "Cade Stover",
@@ -4228,7 +4198,7 @@
       "pos": "TE",
       "age": 26.5,
       "value": 1060,
-      "ktc_rank": 387,
+      "ktc_rank": 384,
       "ktc_id": "1613",
       "sleeper_id": "11599"
     },
@@ -4237,30 +4207,50 @@
       "team": "NOS",
       "pos": "WR",
       "age": 26.6,
-      "value": 1053,
-      "ktc_rank": 388,
+      "value": 1059,
+      "ktc_rank": 385,
       "ktc_id": "1444",
       "sleeper_id": "10444"
+    },
+    {
+      "name": "Gardner Minshew",
+      "team": "ARI",
+      "pos": "QB",
+      "age": 30.6,
+      "value": 1056,
+      "ktc_rank": 386,
+      "ktc_id": "47",
+      "sleeper_id": "6011"
+    },
+    {
+      "name": "Christian Kirk",
+      "team": "SFO",
+      "pos": "WR",
+      "age": 30.1,
+      "value": 1055,
+      "ktc_rank": 387,
+      "ktc_id": "221",
+      "sleeper_id": "4950"
     },
     {
       "name": "Rasheen Ali",
       "team": "BAL",
       "pos": "RB",
       "age": 25.8,
-      "value": 1046,
-      "ktc_rank": 389,
+      "value": 1055,
+      "ktc_rank": 388,
       "ktc_id": "1631",
       "sleeper_id": "11570"
     },
     {
-      "name": "Malik Davis",
-      "team": "DAL",
+      "name": "Emari Demercado",
+      "team": "HOU",
       "pos": "RB",
-      "age": 28,
-      "value": 1038,
-      "ktc_rank": 390,
-      "ktc_id": "1197",
-      "sleeper_id": "8800"
+      "age": 27.9,
+      "value": 1054,
+      "ktc_rank": 389,
+      "ktc_id": "1481",
+      "sleeper_id": "11199"
     },
     {
       "name": "Jalin Hyatt",
@@ -4268,16 +4258,26 @@
       "pos": "WR",
       "age": 25.2,
       "value": 1037,
-      "ktc_rank": 391,
+      "ktc_rank": 390,
       "ktc_id": "1399",
       "sleeper_id": "9497"
+    },
+    {
+      "name": "Malik Davis",
+      "team": "DAL",
+      "pos": "RB",
+      "age": 28,
+      "value": 1035,
+      "ktc_rank": 391,
+      "ktc_id": "1197",
+      "sleeper_id": "8800"
     },
     {
       "name": "Elijah Moore",
       "team": "PHI",
       "pos": "WR",
       "age": 26.7,
-      "value": 1018,
+      "value": 1021,
       "ktc_rank": 392,
       "ktc_id": "1012",
       "sleeper_id": "7596"
@@ -4287,7 +4287,7 @@
       "team": "PHI",
       "pos": "RB",
       "age": 28.6,
-      "value": 1002,
+      "value": 1008,
       "ktc_rank": 393,
       "ktc_id": "1013",
       "sleeper_id": "7561"
@@ -4297,7 +4297,7 @@
       "team": "TEN",
       "pos": "TE",
       "age": 26.2,
-      "value": 1002,
+      "value": 1005,
       "ktc_rank": 394,
       "ktc_id": "1322",
       "sleeper_id": "8225"
@@ -4323,14 +4323,24 @@
       "sleeper_id": "11651"
     },
     {
-      "name": "Skyy Moore",
-      "team": "GBP",
+      "name": "Jonathan Mingo",
+      "team": "DAL",
       "pos": "WR",
-      "age": 26.3,
+      "age": 25.6,
       "value": 979,
       "ktc_rank": 397,
-      "ktc_id": "1283",
-      "sleeper_id": "8168"
+      "ktc_id": "1450",
+      "sleeper_id": "10225"
+    },
+    {
+      "name": "Dillon Gabriel",
+      "team": "CLE",
+      "pos": "QB",
+      "age": 26,
+      "value": 978,
+      "ktc_rank": 398,
+      "ktc_id": "1737",
+      "sleeper_id": "12486"
     },
     {
       "name": "J'Mari Taylor",
@@ -4338,66 +4348,56 @@
       "pos": "RB",
       "age": 24.8,
       "value": 975,
-      "ktc_rank": 398,
+      "ktc_rank": 399,
       "ktc_id": "1949",
       "sleeper_id": "13348"
     },
     {
-      "name": "Jonathan Mingo",
-      "team": "DAL",
+      "name": "Skyy Moore",
+      "team": "GBP",
       "pos": "WR",
-      "age": 25.6,
-      "value": 973,
-      "ktc_rank": 399,
-      "ktc_id": "1450",
-      "sleeper_id": "10225"
+      "age": 26.3,
+      "value": 970,
+      "ktc_rank": 400,
+      "ktc_id": "1283",
+      "sleeper_id": "8168"
     },
     {
       "name": "Jimmy Horn",
       "team": "CLE",
       "pos": "WR",
       "age": 24.2,
-      "value": 972,
-      "ktc_rank": 400,
+      "value": 966,
+      "ktc_rank": 401,
       "ktc_id": "1824",
       "sleeper_id": "12523"
-    },
-    {
-      "name": "Dillon Gabriel",
-      "team": "CLE",
-      "pos": "QB",
-      "age": 26,
-      "value": 963,
-      "ktc_rank": 401,
-      "ktc_id": "1737",
-      "sleeper_id": "12486"
-    },
-    {
-      "name": "Trey Palmer",
-      "team": "NOS",
-      "pos": "WR",
-      "age": 25.7,
-      "value": 957,
-      "ktc_rank": 402,
-      "ktc_id": "1452",
-      "sleeper_id": "9492"
     },
     {
       "name": "Demarcus Robinson",
       "team": "SFO",
       "pos": "WR",
       "age": 32.2,
-      "value": 956,
-      "ktc_rank": 403,
+      "value": 965,
+      "ktc_rank": 402,
       "ktc_id": "52",
       "sleeper_id": "3286"
+    },
+    {
+      "name": "Trey Palmer",
+      "team": "NOS",
+      "pos": "WR",
+      "age": 25.7,
+      "value": 951,
+      "ktc_rank": 403,
+      "ktc_id": "1452",
+      "sleeper_id": "9492"
     },
     {
       "name": "Tua Tagovailoa",
       "team": null,
       "pos": "QB",
       "age": 28.8,
-      "value": 954,
+      "value": 946,
       "ktc_rank": 404,
       "ktc_id": "600",
       "sleeper_id": "6768"
@@ -4407,7 +4407,7 @@
       "team": "NYG",
       "pos": "WR",
       "age": 27.7,
-      "value": 948,
+      "value": 939,
       "ktc_rank": 405,
       "ktc_id": "1262",
       "sleeper_id": "8125"
@@ -4417,7 +4417,7 @@
       "team": "ATL",
       "pos": "QB",
       "age": 22.5,
-      "value": 932,
+      "value": 938,
       "ktc_rank": 406,
       "ktc_id": "2065"
     },
@@ -4426,7 +4426,7 @@
       "team": "CHI",
       "pos": "RB",
       "age": 26.8,
-      "value": 922,
+      "value": 925,
       "ktc_rank": 407,
       "ktc_id": "1207",
       "sleeper_id": "8129"
@@ -4446,7 +4446,7 @@
       "team": "ATL",
       "pos": "WR",
       "age": 29.4,
-      "value": 908,
+      "value": 902,
       "ktc_rank": 409,
       "ktc_id": "609",
       "sleeper_id": "6271"
@@ -4456,7 +4456,7 @@
       "team": "SFO",
       "pos": "WR",
       "age": 24.8,
-      "value": 897,
+      "value": 894,
       "ktc_rank": 410,
       "ktc_id": "1608",
       "sleeper_id": "11645"
@@ -4466,48 +4466,58 @@
       "team": "GBP",
       "pos": "WR",
       "age": 27.6,
-      "value": 882,
+      "value": 888,
       "ktc_rank": 411,
       "ktc_id": "1244",
       "sleeper_id": "8204"
-    },
-    {
-      "name": "Luke Schoonmaker",
-      "team": "DAL",
-      "pos": "TE",
-      "age": 28.2,
-      "value": 874,
-      "ktc_rank": 412,
-      "ktc_id": "1382",
-      "sleeper_id": "10871"
     },
     {
       "name": "Josh Williams",
       "team": "TBB",
       "pos": "RB",
       "age": 25.5,
-      "value": 870,
-      "ktc_rank": 413,
+      "value": 876,
+      "ktc_rank": 412,
       "ktc_id": "1905",
       "sleeper_id": "12787"
+    },
+    {
+      "name": "Luke Schoonmaker",
+      "team": "DAL",
+      "pos": "TE",
+      "age": 28.2,
+      "value": 872,
+      "ktc_rank": 413,
+      "ktc_id": "1382",
+      "sleeper_id": "10871"
     },
     {
       "name": "Khalil Herbert",
       "team": "ATL",
       "pos": "RB",
       "age": 28.6,
-      "value": 869,
+      "value": 866,
       "ktc_rank": 414,
       "ktc_id": "994",
       "sleeper_id": "7608"
+    },
+    {
+      "name": "CJ Donaldson",
+      "team": "NOS",
+      "pos": "RB",
+      "age": 22.4,
+      "value": 853,
+      "ktc_rank": 415,
+      "ktc_id": "1954",
+      "sleeper_id": "13277"
     },
     {
       "name": "David Bell",
       "team": "CLE",
       "pos": "WR",
       "age": 26,
-      "value": 852,
-      "ktc_rank": 415,
+      "value": 850,
+      "ktc_rank": 416,
       "ktc_id": "1275",
       "sleeper_id": "8118"
     },
@@ -4516,20 +4526,20 @@
       "team": "DAL",
       "pos": "TE",
       "age": 24.5,
-      "value": 849,
-      "ktc_rank": 416,
+      "value": 846,
+      "ktc_rank": 417,
       "ktc_id": "2008",
       "sleeper_id": "13401"
     },
     {
-      "name": "CJ Donaldson",
-      "team": "NOS",
-      "pos": "RB",
-      "age": 22.4,
-      "value": 847,
-      "ktc_rank": 417,
-      "ktc_id": "1954",
-      "sleeper_id": "13277"
+      "name": "Greg Dortch",
+      "team": "BUF",
+      "pos": "WR",
+      "age": 28.6,
+      "value": 827,
+      "ktc_rank": 418,
+      "ktc_id": "10",
+      "sleeper_id": "5970"
     },
     {
       "name": "Dylan Laube",
@@ -4537,39 +4547,29 @@
       "pos": "RB",
       "age": 27,
       "value": 825,
-      "ktc_rank": 418,
+      "ktc_rank": 419,
       "ktc_id": "1584",
       "sleeper_id": "11574"
-    },
-    {
-      "name": "Greg Dortch",
-      "team": "BUF",
-      "pos": "WR",
-      "age": 28.6,
-      "value": 822,
-      "ktc_rank": 419,
-      "ktc_id": "10",
-      "sleeper_id": "5970"
-    },
-    {
-      "name": "Aaron Rodgers",
-      "team": null,
-      "pos": "QB",
-      "age": 43,
-      "value": 814,
-      "ktc_rank": 420,
-      "ktc_id": "235",
-      "sleeper_id": "96"
     },
     {
       "name": "Israel Abanikanda",
       "team": "DAL",
       "pos": "RB",
       "age": 24.2,
-      "value": 804,
-      "ktc_rank": 421,
+      "value": 807,
+      "ktc_rank": 420,
       "ktc_id": "1383",
       "sleeper_id": "9227"
+    },
+    {
+      "name": "Aaron Rodgers",
+      "team": null,
+      "pos": "QB",
+      "age": 43,
+      "value": 798,
+      "ktc_rank": 421,
+      "ktc_id": "235",
+      "sleeper_id": "96"
     },
     {
       "name": "Jacob Saylors",
@@ -4596,50 +4596,50 @@
       "team": "ATL",
       "pos": "RB",
       "age": 22.6,
-      "value": 737,
+      "value": 743,
       "ktc_rank": 424,
       "ktc_id": "1948",
       "sleeper_id": "13403"
-    },
-    {
-      "name": "Cody White",
-      "team": "MIN",
-      "pos": "WR",
-      "age": 28,
-      "value": 712,
-      "ktc_rank": 425,
-      "ktc_id": "1157",
-      "sleeper_id": "7039"
     },
     {
       "name": "Kalel Mullings",
       "team": "TEN",
       "pos": "RB",
       "age": 24.2,
-      "value": 712,
-      "ktc_rank": 426,
+      "value": 718,
+      "ktc_rank": 425,
       "ktc_id": "1750",
       "sleeper_id": "12516"
     },
     {
-      "name": "James Conner",
-      "team": "ARI",
-      "pos": "RB",
-      "age": 31.6,
-      "value": 699,
-      "ktc_rank": 427,
-      "ktc_id": "268",
-      "sleeper_id": "4137"
+      "name": "Cody White",
+      "team": "MIN",
+      "pos": "WR",
+      "age": 28,
+      "value": 706,
+      "ktc_rank": 426,
+      "ktc_id": "1157",
+      "sleeper_id": "7039"
     },
     {
       "name": "Xavier Gipson",
       "team": "NYG",
       "pos": "WR",
       "age": 25.8,
-      "value": 696,
-      "ktc_rank": 428,
+      "value": 699,
+      "ktc_rank": 427,
       "ktc_id": "1504",
       "sleeper_id": "11306"
+    },
+    {
+      "name": "James Conner",
+      "team": "ARI",
+      "pos": "RB",
+      "age": 31.6,
+      "value": 692,
+      "ktc_rank": 428,
+      "ktc_id": "268",
+      "sleeper_id": "4137"
     },
     {
       "name": "Davis Mills",
@@ -4666,7 +4666,7 @@
       "team": "DET",
       "pos": "TE",
       "age": 28,
-      "value": 678,
+      "value": 675,
       "ktc_rank": 431,
       "ktc_id": "1162",
       "sleeper_id": "7891"
@@ -4676,7 +4676,7 @@
       "team": "PHI",
       "pos": "QB",
       "age": 24.1,
-      "value": 674,
+      "value": 671,
       "ktc_rank": 432,
       "ktc_id": "2027",
       "sleeper_id": "13335"
@@ -4686,7 +4686,7 @@
       "team": null,
       "pos": "WR",
       "age": 32.8,
-      "value": 669,
+      "value": 663,
       "ktc_rank": 433,
       "ktc_id": "286",
       "sleeper_id": "3321"
@@ -4696,7 +4696,7 @@
       "team": "LAR",
       "pos": "QB",
       "age": 29.1,
-      "value": 650,
+      "value": 656,
       "ktc_rank": 434,
       "ktc_id": "1406",
       "sleeper_id": "10857"
@@ -4706,7 +4706,7 @@
       "team": "GBP",
       "pos": "TE",
       "age": 31.3,
-      "value": 632,
+      "value": 635,
       "ktc_rank": 435,
       "ktc_id": "84",
       "sleeper_id": "4144"
@@ -4726,50 +4726,50 @@
       "team": "HOU",
       "pos": "TE",
       "age": 29.6,
-      "value": 598,
+      "value": 604,
       "ktc_rank": 437,
       "ktc_id": "179",
       "sleeper_id": "5985"
-    },
-    {
-      "name": "Frank Gore Jr.",
-      "team": "BUF",
-      "pos": "RB",
-      "age": 24.8,
-      "value": 563,
-      "ktc_rank": 438,
-      "ktc_id": "1570",
-      "sleeper_id": "232"
     },
     {
       "name": "Michael Carter",
       "team": "TEN",
       "pos": "RB",
       "age": 27.6,
-      "value": 557,
-      "ktc_rank": 439,
+      "value": 569,
+      "ktc_rank": 438,
       "ktc_id": "1035",
       "sleeper_id": "7607"
     },
     {
-      "name": "Brevin Jordan",
-      "team": "HOU",
-      "pos": "TE",
-      "age": 26.4,
-      "value": 509,
-      "ktc_rank": 440,
-      "ktc_id": "1052",
-      "sleeper_id": "7568"
+      "name": "Frank Gore Jr.",
+      "team": "BUF",
+      "pos": "RB",
+      "age": 24.8,
+      "value": 560,
+      "ktc_rank": 439,
+      "ktc_id": "1570",
+      "sleeper_id": "232"
     },
     {
       "name": "Kendall Milton",
       "team": "CIN",
       "pos": "RB",
       "age": 24.8,
-      "value": 504,
-      "ktc_rank": 441,
+      "value": 507,
+      "ktc_rank": 440,
       "ktc_id": "1577",
       "sleeper_id": "11649"
+    },
+    {
+      "name": "Brevin Jordan",
+      "team": "HOU",
+      "pos": "TE",
+      "age": 26.4,
+      "value": 506,
+      "ktc_rank": 441,
+      "ktc_id": "1052",
+      "sleeper_id": "7568"
     },
     {
       "name": "Gabriel Davis",
@@ -4786,7 +4786,7 @@
       "team": "HOU",
       "pos": "RB",
       "age": 27.3,
-      "value": 491,
+      "value": 494,
       "ktc_rank": 443,
       "ktc_id": "1641",
       "sleeper_id": "11588"
@@ -4796,60 +4796,60 @@
       "team": "LVR",
       "pos": "QB",
       "age": 28.3,
-      "value": 482,
+      "value": 479,
       "ktc_rank": 444,
       "ktc_id": "1412",
       "sleeper_id": "10866"
-    },
-    {
-      "name": "Arian Smith",
-      "team": "NYJ",
-      "pos": "WR",
-      "age": 25.2,
-      "value": 474,
-      "ktc_rank": 445,
-      "ktc_id": "1815",
-      "sleeper_id": "12539"
     },
     {
       "name": "Phil Mafah",
       "team": "NYG",
       "pos": "RB",
       "age": 24.1,
-      "value": 463,
-      "ktc_rank": 446,
+      "value": 472,
+      "ktc_rank": 445,
       "ktc_id": "1763",
       "sleeper_id": "12738"
     },
     {
-      "name": "Tylan Wallace",
-      "team": "CLE",
+      "name": "Arian Smith",
+      "team": "NYJ",
       "pos": "WR",
-      "age": 27.6,
-      "value": 451,
+      "age": 25.2,
+      "value": 471,
+      "ktc_rank": 446,
+      "ktc_id": "1815",
+      "sleeper_id": "12539"
+    },
+    {
+      "name": "Tim Patrick",
+      "team": "NYJ",
+      "pos": "WR",
+      "age": 33.1,
+      "value": 452,
       "ktc_rank": 447,
-      "ktc_id": "1008",
-      "sleeper_id": "7595"
+      "ktc_id": "206",
+      "sleeper_id": "4351"
     },
     {
-      "name": "Zach Wilson",
-      "team": "NOS",
-      "pos": "QB",
-      "age": 27.4,
-      "value": 451,
+      "name": "Jamari Thrash",
+      "team": "TEN",
+      "pos": "WR",
+      "age": 26,
+      "value": 452,
       "ktc_rank": 448,
-      "ktc_id": "1016",
-      "sleeper_id": "7538"
+      "ktc_id": "1595",
+      "sleeper_id": "11633"
     },
     {
-      "name": "Thomas Fidone",
-      "team": "NYG",
-      "pos": "TE",
-      "age": 24.2,
+      "name": "Johnny Wilson",
+      "team": "PHI",
+      "pos": "WR",
+      "age": 25.7,
       "value": 448,
       "ktc_rank": 449,
-      "ktc_id": "1827",
-      "sleeper_id": "12715"
+      "ktc_id": "1596",
+      "sleeper_id": "11636"
     },
     {
       "name": "Adam Trautman",
@@ -4862,44 +4862,34 @@
       "sleeper_id": "6869"
     },
     {
-      "name": "Tim Patrick",
-      "team": "NYJ",
-      "pos": "WR",
-      "age": 33.1,
-      "value": 446,
-      "ktc_rank": 451,
-      "ktc_id": "206",
-      "sleeper_id": "4351"
-    },
-    {
       "name": "Devin Duvernay",
       "team": "BAL",
       "pos": "WR",
       "age": 29.2,
       "value": 446,
-      "ktc_rank": 452,
+      "ktc_rank": 451,
       "ktc_id": "560",
       "sleeper_id": "6847"
     },
     {
-      "name": "Jamari Thrash",
-      "team": "TEN",
-      "pos": "WR",
-      "age": 26,
+      "name": "Hassan Haskins",
+      "team": "CLE",
+      "pos": "RB",
+      "age": 27,
       "value": 446,
-      "ktc_rank": 453,
-      "ktc_id": "1595",
-      "sleeper_id": "11633"
+      "ktc_rank": 452,
+      "ktc_id": "1191",
+      "sleeper_id": "8123"
     },
     {
-      "name": "Johnny Wilson",
-      "team": "PHI",
-      "pos": "WR",
-      "age": 25.7,
+      "name": "Zach Wilson",
+      "team": "NOS",
+      "pos": "QB",
+      "age": 27.4,
       "value": 445,
-      "ktc_rank": 454,
-      "ktc_id": "1596",
-      "sleeper_id": "11636"
+      "ktc_rank": 453,
+      "ktc_id": "1016",
+      "sleeper_id": "7538"
     },
     {
       "name": "Ashton Dulin",
@@ -4907,9 +4897,19 @@
       "pos": "WR",
       "age": 29.6,
       "value": 444,
-      "ktc_rank": 455,
+      "ktc_rank": 454,
       "ktc_id": "427",
       "sleeper_id": "6427"
+    },
+    {
+      "name": "Trayveon Williams",
+      "team": null,
+      "pos": "RB",
+      "age": 29.2,
+      "value": 443,
+      "ktc_rank": 455,
+      "ktc_id": "99",
+      "sleeper_id": "6144"
     },
     {
       "name": "Will Levis",
@@ -4922,54 +4922,34 @@
       "sleeper_id": "9999"
     },
     {
-      "name": "Tyler Johnson",
-      "team": "NYJ",
+      "name": "Malik Heath",
+      "team": "WAS",
       "pos": "WR",
-      "age": 28.3,
-      "value": 441,
+      "age": 26.8,
+      "value": 443,
       "ktc_rank": 457,
-      "ktc_id": "572",
-      "sleeper_id": "6960"
+      "ktc_id": "1502",
+      "sleeper_id": "11210"
     },
     {
-      "name": "Mecole Hardman",
-      "team": "IND",
-      "pos": "WR",
-      "age": 28.8,
-      "value": 440,
-      "ktc_rank": 458,
-      "ktc_id": "404",
-      "sleeper_id": "5917"
-    },
-    {
-      "name": "Hassan Haskins",
+      "name": "Tylan Wallace",
       "team": "CLE",
-      "pos": "RB",
-      "age": 27,
-      "value": 440,
-      "ktc_rank": 459,
-      "ktc_id": "1191",
-      "sleeper_id": "8123"
-    },
-    {
-      "name": "Zamir White",
-      "team": "NOS",
-      "pos": "RB",
-      "age": 27.2,
-      "value": 440,
-      "ktc_rank": 460,
-      "ktc_id": "1230",
-      "sleeper_id": "8139"
-    },
-    {
-      "name": "Tyler Scott",
-      "team": "LAR",
       "pos": "WR",
-      "age": 25.2,
-      "value": 440,
-      "ktc_rank": 461,
-      "ktc_id": "1436",
-      "sleeper_id": "9490"
+      "age": 27.6,
+      "value": 442,
+      "ktc_rank": 458,
+      "ktc_id": "1008",
+      "sleeper_id": "7595"
+    },
+    {
+      "name": "Thomas Fidone",
+      "team": "NYG",
+      "pos": "TE",
+      "age": 24.2,
+      "value": 442,
+      "ktc_rank": 459,
+      "ktc_id": "1827",
+      "sleeper_id": "12715"
     },
     {
       "name": "Derius Davis",
@@ -4977,19 +4957,9 @@
       "pos": "WR",
       "age": 26.3,
       "value": 440,
-      "ktc_rank": 462,
+      "ktc_rank": 460,
       "ktc_id": "1473",
       "sleeper_id": "10234"
-    },
-    {
-      "name": "Malik Heath",
-      "team": "WAS",
-      "pos": "WR",
-      "age": 26.8,
-      "value": 440,
-      "ktc_rank": 463,
-      "ktc_id": "1502",
-      "sleeper_id": "11210"
     },
     {
       "name": "Jared Wiley",
@@ -4997,9 +4967,39 @@
       "pos": "TE",
       "age": 26.1,
       "value": 440,
-      "ktc_rank": 464,
+      "ktc_rank": 461,
       "ktc_id": "1619",
       "sleeper_id": "11595"
+    },
+    {
+      "name": "Bub Means",
+      "team": "ARI",
+      "pos": "WR",
+      "age": 25.9,
+      "value": 440,
+      "ktc_rank": 462,
+      "ktc_id": "1634",
+      "sleeper_id": "11748"
+    },
+    {
+      "name": "Tahj Washington",
+      "team": null,
+      "pos": "WR",
+      "age": 25.6,
+      "value": 440,
+      "ktc_rank": 463,
+      "ktc_id": "1644",
+      "sleeper_id": "11821"
+    },
+    {
+      "name": "Damien Martinez",
+      "team": null,
+      "pos": "RB",
+      "age": 22.9,
+      "value": 440,
+      "ktc_rank": 464,
+      "ktc_id": "1754",
+      "sleeper_id": "12462"
     }
   ],
   "unmatched": [

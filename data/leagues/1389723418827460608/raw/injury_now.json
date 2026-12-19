@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-18",
-  "n": 34,
+  "as_of": "2026-12-19",
+  "n": 24,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -23,13 +23,6 @@
       "team": "CAR",
       "pos": "TE"
     },
-    "4035": {
-      "name": "Alvin Kamara",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "NO",
-      "pos": "RB"
-    },
     "4147": {
       "name": "Samaje Perine",
       "injury_status": "Questionable",
@@ -51,13 +44,6 @@
       "team": "MIN",
       "pos": "TE"
     },
-    "5850": {
-      "name": "Josh Jacobs",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "GB",
-      "pos": "RB"
-    },
     "5859": {
       "name": "A.J. Brown",
       "injury_status": "IR",
@@ -72,26 +58,12 @@
       "team": "SF",
       "pos": "WR"
     },
-    "6770": {
-      "name": "Joe Burrow",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CIN",
-      "pos": "QB"
-    },
     "7523": {
       "name": "Trevor Lawrence",
       "injury_status": "Out",
       "status": "Active",
       "team": "JAX",
       "pos": "QB"
-    },
-    "7553": {
-      "name": "Kyle Pitts Sr.",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "ATL",
-      "pos": "TE"
     },
     "7611": {
       "name": "Rhamondre Stevenson",
@@ -109,14 +81,7 @@
     },
     "8205": {
       "name": "Isiah Pacheco",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "DET",
-      "pos": "RB"
-    },
-    "9221": {
-      "name": "Jahmyr Gibbs",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "DET",
       "pos": "RB"
@@ -142,26 +107,12 @@
       "team": "NE",
       "pos": "WR"
     },
-    "9502": {
-      "name": "Tank Dell",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "HOU",
-      "pos": "WR"
-    },
     "9753": {
       "name": "Zach Charbonnet",
       "injury_status": "Questionable",
       "status": "Active",
       "team": "SEA",
       "pos": "RB"
-    },
-    "9997": {
-      "name": "Zay Flowers",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "BAL",
-      "pos": "WR"
     },
     "11564": {
       "name": "Drake Maye",
@@ -172,23 +123,9 @@
     },
     "11584": {
       "name": "Bucky Irving",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "TB",
-      "pos": "RB"
-    },
-    "11604": {
-      "name": "Brock Bowers",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "LV",
-      "pos": "TE"
-    },
-    "12490": {
-      "name": "Bhayshul Tuten",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "JAX",
       "pos": "RB"
     },
     "12495": {
@@ -198,16 +135,9 @@
       "team": "MIA",
       "pos": "RB"
     },
-    "12506": {
-      "name": "Harold Fannin Jr.",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CLE",
-      "pos": "TE"
-    },
     "12512": {
       "name": "Quinshon Judkins",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "CLE",
       "pos": "RB"

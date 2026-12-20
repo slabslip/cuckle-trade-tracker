@@ -26,7 +26,7 @@ for (const need of [
   'closest("[data-td-highs-open]")',
   'getLeagueJson("td-highs.json")',
   "tdHighsOpenKey",
-  "const DATA_DASH_MAX = 33",
+  "const DATA_DASH_MAX = 34",
   'src.splice(after + 1, 0, "td_highs")',
 ]) {
   if (!page.includes(need) && !gen.includes(need)) fail("missing: " + need);
@@ -36,8 +36,8 @@ for (const need of [
   const def = (page.match(/const DATA_DASH_DEFAULT = \[([\s\S]*?)\];/) || [])[1] || "";
   const doorIds = [...doors.matchAll(/"([a-z0-9_]+)"/g)].map((m) => m[1]);
   const defIds = [...def.matchAll(/"([a-z0-9_]+)"/g)].map((m) => m[1]);
-  if (doorIds.length !== 33 || defIds.length !== 33) {
-    fail("DATA_DOORS / DEFAULT must be 33 tiles, got " + doorIds.length + "/" + defIds.length);
+  if (doorIds.length !== 34 || defIds.length !== 34) {
+    fail("DATA_DOORS / DEFAULT must be 34 tiles, got " + doorIds.length + "/" + defIds.length);
   }
   if (doorIds[32] !== "td_highs" || defIds[32] !== "td_highs") {
     fail("TD highs must be door tile 33");
@@ -75,7 +75,7 @@ if (!fs.existsSync(design)) fail("missing " + design);
 console.log(JSON.stringify({
   ok: true,
   lab: "TD highs",
-  doors: 33,
+  doors: 34,
   n_seasons: book.n_seasons,
   n_team_weeks: book.n_team_weeks,
   top: book.games.slice(0, 5).map((g) => ({

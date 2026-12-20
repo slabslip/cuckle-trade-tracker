@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-20",
-  "n": 24,
+  "n": 23,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -78,13 +78,6 @@
       "status": "Active",
       "team": "PHI",
       "pos": "WR"
-    },
-    "8205": {
-      "name": "Isiah Pacheco",
-      "injury_status": "Out",
-      "status": "Active",
-      "team": "DET",
-      "pos": "RB"
     },
     "9484": {
       "name": "Tucker Kraft",

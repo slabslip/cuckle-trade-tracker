@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "n": 24,
   "players": {
     "2133": {
@@ -28,6 +28,13 @@
       "injury_status": "Questionable",
       "status": "Active",
       "team": "CIN",
+      "pos": "RB"
+    },
+    "4866": {
+      "name": "Saquon Barkley",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "PHI",
       "pos": "RB"
     },
     "4881": {
@@ -65,19 +72,12 @@
       "team": "JAX",
       "pos": "QB"
     },
-    "7611": {
-      "name": "Rhamondre Stevenson",
+    "7525": {
+      "name": "DeVonta Smith",
       "injury_status": "Questionable",
       "status": "Active",
-      "team": "NE",
-      "pos": "RB"
-    },
-    "8154": {
-      "name": "Brian Robinson Jr.",
-      "injury_status": "IR",
-      "status": "Inactive",
-      "team": "ATL",
-      "pos": "RB"
+      "team": "PHI",
+      "pos": "WR"
     },
     "8205": {
       "name": "Isiah Pacheco",
@@ -109,7 +109,7 @@
     },
     "9753": {
       "name": "Zach Charbonnet",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "SEA",
       "pos": "RB"

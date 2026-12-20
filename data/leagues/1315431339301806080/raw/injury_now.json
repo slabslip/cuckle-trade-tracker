@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-19",
-  "n": 77,
+  "as_of": "2026-12-20",
+  "n": 80,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -49,6 +49,13 @@
       "injury_status": "Questionable",
       "status": "Active",
       "team": "CIN",
+      "pos": "RB"
+    },
+    "4866": {
+      "name": "Saquon Barkley",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "PHI",
       "pos": "RB"
     },
     "4881": {
@@ -142,18 +149,18 @@
       "team": "JAX",
       "pos": "QB"
     },
+    "7525": {
+      "name": "DeVonta Smith",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "PHI",
+      "pos": "WR"
+    },
     "7567": {
       "name": "Kenny Gainwell",
       "injury_status": "IR",
       "status": "Inactive",
       "team": "TB",
-      "pos": "RB"
-    },
-    "7611": {
-      "name": "Rhamondre Stevenson",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "NE",
       "pos": "RB"
     },
     "8110": {
@@ -184,17 +191,10 @@
       "team": "IND",
       "pos": "WR"
     },
-    "8154": {
-      "name": "Brian Robinson Jr.",
-      "injury_status": "IR",
-      "status": "Inactive",
-      "team": "ATL",
-      "pos": "RB"
-    },
     "8161": {
       "name": "Malik Willis",
-      "injury_status": "IR",
-      "status": "Inactive",
+      "injury_status": "Questionable",
+      "status": "Active",
       "team": "MIA",
       "pos": "QB"
     },
@@ -270,7 +270,7 @@
     },
     "9753": {
       "name": "Zach Charbonnet",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "SEA",
       "pos": "RB"
@@ -296,6 +296,13 @@
       "team": "NE",
       "pos": "QB"
     },
+    "11557": {
+      "name": "Joe Milton",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "PHI",
+      "pos": "QB"
+    },
     "11559": {
       "name": "Michael Penix Jr.",
       "injury_status": "IR",
@@ -309,6 +316,13 @@
       "status": "Active",
       "team": "NE",
       "pos": "QB"
+    },
+    "11577": {
+      "name": "Will Shipley",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "PHI",
+      "pos": "RB"
     },
     "11584": {
       "name": "Bucky Irving",
@@ -525,6 +539,13 @@
       "injury_status": "IR",
       "status": "Inactive",
       "team": "LAC",
+      "pos": "WR"
+    },
+    "13402": {
+      "name": "Skyler Bell",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "BUF",
       "pos": "WR"
     },
     "13417": {

@@ -19674,7 +19674,7 @@
     "to_roster_id": 1,
     "kind": "player",
     "asset_key": "player:8116",
-    "label": "Pierre Strong Jr."
+    "label": "Pierre Strong"
   },
   {
     "transaction_id": "1010219202843664384",
@@ -19683,7 +19683,7 @@
     "from_roster_id": 4,
     "kind": "player",
     "asset_key": "player:8116",
-    "label": "Pierre Strong Jr."
+    "label": "Pierre Strong"
   },
   {
     "transaction_id": "1010219202843664384",

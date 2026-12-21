@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-21",
-  "n": 96,
+  "n": 98,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -64,6 +64,13 @@
       "status": "Inactive",
       "team": "SF",
       "pos": "WR"
+    },
+    "4972": {
+      "name": "Mason Rudolph",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "PIT",
+      "pos": "QB"
     },
     "5022": {
       "name": "Dallas Goedert",
@@ -154,6 +161,13 @@
       "injury_status": "Questionable",
       "status": "Active",
       "team": "PHI",
+      "pos": "WR"
+    },
+    "7547": {
+      "name": "Amon-Ra St. Brown",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "DET",
       "pos": "WR"
     },
     "7567": {

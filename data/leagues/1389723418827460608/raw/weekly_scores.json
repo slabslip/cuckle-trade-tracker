@@ -1,10 +1,10 @@
 {
   "v": 3,
   "as_of": "2026-12-22",
-  "n": 1392,
+  "n": 1404,
   "n_regular": 1164,
-  "n_playoff": 228,
-  "n_playoff_hunt": 70,
+  "n_playoff": 240,
+  "n_playoff_hunt": 74,
   "seasons": [
     {
       "season": "2026",
@@ -17374,6 +17374,138 @@
       "points": 94.08,
       "phase": "regular",
       "hunt": true,
+      "playoff_week_start": 15
+    },
+    {
+      "season": "2026",
+      "league_id": "1389723418827460608",
+      "week": 15,
+      "roster_id": 9,
+      "user_id": "1131056110791880704",
+      "points": 75.58,
+      "phase": "playoff",
+      "hunt": false,
+      "playoff_week_start": 15
+    },
+    {
+      "season": "2026",
+      "league_id": "1389723418827460608",
+      "week": 15,
+      "roster_id": 7,
+      "user_id": "1132146625205567488",
+      "points": 130.38,
+      "phase": "playoff",
+      "hunt": true,
+      "playoff_week_start": 15
+    },
+    {
+      "season": "2026",
+      "league_id": "1389723418827460608",
+      "week": 15,
+      "roster_id": 4,
+      "user_id": "1132149096636141568",
+      "points": 119.74,
+      "phase": "playoff",
+      "hunt": true,
+      "playoff_week_start": 15
+    },
+    {
+      "season": "2026",
+      "league_id": "1389723418827460608",
+      "week": 15,
+      "roster_id": 1,
+      "user_id": "1132151320410140672",
+      "points": 87.4,
+      "phase": "playoff",
+      "hunt": false,
+      "playoff_week_start": 15
+    },
+    {
+      "season": "2026",
+      "league_id": "1389723418827460608",
+      "week": 15,
+      "roster_id": 5,
+      "user_id": "1132151393051095040",
+      "points": 127.6,
+      "phase": "playoff",
+      "hunt": true,
+      "playoff_week_start": 15
+    },
+    {
+      "season": "2026",
+      "league_id": "1389723418827460608",
+      "week": 15,
+      "roster_id": 8,
+      "user_id": "1132355027018035200",
+      "points": 84.6,
+      "phase": "playoff",
+      "hunt": true,
+      "playoff_week_start": 15
+    },
+    {
+      "season": "2026",
+      "league_id": "1389723418827460608",
+      "week": 15,
+      "roster_id": 12,
+      "user_id": "1132552110328983552",
+      "points": 106.04,
+      "phase": "playoff",
+      "hunt": false,
+      "playoff_week_start": 15
+    },
+    {
+      "season": "2026",
+      "league_id": "1389723418827460608",
+      "week": 15,
+      "roster_id": 11,
+      "user_id": "1338979666412716032",
+      "points": 117.96,
+      "phase": "playoff",
+      "hunt": false,
+      "playoff_week_start": 15
+    },
+    {
+      "season": "2026",
+      "league_id": "1389723418827460608",
+      "week": 15,
+      "roster_id": 2,
+      "user_id": "458342725222133760",
+      "points": 99.5,
+      "phase": "playoff",
+      "hunt": false,
+      "playoff_week_start": 15
+    },
+    {
+      "season": "2026",
+      "league_id": "1389723418827460608",
+      "week": 15,
+      "roster_id": 6,
+      "user_id": "719995760556478464",
+      "points": 110.74,
+      "phase": "playoff",
+      "hunt": false,
+      "playoff_week_start": 15
+    },
+    {
+      "season": "2026",
+      "league_id": "1389723418827460608",
+      "week": 15,
+      "roster_id": 3,
+      "user_id": "740721014035660800",
+      "points": 63.14,
+      "phase": "playoff",
+      "hunt": false,
+      "playoff_week_start": 15
+    },
+    {
+      "season": "2026",
+      "league_id": "1389723418827460608",
+      "week": 15,
+      "roster_id": 10,
+      "user_id": "741001884449525760",
+      "points": 87.18,
+      "phase": "playoff",
+      "hunt": false,
       "playoff_week_start": 15
     }
   ]

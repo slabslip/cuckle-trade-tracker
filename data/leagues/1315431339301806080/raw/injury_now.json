@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-21",
-  "n": 98,
+  "as_of": "2026-12-22",
+  "n": 101,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -67,7 +67,7 @@
     },
     "4972": {
       "name": "Mason Rudolph",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "PIT",
       "pos": "QB"
@@ -205,6 +205,13 @@
       "team": "TEN",
       "pos": "WR"
     },
+    "8135": {
+      "name": "Treylon Burks",
+      "injury_status": "Doubtful",
+      "status": "Active",
+      "team": "WAS",
+      "pos": "WR"
+    },
     "8142": {
       "name": "Alec Pierce",
       "injury_status": "IR",
@@ -268,11 +275,11 @@
       "team": "LAR",
       "pos": "WR"
     },
-    "9501": {
-      "name": "DeMario Douglas",
+    "9502": {
+      "name": "Tank Dell",
       "injury_status": "Questionable",
       "status": "Active",
-      "team": "NE",
+      "team": "HOU",
       "pos": "WR"
     },
     "9504": {
@@ -303,6 +310,13 @@
       "team": "SEA",
       "pos": "RB"
     },
+    "10218": {
+      "name": "Xavier Hutchinson",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "HOU",
+      "pos": "WR"
+    },
     "10222": {
       "name": "Jayden Reed",
       "injury_status": "IR",
@@ -316,13 +330,6 @@
       "status": "Inactive",
       "team": "ARI",
       "pos": "WR"
-    },
-    "11292": {
-      "name": "Tommy DeVito",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "NE",
-      "pos": "QB"
     },
     "11557": {
       "name": "Joe Milton",
@@ -632,6 +639,13 @@
       "team": "MIN",
       "pos": "RB"
     },
+    "13349": {
+      "name": "Eli Stowers",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "PHI",
+      "pos": "TE"
+    },
     "13353": {
       "name": "Chris Brazzell II",
       "injury_status": "IR",
@@ -652,6 +666,13 @@
       "status": "Active",
       "team": "BUF",
       "pos": "WR"
+    },
+    "13404": {
+      "name": "Garrett Nussmeier",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "KC",
+      "pos": "QB"
     },
     "13417": {
       "name": "De'Zhaun Stribling",

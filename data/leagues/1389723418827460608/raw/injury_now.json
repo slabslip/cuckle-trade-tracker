@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-21",
-  "n": 29,
+  "as_of": "2026-12-22",
+  "n": 30,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -114,11 +114,11 @@
       "team": "LAR",
       "pos": "WR"
     },
-    "9501": {
-      "name": "DeMario Douglas",
+    "9502": {
+      "name": "Tank Dell",
       "injury_status": "Questionable",
       "status": "Active",
-      "team": "NE",
+      "team": "HOU",
       "pos": "WR"
     },
     "9509": {
@@ -204,6 +204,13 @@
       "status": "Inactive",
       "team": "ARI",
       "pos": "RB"
+    },
+    "13968": {
+      "name": "Drew Stevens",
+      "injury_status": "IR",
+      "status": "Inactive",
+      "team": "WAS",
+      "pos": "K"
     }
   }
 }

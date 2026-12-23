@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-22",
-  "n": 101,
+  "as_of": "2026-12-23",
+  "n": 111,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -14,6 +14,13 @@
       "injury_status": "Out",
       "status": "Active",
       "team": "SF",
+      "pos": "WR"
+    },
+    "2449": {
+      "name": "Stefon Diggs",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "WAS",
       "pos": "WR"
     },
     "2505": {
@@ -42,6 +49,20 @@
       "injury_status": "IR",
       "status": "Inactive",
       "team": "ARI",
+      "pos": "RB"
+    },
+    "4147": {
+      "name": "Samaje Perine",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "CIN",
+      "pos": "RB"
+    },
+    "4199": {
+      "name": "Aaron Jones Sr.",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "MIN",
       "pos": "RB"
     },
     "4866": {
@@ -77,6 +98,13 @@
       "injury_status": "Out",
       "status": "Active",
       "team": "PHI",
+      "pos": "TE"
+    },
+    "5844": {
+      "name": "T.J. Hockenson",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "MIN",
       "pos": "TE"
     },
     "5850": {
@@ -120,6 +148,20 @@
       "status": "Active",
       "team": "BAL",
       "pos": "RB"
+    },
+    "6770": {
+      "name": "Joe Burrow",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "CIN",
+      "pos": "QB"
+    },
+    "6803": {
+      "name": "Brandon Aiyuk",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "WAS",
+      "pos": "WR"
     },
     "6826": {
       "name": "Cole Kmet",
@@ -177,6 +219,13 @@
       "team": "TB",
       "pos": "RB"
     },
+    "7571": {
+      "name": "Rashod Bateman",
+      "injury_status": "NA",
+      "status": "Active",
+      "team": "BAL",
+      "pos": "WR"
+    },
     "8110": {
       "name": "Jake Ferguson",
       "injury_status": "Out",
@@ -217,6 +266,13 @@
       "injury_status": "IR",
       "status": "Inactive",
       "team": "IND",
+      "pos": "WR"
+    },
+    "8167": {
+      "name": "Christian Watson",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "GB",
       "pos": "WR"
     },
     "8188": {
@@ -611,6 +667,13 @@
       "team": "PIT",
       "pos": "QB"
     },
+    "13301": {
+      "name": "Antonio Williams",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "WAS",
+      "pos": "WR"
+    },
     "13302": {
       "name": "Adam Randall",
       "injury_status": "Out",
@@ -687,6 +750,13 @@
       "status": "Active",
       "team": "PIT",
       "pos": "RB"
+    },
+    "13477": {
+      "name": "Colbie Young",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "CIN",
+      "pos": "WR"
     },
     "13533": {
       "name": "Barion Brown",

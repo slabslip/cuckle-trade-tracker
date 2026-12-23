@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-22",
-  "n": 30,
+  "as_of": "2026-12-23",
+  "n": 37,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -16,12 +16,33 @@
       "team": "SF",
       "pos": "WR"
     },
+    "2449": {
+      "name": "Stefon Diggs",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "WAS",
+      "pos": "WR"
+    },
     "2505": {
       "name": "Darren Waller",
       "injury_status": "Out",
       "status": "Active",
       "team": "CAR",
       "pos": "TE"
+    },
+    "4147": {
+      "name": "Samaje Perine",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "CIN",
+      "pos": "RB"
+    },
+    "4199": {
+      "name": "Aaron Jones Sr.",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "MIN",
+      "pos": "RB"
     },
     "4866": {
       "name": "Saquon Barkley",
@@ -36,6 +57,13 @@
       "status": "Inactive",
       "team": "BAL",
       "pos": "QB"
+    },
+    "5844": {
+      "name": "T.J. Hockenson",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "MIN",
+      "pos": "TE"
     },
     "5850": {
       "name": "Josh Jacobs",
@@ -65,6 +93,13 @@
       "team": "BAL",
       "pos": "RB"
     },
+    "6770": {
+      "name": "Joe Burrow",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "CIN",
+      "pos": "QB"
+    },
     "7523": {
       "name": "Trevor Lawrence",
       "injury_status": "Out",
@@ -91,6 +126,13 @@
       "injury_status": "Out",
       "status": "Active",
       "team": "ATL",
+      "pos": "WR"
+    },
+    "8167": {
+      "name": "Christian Watson",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "GB",
       "pos": "WR"
     },
     "9224": {
@@ -204,6 +246,13 @@
       "status": "Inactive",
       "team": "ARI",
       "pos": "RB"
+    },
+    "13301": {
+      "name": "Antonio Williams",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "WAS",
+      "pos": "WR"
     },
     "13968": {
       "name": "Drew Stevens",

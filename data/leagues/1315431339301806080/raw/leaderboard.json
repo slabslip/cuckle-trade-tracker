@@ -91,8 +91,8 @@
     "incomplete": 0,
     "pick_total": 985,
     "pick_per_trade": 18.942307692307693,
-    "even_total": -1289.6993669886278,
-    "even_per_trade": -24.80191090362746,
+    "even_total": -666.6993669886278,
+    "even_per_trade": -12.821141672858229,
     "style": {
       "label": "Balanced",
       "now_share": 0.7864743059814928,
@@ -142,8 +142,8 @@
     "incomplete": 1,
     "pick_total": -4665,
     "pick_per_trade": -67.6086956521739,
-    "even_total": -22451.143280980163,
-    "even_per_trade": -325.3788881301473,
+    "even_total": -22263.143280980163,
+    "even_per_trade": -322.65425044898785,
     "style": {
       "label": "Win-now",
       "now_share": 0.577470835077326,
@@ -159,8 +159,8 @@
     "incomplete": 1,
     "pick_total": -3235,
     "pick_per_trade": -43.13333333333333,
-    "even_total": -34285.85261975173,
-    "even_per_trade": -463.32233269934767,
+    "even_total": -35096.85261975173,
+    "even_per_trade": -474.28179215880715,
     "style": {
       "label": "Win-now",
       "now_share": 0.9098360655737705,

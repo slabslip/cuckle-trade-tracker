@@ -384443,5 +384443,4724 @@
     "as_of": "2026-12-23",
     "asset_key": "player:5000",
     "value": 0
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9488",
+    "value": 9336
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7564",
+    "value": 8928
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9509",
+    "value": 8439
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9221",
+    "value": 7957
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7547",
+    "value": 8108
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6786",
+    "value": 8032
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6794",
+    "value": 7736
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9493",
+    "value": 7192
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8151",
+    "value": 6766
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11632",
+    "value": 6516
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13287",
+    "value": 6232
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8138",
+    "value": 6145
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12527",
+    "value": 6073
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8112",
+    "value": 5890
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4984",
+    "value": 10065
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12526",
+    "value": 4950
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12501",
+    "value": 4973
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8144",
+    "value": 4712
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:1:1",
+    "value": 7310,
+    "label": "2026 Pick 1.01"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11604",
+    "value": 4790
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6813",
+    "value": 4495
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8146",
+    "value": 4309
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8130",
+    "value": 4401
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7569",
+    "value": 4199
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13279",
+    "value": 4073
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:1:2",
+    "value": 6002,
+    "label": "2026 Pick 1.02"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9487",
+    "value": 4006
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11564",
+    "value": 6203
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4034",
+    "value": 3950
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12519",
+    "value": 3716
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9226",
+    "value": 3868
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8155",
+    "value": 3868
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9997",
+    "value": 4474
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8167",
+    "value": 3707
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7525",
+    "value": 3488
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8137",
+    "value": 4329
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2027:1:Early",
+    "value": 5183,
+    "label": "2027 Early 1st"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11584",
+    "value": 3343
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:1:3",
+    "value": 4944,
+    "label": "2026 Pick 1.03"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12490",
+    "value": 3130
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6770",
+    "value": 8619
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11620",
+    "value": 3065
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6801",
+    "value": 3537
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11560",
+    "value": 8538
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12517",
+    "value": 2966
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12514",
+    "value": 2883
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:10859",
+    "value": 3022
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12507",
+    "value": 2816
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4046",
+    "value": 7791
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4881",
+    "value": 7846
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:1:4",
+    "value": 4084,
+    "label": "2026 Pick 1.04"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13298",
+    "value": 2545
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13281",
+    "value": 2534
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8183",
+    "value": 6846
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12518",
+    "value": 2406
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11566",
+    "value": 6547
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7588",
+    "value": 2434
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7523",
+    "value": 6798
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5859",
+    "value": 2372
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12506",
+    "value": 2263
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8148",
+    "value": 2175
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11635",
+    "value": 2253
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:1:5",
+    "value": 3384,
+    "label": "2026 Pick 1.05"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8131",
+    "value": 2175
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9758",
+    "value": 6687
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7526",
+    "value": 2124
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13345",
+    "value": 1956
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8150",
+    "value": 1699
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6804",
+    "value": 6703
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9224",
+    "value": 1911
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11586",
+    "value": 1875
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13346",
+    "value": 1845
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13294",
+    "value": 1853
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:1:6",
+    "value": 2811,
+    "label": "2026 Pick 1.06"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6904",
+    "value": 6174
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:10229",
+    "value": 1810
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12512",
+    "value": 1699
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:10236",
+    "value": 1740
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4983",
+    "value": 1217
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6790",
+    "value": 1652
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4866",
+    "value": 1108
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2027:1:Mid",
+    "value": 2479,
+    "label": "2027 1st"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2027:1:Mid",
+    "value": 2441,
+    "label": "2027 Mid 1st"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:1:7",
+    "value": 2342,
+    "label": "2026 Pick 1.07"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7543",
+    "value": 1408
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7594",
+    "value": 1425
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7553",
+    "value": 901
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5846",
+    "value": 741
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2028:1:Mid",
+    "value": 1983,
+    "label": "2028 1st"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:1:8",
+    "value": 1957,
+    "label": "2026 Pick 1.08"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9484",
+    "value": 1258
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11646",
+    "value": 1237
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8228",
+    "value": 1200
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13330",
+    "value": 1105
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:1:9",
+    "value": 1640,
+    "label": "2026 Pick 1.09"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:10232",
+    "value": 1042
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13276",
+    "value": 1080
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9500",
+    "value": 1025
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4217",
+    "value": 962
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12481",
+    "value": 983
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13269",
+    "value": 4025
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11628",
+    "value": 927
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:3294",
+    "value": 4170
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11631",
+    "value": 901
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:1:10",
+    "value": 1378,
+    "label": "2026 Pick 1.10"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13286",
+    "value": 853
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9756",
+    "value": 844
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12529",
+    "value": 824
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9753",
+    "value": 844
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:3198",
+    "value": 777
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13301",
+    "value": 786
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8142",
+    "value": 795
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:2216",
+    "value": 750
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:3163",
+    "value": 3320
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2027:1:Late",
+    "value": 1204,
+    "label": "2027 Late 1st"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:2133",
+    "value": 733
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:1:11",
+    "value": 1161,
+    "label": "2026 Pick 1.11"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12522",
+    "value": 3205
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11563",
+    "value": 3630
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6819",
+    "value": 226
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6797",
+    "value": 4756
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13337",
+    "value": 645
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13417",
+    "value": 623
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:1:12",
+    "value": 981,
+    "label": "2026 Pick 1.12"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13274",
+    "value": 611
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12534",
+    "value": 600
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13296",
+    "value": 567
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12508",
+    "value": 2870
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5850",
+    "value": 535
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5844",
+    "value": 540
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12484",
+    "value": 522
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11625",
+    "value": 516
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:2:1",
+    "value": 832,
+    "label": "2026 Pick 2.01"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12492",
+    "value": 521
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9228",
+    "value": 2849
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11576",
+    "value": 521
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12487",
+    "value": 481
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11583",
+    "value": 158
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5927",
+    "value": 464
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9502",
+    "value": 137
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9229",
+    "value": 1777
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9480",
+    "value": 454
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:2449",
+    "value": 453
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5967",
+    "value": 443
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13311",
+    "value": 423
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:2:2",
+    "value": 707,
+    "label": "2026 Pick 2.02"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7611",
+    "value": 447
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12545",
+    "value": 2783
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5947",
+    "value": 407
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8134",
+    "value": 379
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2027:2:Early",
+    "value": 621,
+    "label": "2027 Early 2nd"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:2:3",
+    "value": 603,
+    "label": "2026 Pick 2.03"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11624",
+    "value": 344
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13349",
+    "value": 350
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8121",
+    "value": 343
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13421",
+    "value": 341
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13285",
+    "value": 340
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12489",
+    "value": 341
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8210",
+    "value": 317
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:2:4",
+    "value": 515,
+    "label": "2026 Pick 2.04"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9482",
+    "value": 288
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:10213",
+    "value": 287
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5872",
+    "value": 262
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12495",
+    "value": 290
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12533",
+    "value": 283
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:2:5",
+    "value": 441,
+    "label": "2026 Pick 2.05"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8126",
+    "value": 270
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12509",
+    "value": 264
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5892",
+    "value": 259
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11610",
+    "value": 234
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13305",
+    "value": 261
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13317",
+    "value": 249
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13414",
+    "value": 256
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4943",
+    "value": 1366
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4892",
+    "value": 1353
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7021",
+    "value": 238
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:2:6",
+    "value": 379,
+    "label": "2026 Pick 2.06"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:1466",
+    "value": 228
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9754",
+    "value": 219
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11638",
+    "value": 208
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12493",
+    "value": 223
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:10222",
+    "value": 211
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8132",
+    "value": 218
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2027:2:Mid",
+    "value": 340,
+    "label": "2027 2nd"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2027:2:Mid",
+    "value": 335,
+    "label": "2027 Mid 2nd"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:2:7",
+    "value": 327,
+    "label": "2026 Pick 2.07"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5022",
+    "value": 204
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4037",
+    "value": 187
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13293",
+    "value": 198
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11559",
+    "value": 1126
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5045",
+    "value": 185
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11565",
+    "value": 962
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11783",
+    "value": 187
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12530",
+    "value": 183
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8110",
+    "value": 169
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:2:8",
+    "value": 283,
+    "label": "2026 Pick 2.08"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2028:2:Mid",
+    "value": 272,
+    "label": "2028 2nd"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12474",
+    "value": 165
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13275",
+    "value": 762
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8408",
+    "value": 167
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7002",
+    "value": 166
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8676",
+    "value": 168
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4199",
+    "value": 161
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7567",
+    "value": 158
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8161",
+    "value": 918
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13394",
+    "value": 145
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:2:9",
+    "value": 245,
+    "label": "2026 Pick 2.09"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:421",
+    "value": 782
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12469",
+    "value": 149
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11603",
+    "value": 155
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8136",
+    "value": 149
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:3321",
+    "value": 195
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:2:10",
+    "value": 213,
+    "label": "2026 Pick 2.10"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11637",
+    "value": 134
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:10219",
+    "value": 131
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7600",
+    "value": 123
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2027:2:Late",
+    "value": 189,
+    "label": "2027 Late 2nd"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12535",
+    "value": 118
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12718",
+    "value": 110
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:2:11",
+    "value": 185,
+    "label": "2026 Pick 2.11"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9479",
+    "value": 105
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6803",
+    "value": 113
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9486",
+    "value": 103
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12524",
+    "value": 608
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:2:12",
+    "value": 162,
+    "label": "2026 Pick 2.12"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12502",
+    "value": 104
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12536",
+    "value": 96
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:3214",
+    "value": 93
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5012",
+    "value": 94
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:3:1",
+    "value": 142,
+    "label": "2026 Pick 3.01"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:1166",
+    "value": 536
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13288",
+    "value": 86
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9504",
+    "value": 75
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:1479",
+    "value": 80
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5870",
+    "value": 614
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11655",
+    "value": 81
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13319",
+    "value": 91
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:3:2",
+    "value": 124,
+    "label": "2026 Pick 3.02"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7527",
+    "value": 301
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6783",
+    "value": 83
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11647",
+    "value": 75
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11834",
+    "value": 80
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8154",
+    "value": 82
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13278",
+    "value": 74
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9501",
+    "value": 69
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12499",
+    "value": 81
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5849",
+    "value": 1321
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2027:3:Early",
+    "value": 111,
+    "label": "2027 Early 3rd"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13424",
+    "value": 79
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:3:3",
+    "value": 109,
+    "label": "2026 Pick 3.03"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12504",
+    "value": 76
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9225",
+    "value": 66
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12540",
+    "value": 61
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9508",
+    "value": 79
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5001",
+    "value": 64
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11618",
+    "value": 67
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12483",
+    "value": 63
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7571",
+    "value": 65
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13413",
+    "value": 64
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13420",
+    "value": 62
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:3:4",
+    "value": 97,
+    "label": "2026 Pick 3.04"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12498",
+    "value": 62
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13320",
+    "value": 53
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4454",
+    "value": 44
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13302",
+    "value": 54
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:3:5",
+    "value": 85,
+    "label": "2026 Pick 3.05"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11575",
+    "value": 58
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:10218",
+    "value": 63
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8172",
+    "value": 44
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:1373",
+    "value": 266
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:3:6",
+    "value": 76,
+    "label": "2026 Pick 3.06"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9511",
+    "value": 59
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2027:3:Mid",
+    "value": 69,
+    "label": "2027 3rd"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7049",
+    "value": 55
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2027:3:Mid",
+    "value": 68,
+    "label": "2027 Mid 3rd"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6865",
+    "value": 51
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:3:7",
+    "value": 67,
+    "label": "2026 Pick 3.07"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4035",
+    "value": 55
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12547",
+    "value": 46
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:3257",
+    "value": 387
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8111",
+    "value": 50
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6806",
+    "value": 50
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:3:8",
+    "value": 60,
+    "label": "2026 Pick 3.08"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11581",
+    "value": 44
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2028:3:Mid",
+    "value": 55,
+    "label": "2028 3rd"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12485",
+    "value": 40
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:3:9",
+    "value": 54,
+    "label": "2026 Pick 3.09"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13338",
+    "value": 31
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11435",
+    "value": 46
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7090",
+    "value": 37
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11557",
+    "value": 181
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:3:10",
+    "value": 48,
+    "label": "2026 Pick 3.10"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13268",
+    "value": 34
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13272",
+    "value": 240
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11630",
+    "value": 42
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4147",
+    "value": 33
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13307",
+    "value": 52
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2027:3:Late",
+    "value": 44,
+    "label": "2027 Late 3rd"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:3:11",
+    "value": 44,
+    "label": "2026 Pick 3.11"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4017",
+    "value": 275
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11627",
+    "value": 43
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8188",
+    "value": 28
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13299",
+    "value": 33
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8180",
+    "value": 28
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4993",
+    "value": 27
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8135",
+    "value": 30
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:3:12",
+    "value": 39,
+    "label": "2026 Pick 3.12"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13402",
+    "value": 28
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4033",
+    "value": 35
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13353",
+    "value": 35
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11643",
+    "value": 30
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11577",
+    "value": 33
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:4:1",
+    "value": 36,
+    "label": "2026 Pick 4.01"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13335",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13533",
+    "value": 17
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13322",
+    "value": 22
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12472",
+    "value": 36
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:4:2",
+    "value": 32,
+    "label": "2026 Pick 4.02"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11729",
+    "value": 29
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13289",
+    "value": 193
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:4:3",
+    "value": 30,
+    "label": "2026 Pick 4.03"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2027:4:Early",
+    "value": 29,
+    "label": "2027 Early 4th"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7694",
+    "value": 31
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5854",
+    "value": 32
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5995",
+    "value": 29
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12497",
+    "value": 24
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4950",
+    "value": 21
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:4:4",
+    "value": 27,
+    "label": "2026 Pick 4.04"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13405",
+    "value": 29
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8122",
+    "value": 19
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11256",
+    "value": 155
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12482",
+    "value": 18
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:4:5",
+    "value": 25,
+    "label": "2026 Pick 4.05"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13477",
+    "value": 25
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4981",
+    "value": 22
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4177",
+    "value": 20
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12467",
+    "value": 23
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:4:6",
+    "value": 23,
+    "label": "2026 Pick 4.06"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:2307",
+    "value": 67
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9494",
+    "value": 24
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12510",
+    "value": 75
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13303",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2027:4:Mid",
+    "value": 22,
+    "label": "2027 4th"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:4:7",
+    "value": 21,
+    "label": "2026 Pick 4.07"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2027:4:Mid",
+    "value": 21,
+    "label": "2027 Mid 4th"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9506",
+    "value": 19
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13264",
+    "value": 17
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:4:8",
+    "value": 20,
+    "label": "2026 Pick 4.08"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4039",
+    "value": 18
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12531",
+    "value": 21
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4066",
+    "value": 18
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:4:9",
+    "value": 19,
+    "label": "2026 Pick 4.09"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11629",
+    "value": 11
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6768",
+    "value": 53
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2028:4:Mid",
+    "value": 17,
+    "label": "2028 4th"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8119",
+    "value": 19
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:4:10",
+    "value": 17,
+    "label": "2026 Pick 4.10"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6039",
+    "value": 21
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6149",
+    "value": 19
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6826",
+    "value": 17
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8205",
+    "value": 19
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11571",
+    "value": 20
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:4:11",
+    "value": 16,
+    "label": "2026 Pick 4.11"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12521",
+    "value": 18
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2027:4:Late",
+    "value": 16,
+    "label": "2027 Late 4th"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8800",
+    "value": 11
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11292",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11597",
+    "value": 15
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7591",
+    "value": 67
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12505",
+    "value": 17
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4137",
+    "value": 13
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:4:12",
+    "value": 15,
+    "label": "2026 Pick 4.12"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13273",
+    "value": 12
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13200",
+    "value": 10
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:5:1",
+    "value": 14,
+    "label": "2026 Pick 5.01"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13306",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8127",
+    "value": 18
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13282",
+    "value": 14
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:5:2",
+    "value": 13,
+    "label": "2026 Pick 5.02"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:2306",
+    "value": 75
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13425",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5848",
+    "value": 8
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:5:3",
+    "value": 13,
+    "label": "2026 Pick 5.03"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2027:5:Early",
+    "value": 12,
+    "label": "2027 Early 5th"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:10235",
+    "value": 12
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:3286",
+    "value": 8
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:5:4",
+    "value": 12,
+    "label": "2026 Pick 5.04"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:3634",
+    "value": 13
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11370",
+    "value": 12
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5857",
+    "value": 9
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13150",
+    "value": 12
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12969",
+    "value": 7
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12455",
+    "value": 9
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:5:5",
+    "value": 11,
+    "label": "2026 Pick 5.05"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12634",
+    "value": 10
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11579",
+    "value": 9
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12542",
+    "value": 9
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:5:6",
+    "value": 11,
+    "label": "2026 Pick 5.06"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6130",
+    "value": 12
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:10226",
+    "value": 10
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:5:7",
+    "value": 10,
+    "label": "2026 Pick 5.07"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4972",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13347",
+    "value": 11
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12491",
+    "value": 14
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2027:5:Mid",
+    "value": 10,
+    "label": "2027 5th"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2027:5:Mid",
+    "value": 10,
+    "label": "2027 Mid 5th"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11157",
+    "value": 6
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:5:8",
+    "value": 10,
+    "label": "2026 Pick 5.08"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5906",
+    "value": 11
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12496",
+    "value": 13
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12494",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12048",
+    "value": 13
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:5:9",
+    "value": 9,
+    "label": "2026 Pick 5.09"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11626",
+    "value": 10
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:5:10",
+    "value": 9,
+    "label": "2026 Pick 5.10"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12471",
+    "value": 12
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11589",
+    "value": 14
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:5:11",
+    "value": 8,
+    "label": "2026 Pick 5.11"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2027:5:Late",
+    "value": 8,
+    "label": "2027 Late 5th"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13380",
+    "value": 10
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2026:5:12",
+    "value": 8,
+    "label": "2026 Pick 5.12"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "pickval:2028:5:Mid",
+    "value": 8,
+    "label": "2028 5th"
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:2505",
+    "value": 13
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12470",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:96",
+    "value": 4
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8125",
+    "value": 5
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9757",
+    "value": 12
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8117",
+    "value": 5
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13333",
+    "value": 4
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12670",
+    "value": 4
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7039",
+    "value": 4
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11562",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8698",
+    "value": 8
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12500",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11623",
+    "value": 4
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8147",
+    "value": 4
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13423",
+    "value": 4
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:3271",
+    "value": 7
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4663",
+    "value": 4
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8204",
+    "value": 4
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7585",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11168",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13408",
+    "value": 7
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9230",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13329",
+    "value": 10
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11593",
+    "value": 5
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13670",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11650",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7562",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12503",
+    "value": 5
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7610",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13411",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7528",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8129",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11762",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7828",
+    "value": 6
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12544",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6011",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13075",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12543",
+    "value": 6
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13404",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12520",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13277",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13403",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11574",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7583",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:10867",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12476",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:2359",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11596",
+    "value": 6
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12473",
+    "value": 6
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12486",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12641",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11592",
+    "value": 9
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:19",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13297",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11651",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11439",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:829",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11616",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4098",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12715",
+    "value": 4
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11600",
+    "value": 4
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11199",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7083",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11608",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13416",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12511",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8917",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4144",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11201",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8162",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13770",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12457",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8143",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8160",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13348",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7670",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:10231",
+    "value": 4
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11569",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9481",
+    "value": 4
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13350",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13415",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13400",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13577",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11034",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11595",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13308",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7538",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6271",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4018",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4179",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:10871",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:3161",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11599",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5938",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7561",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13401",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13435",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8208",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:10866",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7595",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:10214",
+    "value": 7
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4219",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7535",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9999",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13491",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6869",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12538",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4351",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6136",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5985",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:2197",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8177",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7536",
+    "value": 3
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:3976",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6427",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7608",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13315",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:827",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7757",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11588",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5127",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6847",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6828",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13418",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7607",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:3202",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13295",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:10225",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12477",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:3269",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13419",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11237",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6931",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7568",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:10857",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:10444",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13327",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:1339",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:10212",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6850",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:1737",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5970",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12939",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13600",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8207",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13437",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13342",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7602",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12860",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6945",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13580",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8225",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8116",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8254",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11570",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5973",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8145",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11068",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12738",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13434",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8219",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5133",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7596",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12462",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7891",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7587",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8123",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5409",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:3155",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6151",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12863",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7842",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8139",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:2749",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8583",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6938",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6963",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7720",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5987",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8249",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4054",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6845",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12480",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8195",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8230",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8489",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:10227",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11716",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:13429",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12735",
+    "value": 2
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:10223",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6659",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:10216",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5008",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:10220",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4718",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12658",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6001",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9510",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8221",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4314",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6918",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7075",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6012",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4189",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7716",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:10870",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11371",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9220",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8220",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:12546",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5248",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7946",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11582",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8170",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11649",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8181",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7593",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:4995",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6820",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8227",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7064",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:1535",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11568",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11644",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9505",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11773",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7537",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11573",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7529",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6144",
+    "value": 1
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:8194",
+    "value": 0
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5347",
+    "value": 0
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:7599",
+    "value": 0
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:9227",
+    "value": 0
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:11943",
+    "value": 0
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6694",
+    "value": 0
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5284",
+    "value": 0
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:6996",
+    "value": 0
+  },
+  {
+    "provider": "dynastyprocess",
+    "format_key": "2qb",
+    "as_of": "2026-12-24",
+    "asset_key": "player:5000",
+    "value": 0
   }
 ]

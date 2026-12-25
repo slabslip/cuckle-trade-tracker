@@ -14,9 +14,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 6661,
-      "player_today": 9172,
-      "surplus": 2511,
+      "pick_cost": 6671,
+      "player_today": 9131,
+      "surplus": 2460,
       "flag": null
     },
     {
@@ -33,9 +33,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 6159,
-      "player_today": 9398,
-      "surplus": 3239,
+      "pick_cost": 6149,
+      "player_today": 9504,
+      "surplus": 3355,
       "flag": null
     },
     {
@@ -53,8 +53,8 @@
       "drafted_by": "Adizzl3",
       "startup": false,
       "pick_cost": 5536,
-      "player_today": 9792,
-      "surplus": 4256,
+      "player_today": 9861,
+      "surplus": 4325,
       "flag": null
     },
     {
@@ -71,9 +71,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 5088,
-      "player_today": 8477,
-      "surplus": 3389,
+      "pick_cost": 5094,
+      "player_today": 8691,
+      "surplus": 3597,
       "flag": null
     },
     {
@@ -90,9 +90,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 4756,
-      "player_today": 6565,
-      "surplus": 1809,
+      "pick_cost": 4765,
+      "player_today": 6646,
+      "surplus": 1881,
       "flag": null
     },
     {
@@ -109,9 +109,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 4500,
-      "player_today": 7716,
-      "surplus": 3216,
+      "pick_cost": 4511,
+      "player_today": 7833,
+      "surplus": 3322,
       "flag": null
     },
     {
@@ -128,9 +128,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 4294,
+      "pick_cost": 4305,
       "player_today": 5937,
-      "surplus": 1643,
+      "surplus": 1632,
       "flag": null
     },
     {
@@ -147,9 +147,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 4121,
+      "pick_cost": 4132,
       "player_today": 9092,
-      "surplus": 4971,
+      "surplus": 4960,
       "flag": null
     },
     {
@@ -166,9 +166,9 @@
       "drafted_by_user_id": "1338979666412716032",
       "drafted_by": "SethHenry12",
       "startup": false,
-      "pick_cost": 3968,
+      "pick_cost": 3981,
       "player_today": 10000,
-      "surplus": 6032,
+      "surplus": 6019,
       "flag": null
     },
     {
@@ -185,9 +185,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 3830,
-      "player_today": 9012,
-      "surplus": 5182,
+      "pick_cost": 3843,
+      "player_today": 9192,
+      "surplus": 5349,
       "flag": null
     },
     {
@@ -204,9 +204,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 3701,
-      "player_today": 8673,
-      "surplus": 4972,
+      "pick_cost": 3715,
+      "player_today": 8583,
+      "surplus": 4868,
       "flag": null
     },
     {
@@ -223,9 +223,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 3578,
-      "player_today": 4560,
-      "surplus": 982,
+      "pick_cost": 3594,
+      "player_today": 4369,
+      "surplus": 775,
       "flag": null
     },
     {
@@ -242,9 +242,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 2373,
-      "player_today": 4364,
-      "surplus": 1991,
+      "pick_cost": 2394,
+      "player_today": 4157,
+      "surplus": 1763,
       "flag": null
     },
     {
@@ -261,9 +261,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 2458,
-      "player_today": 5922,
-      "surplus": 3464,
+      "pick_cost": 2478,
+      "player_today": 6250,
+      "surplus": 3772,
       "flag": null
     },
     {
@@ -280,9 +280,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 2542,
-      "player_today": 5172,
-      "surplus": 2630,
+      "pick_cost": 2564,
+      "player_today": 4970,
+      "surplus": 2406,
       "flag": null
     },
     {
@@ -299,9 +299,9 @@
       "drafted_by_user_id": "1338979666412716032",
       "drafted_by": "SethHenry12",
       "startup": false,
-      "pick_cost": 2632,
-      "player_today": 3771,
-      "surplus": 1139,
+      "pick_cost": 2653,
+      "player_today": 3626,
+      "surplus": 973,
       "flag": null
     },
     {
@@ -318,9 +318,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 2724,
-      "player_today": 4806,
-      "surplus": 2082,
+      "pick_cost": 2746,
+      "player_today": 4850,
+      "surplus": 2104,
       "flag": null
     },
     {
@@ -337,9 +337,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 2820,
-      "player_today": 7439,
-      "surplus": 4619,
+      "pick_cost": 2840,
+      "player_today": 7334,
+      "surplus": 4494,
       "flag": null
     },
     {
@@ -356,9 +356,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 2920,
-      "player_today": 8207,
-      "surplus": 5287,
+      "pick_cost": 2938,
+      "player_today": 8391,
+      "surplus": 5453,
       "flag": null
     },
     {
@@ -375,9 +375,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 3022,
-      "player_today": 6330,
-      "surplus": 3308,
+      "pick_cost": 3041,
+      "player_today": 6190,
+      "surplus": 3149,
       "flag": null
     },
     {
@@ -394,9 +394,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 3127,
-      "player_today": 7687,
-      "surplus": 4560,
+      "pick_cost": 3144,
+      "player_today": 7938,
+      "surplus": 4794,
       "flag": null
     },
     {
@@ -413,9 +413,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 3235,
-      "player_today": 5704,
-      "surplus": 2469,
+      "pick_cost": 3252,
+      "player_today": 5765,
+      "surplus": 2513,
       "flag": null
     },
     {
@@ -432,9 +432,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 3346,
+      "pick_cost": 3363,
       "player_today": 6605,
-      "surplus": 3259,
+      "surplus": 3242,
       "flag": null
     },
     {
@@ -451,9 +451,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 3460,
-      "player_today": 6357,
-      "surplus": 2897,
+      "pick_cost": 3476,
+      "player_today": 6190,
+      "surplus": 2714,
       "flag": null
     },
     {
@@ -470,9 +470,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 2292,
-      "player_today": 6969,
-      "surplus": 4677,
+      "pick_cost": 2315,
+      "player_today": 7051,
+      "surplus": 4736,
       "flag": null
     },
     {
@@ -489,9 +489,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 2218,
-      "player_today": 6781,
-      "surplus": 4563,
+      "pick_cost": 2237,
+      "player_today": 6880,
+      "surplus": 4643,
       "flag": null
     },
     {
@@ -508,9 +508,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 2149,
-      "player_today": 4613,
-      "surplus": 2464,
+      "pick_cost": 2162,
+      "player_today": 4631,
+      "surplus": 2469,
       "flag": null
     },
     {
@@ -527,9 +527,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 2078,
-      "player_today": 8174,
-      "surplus": 6096,
+      "pick_cost": 2092,
+      "player_today": 8062,
+      "surplus": 5970,
       "flag": null
     },
     {
@@ -546,9 +546,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 2007,
-      "player_today": 5751,
-      "surplus": 3744,
+      "pick_cost": 2022,
+      "player_today": 5922,
+      "surplus": 3900,
       "flag": null
     },
     {
@@ -565,9 +565,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1947,
-      "player_today": 4471,
-      "surplus": 2524,
+      "pick_cost": 1962,
+      "player_today": 4269,
+      "surplus": 2307,
       "flag": null
     },
     {
@@ -584,9 +584,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1879,
-      "player_today": 4884,
-      "surplus": 3005,
+      "pick_cost": 1895,
+      "player_today": 5076,
+      "surplus": 3181,
       "flag": null
     },
     {
@@ -603,9 +603,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1826,
-      "player_today": 7862,
-      "surplus": 6036,
+      "pick_cost": 1843,
+      "player_today": 6497,
+      "surplus": 4654,
       "flag": null
     },
     {
@@ -622,9 +622,9 @@
       "drafted_by_user_id": "1338979666412716032",
       "drafted_by": "SethHenry12",
       "startup": false,
-      "pick_cost": 1768,
-      "player_today": 5153,
-      "surplus": 3385,
+      "pick_cost": 1786,
+      "player_today": 4954,
+      "surplus": 3168,
       "flag": null
     },
     {
@@ -641,9 +641,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1717,
-      "player_today": 5922,
-      "surplus": 4205,
+      "pick_cost": 1736,
+      "player_today": 5652,
+      "surplus": 3916,
       "flag": null
     },
     {
@@ -660,9 +660,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1662,
-      "player_today": 4231,
-      "surplus": 2569,
+      "pick_cost": 1681,
+      "player_today": 4195,
+      "surplus": 2514,
       "flag": null
     },
     {
@@ -679,9 +679,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 1616,
-      "player_today": 4775,
-      "surplus": 3159,
+      "pick_cost": 1637,
+      "player_today": 4724,
+      "surplus": 3087,
       "flag": null
     },
     {
@@ -698,9 +698,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 1212,
-      "player_today": 4659,
-      "surplus": 3447,
+      "pick_cost": 1216,
+      "player_today": 4455,
+      "surplus": 3239,
       "flag": null
     },
     {
@@ -717,9 +717,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1246,
-      "player_today": 5296,
-      "surplus": 4050,
+      "pick_cost": 1250,
+      "player_today": 5280,
+      "surplus": 4030,
       "flag": null
     },
     {
@@ -736,9 +736,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1246,
-      "player_today": 4389,
-      "surplus": 3143,
+      "pick_cost": 1281,
+      "player_today": 4362,
+      "surplus": 3081,
       "flag": null
     },
     {
@@ -755,9 +755,9 @@
       "drafted_by_user_id": "1338979666412716032",
       "drafted_by": "SethHenry12",
       "startup": false,
-      "pick_cost": 1277,
-      "player_today": 5359,
-      "surplus": 4082,
+      "pick_cost": 1281,
+      "player_today": 5430,
+      "surplus": 4149,
       "flag": null
     },
     {
@@ -774,9 +774,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1306,
-      "player_today": 3922,
-      "surplus": 2616,
+      "pick_cost": 1310,
+      "player_today": 3817,
+      "surplus": 2507,
       "flag": null
     },
     {
@@ -793,9 +793,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1333,
-      "player_today": 6891,
-      "surplus": 5558,
+      "pick_cost": 1364,
+      "player_today": 7159,
+      "surplus": 5795,
       "flag": null
     },
     {
@@ -812,9 +812,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1384,
-      "player_today": 5914,
-      "surplus": 4530,
+      "pick_cost": 1389,
+      "player_today": 5959,
+      "surplus": 4570,
       "flag": null
     },
     {
@@ -831,9 +831,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 1408,
-      "player_today": 6375,
-      "surplus": 4967,
+      "pick_cost": 1413,
+      "player_today": 6286,
+      "surplus": 4873,
       "flag": null
     },
     {
@@ -850,9 +850,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 1452,
-      "player_today": 5332,
-      "surplus": 3880,
+      "pick_cost": 1457,
+      "player_today": 5230,
+      "surplus": 3773,
       "flag": null
     },
     {
@@ -869,9 +869,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 1493,
-      "player_today": 2968,
-      "surplus": 1475,
+      "pick_cost": 1498,
+      "player_today": 2874,
+      "surplus": 1376,
       "flag": null
     },
     {
@@ -888,9 +888,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 1531,
-      "player_today": 3412,
-      "surplus": 1881,
+      "pick_cost": 1536,
+      "player_today": 3502,
+      "surplus": 1966,
       "flag": null
     },
     {
@@ -907,9 +907,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1567,
-      "player_today": 3503,
-      "surplus": 1936,
+      "pick_cost": 1589,
+      "player_today": 3546,
+      "surplus": 1957,
       "flag": null
     },
     {
@@ -926,9 +926,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1177,
-      "player_today": 4437,
-      "surplus": 3260,
+      "pick_cost": 1180,
+      "player_today": 4364,
+      "surplus": 3184,
       "flag": null
     },
     {
@@ -945,9 +945,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 1177,
-      "player_today": 5458,
-      "surplus": 4281,
+      "pick_cost": 1180,
+      "player_today": 5510,
+      "surplus": 4330,
       "flag": null
     },
     {
@@ -964,9 +964,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 1138,
-      "player_today": 5608,
-      "surplus": 4470,
+      "pick_cost": 1141,
+      "player_today": 4583,
+      "surplus": 3442,
       "flag": null
     },
     {
@@ -983,9 +983,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 1138,
-      "player_today": 3793,
-      "surplus": 2655,
+      "pick_cost": 1141,
+      "player_today": 3726,
+      "surplus": 2585,
       "flag": null
     },
     {
@@ -1002,9 +1002,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 1095,
-      "player_today": 3810,
-      "surplus": 2715,
+      "pick_cost": 1099,
+      "player_today": 3659,
+      "surplus": 2560,
       "flag": null
     },
     {
@@ -1021,9 +1021,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1095,
-      "player_today": 4782,
-      "surplus": 3687,
+      "pick_cost": 1099,
+      "player_today": 4922,
+      "surplus": 3823,
       "flag": null
     },
     {
@@ -1040,9 +1040,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4397,
-      "surplus": 3349,
+      "pick_cost": 1099,
+      "player_today": 4435,
+      "surplus": 3336,
       "flag": null
     },
     {
@@ -1059,9 +1059,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4116,
-      "surplus": 3068,
+      "pick_cost": 1051,
+      "player_today": 4016,
+      "surplus": 2965,
       "flag": null
     },
     {
@@ -1078,9 +1078,9 @@
       "drafted_by_user_id": "1338979666412716032",
       "drafted_by": "SethHenry12",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4903,
-      "surplus": 3855,
+      "pick_cost": 1051,
+      "player_today": 4970,
+      "surplus": 3919,
       "flag": null
     },
     {
@@ -1097,9 +1097,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 5364,
-      "surplus": 4316,
+      "pick_cost": 1051,
+      "player_today": 5453,
+      "surplus": 4402,
       "flag": null
     },
     {
@@ -1116,9 +1116,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 994,
-      "player_today": 3722,
-      "surplus": 2728,
+      "pick_cost": 997,
+      "player_today": 3772,
+      "surplus": 2775,
       "flag": null
     },
     {
@@ -1135,9 +1135,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 994,
-      "player_today": 5929,
-      "surplus": 4935,
+      "pick_cost": 997,
+      "player_today": 5870,
+      "surplus": 4873,
       "flag": null
     },
     {
@@ -1154,9 +1154,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 5952,
-      "surplus": 4904,
+      "pick_cost": 1051,
+      "player_today": 6060,
+      "surplus": 5009,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1173,9 +1173,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4067,
-      "surplus": 3019,
+      "pick_cost": 1051,
+      "player_today": 4019,
+      "surplus": 2968,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1192,9 +1192,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 5892,
-      "surplus": 4844,
+      "pick_cost": 1051,
+      "player_today": 5951,
+      "surplus": 4900,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1211,9 +1211,9 @@
       "drafted_by_user_id": "1338979666412716032",
       "drafted_by": "SethHenry12",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 6182,
-      "surplus": 5134,
+      "pick_cost": 1051,
+      "player_today": 6366,
+      "surplus": 5315,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1230,9 +1230,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4487,
-      "surplus": 3439,
+      "pick_cost": 1051,
+      "player_today": 4458,
+      "surplus": 3407,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1249,9 +1249,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4205,
-      "surplus": 3157,
+      "pick_cost": 1051,
+      "player_today": 4209,
+      "surplus": 3158,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1268,9 +1268,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 6044,
-      "surplus": 4996,
+      "pick_cost": 1051,
+      "player_today": 6021,
+      "surplus": 4970,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1287,9 +1287,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3337,
-      "surplus": 2289,
+      "pick_cost": 1051,
+      "player_today": 3287,
+      "surplus": 2236,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1306,9 +1306,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 5452,
-      "surplus": 4404,
+      "pick_cost": 1051,
+      "player_today": 5553,
+      "surplus": 4502,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1325,9 +1325,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3743,
-      "surplus": 2695,
+      "pick_cost": 1051,
+      "player_today": 3612,
+      "surplus": 2561,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1344,9 +1344,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3878,
-      "surplus": 2830,
+      "pick_cost": 1051,
+      "player_today": 3865,
+      "surplus": 2814,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1363,9 +1363,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3860,
-      "surplus": 2812,
+      "pick_cost": 1051,
+      "player_today": 3934,
+      "surplus": 2883,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1382,9 +1382,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4180,
-      "surplus": 3132,
+      "pick_cost": 1051,
+      "player_today": 4092,
+      "surplus": 3041,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1401,9 +1401,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3419,
-      "surplus": 2371,
+      "pick_cost": 1051,
+      "player_today": 3371,
+      "surplus": 2320,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1420,9 +1420,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 1804,
-      "surplus": 756,
+      "pick_cost": 1051,
+      "player_today": 1809,
+      "surplus": 758,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1439,9 +1439,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2866,
-      "surplus": 1818,
+      "pick_cost": 1051,
+      "player_today": 2867,
+      "surplus": 1816,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1458,9 +1458,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2933,
-      "surplus": 1885,
+      "pick_cost": 1051,
+      "player_today": 2989,
+      "surplus": 1938,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1477,9 +1477,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 5359,
-      "surplus": 4311,
+      "pick_cost": 1051,
+      "player_today": 5386,
+      "surplus": 4335,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1496,9 +1496,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3350,
-      "surplus": 2302,
+      "pick_cost": 1051,
+      "player_today": 3420,
+      "surplus": 2369,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1515,9 +1515,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3628,
-      "surplus": 2580,
+      "pick_cost": 1051,
+      "player_today": 3662,
+      "surplus": 2611,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1534,9 +1534,9 @@
       "drafted_by_user_id": "1338979666412716032",
       "drafted_by": "SethHenry12",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3152,
-      "surplus": 2104,
+      "pick_cost": 1051,
+      "player_today": 3179,
+      "surplus": 2128,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1553,9 +1553,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4800,
-      "surplus": 3752,
+      "pick_cost": 1051,
+      "player_today": 4846,
+      "surplus": 3795,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1572,9 +1572,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 5186,
-      "surplus": 4138,
+      "pick_cost": 1051,
+      "player_today": 5215,
+      "surplus": 4164,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1591,9 +1591,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3963,
-      "surplus": 2915,
+      "pick_cost": 1051,
+      "player_today": 4061,
+      "surplus": 3010,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1610,9 +1610,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2683,
-      "surplus": 1635,
+      "pick_cost": 1051,
+      "player_today": 2653,
+      "surplus": 1602,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1629,9 +1629,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4892,
-      "surplus": 3844,
+      "pick_cost": 1051,
+      "player_today": 4604,
+      "surplus": 3553,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1648,9 +1648,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 1837,
-      "surplus": 789,
+      "pick_cost": 1051,
+      "player_today": 1997,
+      "surplus": 946,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1667,9 +1667,9 @@
       "drafted_by_user_id": "1338979666412716032",
       "drafted_by": "SethHenry12",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4224,
-      "surplus": 3176,
+      "pick_cost": 1051,
+      "player_today": 4326,
+      "surplus": 3275,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1686,9 +1686,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2800,
-      "surplus": 1752,
+      "pick_cost": 1051,
+      "player_today": 2859,
+      "surplus": 1808,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1705,9 +1705,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2810,
-      "surplus": 1762,
+      "pick_cost": 1051,
+      "player_today": 2818,
+      "surplus": 1767,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1724,9 +1724,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3556,
-      "surplus": 2508,
+      "pick_cost": 1051,
+      "player_today": 3636,
+      "surplus": 2585,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1743,9 +1743,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3760,
-      "surplus": 2712,
+      "pick_cost": 1051,
+      "player_today": 3643,
+      "surplus": 2592,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1762,9 +1762,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4532,
-      "surplus": 3484,
+      "pick_cost": 1051,
+      "player_today": 4534,
+      "surplus": 3483,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1781,9 +1781,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3924,
-      "surplus": 2876,
+      "pick_cost": 1051,
+      "player_today": 3892,
+      "surplus": 2841,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1800,9 +1800,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3871,
-      "surplus": 2823,
+      "pick_cost": 1051,
+      "player_today": 3927,
+      "surplus": 2876,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1819,9 +1819,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4504,
-      "surplus": 3456,
+      "pick_cost": 1051,
+      "player_today": 4526,
+      "surplus": 3475,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1838,9 +1838,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4411,
-      "surplus": 3363,
+      "pick_cost": 1051,
+      "player_today": 4397,
+      "surplus": 3346,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1857,9 +1857,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2664,
-      "surplus": 1616,
+      "pick_cost": 1051,
+      "player_today": 2740,
+      "surplus": 1689,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1876,9 +1876,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3627,
-      "surplus": 2579,
+      "pick_cost": 1051,
+      "player_today": 3475,
+      "surplus": 2424,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1895,9 +1895,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3797,
-      "surplus": 2749,
+      "pick_cost": 1051,
+      "player_today": 3860,
+      "surplus": 2809,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1914,9 +1914,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3022,
-      "surplus": 1974,
+      "pick_cost": 1051,
+      "player_today": 3003,
+      "surplus": 1952,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1933,9 +1933,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4748,
-      "surplus": 3700,
+      "pick_cost": 1051,
+      "player_today": 4903,
+      "surplus": 3852,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1952,9 +1952,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2859,
-      "surplus": 1811,
+      "pick_cost": 1051,
+      "player_today": 2833,
+      "surplus": 1782,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1971,9 +1971,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2668,
-      "surplus": 1620,
+      "pick_cost": 1051,
+      "player_today": 2653,
+      "surplus": 1602,
       "flag": "priced_as_2027r5"
     },
     {
@@ -1990,9 +1990,9 @@
       "drafted_by_user_id": "1338979666412716032",
       "drafted_by": "SethHenry12",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2900,
-      "surplus": 1852,
+      "pick_cost": 1051,
+      "player_today": 3031,
+      "surplus": 1980,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2009,9 +2009,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 6836,
-      "surplus": 5788,
+      "pick_cost": 1051,
+      "player_today": 6969,
+      "surplus": 5918,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2028,9 +2028,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3371,
-      "surplus": 2323,
+      "pick_cost": 1051,
+      "player_today": 3315,
+      "surplus": 2264,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2047,9 +2047,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4991,
-      "surplus": 3943,
+      "pick_cost": 1051,
+      "player_today": 5089,
+      "surplus": 4038,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2066,9 +2066,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3586,
-      "surplus": 2538,
+      "pick_cost": 1051,
+      "player_today": 3652,
+      "surplus": 2601,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2085,9 +2085,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2534,
-      "surplus": 1486,
+      "pick_cost": 1051,
+      "player_today": 2514,
+      "surplus": 1463,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2104,9 +2104,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2592,
-      "surplus": 1544,
+      "pick_cost": 1051,
+      "player_today": 2589,
+      "surplus": 1538,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2123,9 +2123,9 @@
       "drafted_by_user_id": "1338979666412716032",
       "drafted_by": "SethHenry12",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2623,
-      "surplus": 1575,
+      "pick_cost": 1051,
+      "player_today": 2754,
+      "surplus": 1703,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2142,9 +2142,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3960,
-      "surplus": 2912,
+      "pick_cost": 1051,
+      "player_today": 3772,
+      "surplus": 2721,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2161,9 +2161,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2733,
-      "surplus": 1685,
+      "pick_cost": 1051,
+      "player_today": 2779,
+      "surplus": 1728,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2180,9 +2180,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2224,
-      "surplus": 1176,
+      "pick_cost": 1051,
+      "player_today": 2231,
+      "surplus": 1180,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2199,9 +2199,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4858,
-      "surplus": 3810,
+      "pick_cost": 1051,
+      "player_today": 4835,
+      "surplus": 3784,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2218,9 +2218,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3016,
-      "surplus": 1968,
+      "pick_cost": 1051,
+      "player_today": 3071,
+      "surplus": 2020,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2237,9 +2237,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 1899,
-      "surplus": 851,
+      "pick_cost": 1051,
+      "player_today": 1905,
+      "surplus": 854,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2256,9 +2256,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3187,
-      "surplus": 2139,
+      "pick_cost": 1051,
+      "player_today": 3353,
+      "surplus": 2302,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2275,9 +2275,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3033,
-      "surplus": 1985,
+      "pick_cost": 1051,
+      "player_today": 3191,
+      "surplus": 2140,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2294,9 +2294,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2349,
-      "surplus": 1301,
+      "pick_cost": 1051,
+      "player_today": 2356,
+      "surplus": 1305,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2313,9 +2313,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3785,
-      "surplus": 2737,
+      "pick_cost": 1051,
+      "player_today": 3826,
+      "surplus": 2775,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2332,9 +2332,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3184,
-      "surplus": 2136,
+      "pick_cost": 1051,
+      "player_today": 3149,
+      "surplus": 2098,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2351,9 +2351,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2698,
-      "surplus": 1650,
+      "pick_cost": 1051,
+      "player_today": 2672,
+      "surplus": 1621,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2370,9 +2370,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 2818,
-      "surplus": 1770,
+      "surplus": 1767,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2389,9 +2389,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2677,
-      "surplus": 1629,
+      "pick_cost": 1051,
+      "player_today": 2684,
+      "surplus": 1633,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2408,9 +2408,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2958,
-      "surplus": 1910,
+      "pick_cost": 1051,
+      "player_today": 2932,
+      "surplus": 1881,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2427,9 +2427,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3258,
-      "surplus": 2210,
+      "pick_cost": 1051,
+      "player_today": 3488,
+      "surplus": 2437,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2446,9 +2446,9 @@
       "drafted_by_user_id": "1338979666412716032",
       "drafted_by": "SethHenry12",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3283,
-      "surplus": 2235,
+      "pick_cost": 1051,
+      "player_today": 3309,
+      "surplus": 2258,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2465,9 +2465,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4090,
-      "surplus": 3042,
+      "pick_cost": 1051,
+      "player_today": 4112,
+      "surplus": 3061,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2484,7 +2484,7 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": null,
       "surplus": null,
       "flag": "unpriced"
@@ -2503,9 +2503,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2905,
-      "surplus": 1857,
+      "pick_cost": 1051,
+      "player_today": 2883,
+      "surplus": 1832,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2522,9 +2522,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2121,
-      "surplus": 1073,
+      "pick_cost": 1051,
+      "player_today": 2128,
+      "surplus": 1077,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2541,9 +2541,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4619,
-      "surplus": 3571,
+      "pick_cost": 1051,
+      "player_today": 4598,
+      "surplus": 3547,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2560,9 +2560,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2964,
-      "surplus": 1916,
+      "pick_cost": 1051,
+      "player_today": 2852,
+      "surplus": 1801,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2579,9 +2579,9 @@
       "drafted_by_user_id": "1338979666412716032",
       "drafted_by": "SethHenry12",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -2598,9 +2598,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2623,
-      "surplus": 1575,
+      "pick_cost": 1051,
+      "player_today": 2734,
+      "surplus": 1683,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2617,9 +2617,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3508,
-      "surplus": 2460,
+      "pick_cost": 1051,
+      "player_today": 3619,
+      "surplus": 2568,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2636,9 +2636,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4975,
-      "surplus": 3927,
+      "pick_cost": 1051,
+      "player_today": 4839,
+      "surplus": 3788,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2655,9 +2655,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2954,
-      "surplus": 1906,
+      "pick_cost": 1051,
+      "player_today": 2792,
+      "surplus": 1741,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2674,9 +2674,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2344,
-      "surplus": 1296,
+      "pick_cost": 1051,
+      "player_today": 2375,
+      "surplus": 1324,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2693,9 +2693,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -2712,9 +2712,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3033,
-      "surplus": 1985,
+      "pick_cost": 1051,
+      "player_today": 3248,
+      "surplus": 2197,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2731,9 +2731,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -2750,7 +2750,7 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": null,
       "surplus": null,
       "flag": "unpriced"
@@ -2769,9 +2769,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -2788,7 +2788,7 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": null,
       "surplus": null,
       "flag": "unpriced"
@@ -2807,9 +2807,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2986,
-      "surplus": 1938,
+      "pick_cost": 1051,
+      "player_today": 3213,
+      "surplus": 2162,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2826,7 +2826,7 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": null,
       "surplus": null,
       "flag": "unpriced"
@@ -2845,9 +2845,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3395,
-      "surplus": 2347,
+      "pick_cost": 1051,
+      "player_today": 3364,
+      "surplus": 2313,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2864,9 +2864,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2187,
-      "surplus": 1139,
+      "pick_cost": 1051,
+      "player_today": 2175,
+      "surplus": 1124,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2883,9 +2883,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -2902,7 +2902,7 @@
       "drafted_by_user_id": "1338979666412716032",
       "drafted_by": "SethHenry12",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": null,
       "surplus": null,
       "flag": "unpriced"
@@ -2921,9 +2921,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 5172,
-      "surplus": 4124,
+      "pick_cost": 1051,
+      "player_today": 5140,
+      "surplus": 4089,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2940,9 +2940,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -2959,9 +2959,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2142,
-      "surplus": 1094,
+      "pick_cost": 1051,
+      "player_today": 2014,
+      "surplus": 963,
       "flag": "priced_as_2027r5"
     },
     {
@@ -2978,9 +2978,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -2997,9 +2997,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2107,
-      "surplus": 1059,
+      "pick_cost": 1051,
+      "player_today": 2077,
+      "surplus": 1026,
       "flag": "priced_as_2027r5"
     },
     {
@@ -3016,9 +3016,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -3035,9 +3035,9 @@
       "drafted_by_user_id": "1338979666412716032",
       "drafted_by": "SethHenry12",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3436,
-      "surplus": 2388,
+      "pick_cost": 1051,
+      "player_today": 3392,
+      "surplus": 2341,
       "flag": "priced_as_2027r5"
     },
     {
@@ -3054,9 +3054,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 3141,
-      "surplus": 2093,
+      "surplus": 2090,
       "flag": "priced_as_2027r5"
     },
     {
@@ -3073,9 +3073,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -3092,7 +3092,7 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": null,
       "surplus": null,
       "flag": "unpriced"
@@ -3111,9 +3111,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -3130,9 +3130,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3639,
-      "surplus": 2591,
+      "pick_cost": 1051,
+      "player_today": 3579,
+      "surplus": 2528,
       "flag": "priced_as_2027r5"
     },
     {
@@ -3149,9 +3149,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3604,
-      "surplus": 2556,
+      "pick_cost": 1051,
+      "player_today": 3548,
+      "surplus": 2497,
       "flag": "priced_as_2027r5"
     },
     {
@@ -3168,7 +3168,7 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": null,
       "surplus": null,
       "flag": "unpriced"
@@ -3187,9 +3187,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2155,
-      "surplus": 1107,
+      "pick_cost": 1051,
+      "player_today": 2181,
+      "surplus": 1130,
       "flag": "priced_as_2027r5"
     },
     {
@@ -3206,9 +3206,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 1858,
-      "surplus": 810,
+      "pick_cost": 1051,
+      "player_today": 1864,
+      "surplus": 813,
       "flag": "priced_as_2027r5"
     },
     {
@@ -3225,9 +3225,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 1991,
-      "surplus": 943,
+      "pick_cost": 1051,
+      "player_today": 1997,
+      "surplus": 946,
       "flag": "priced_as_2027r5"
     },
     {
@@ -3244,9 +3244,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3523,
-      "surplus": 2475,
+      "pick_cost": 1051,
+      "player_today": 3677,
+      "surplus": 2626,
       "flag": "priced_as_2027r5"
     },
     {
@@ -3263,9 +3263,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -3282,9 +3282,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2677,
-      "surplus": 1629,
+      "pick_cost": 1051,
+      "player_today": 2684,
+      "surplus": 1633,
       "flag": "priced_as_2027r5"
     },
     {
@@ -3301,9 +3301,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -3320,9 +3320,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -3339,7 +3339,7 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": null,
       "surplus": null,
       "flag": "unpriced"
@@ -3358,9 +3358,9 @@
       "drafted_by_user_id": "1338979666412716032",
       "drafted_by": "SethHenry12",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2619,
-      "surplus": 1571,
+      "pick_cost": 1051,
+      "player_today": 2714,
+      "surplus": 1663,
       "flag": "priced_as_2027r5"
     },
     {
@@ -3377,7 +3377,7 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": null,
       "surplus": null,
       "flag": "unpriced"
@@ -3396,9 +3396,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4023,
-      "surplus": 2975,
+      "pick_cost": 1051,
+      "player_today": 4029,
+      "surplus": 2978,
       "flag": "priced_as_2027r5"
     },
     {
@@ -3415,7 +3415,7 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": null,
       "surplus": null,
       "flag": "unpriced"
@@ -3434,9 +3434,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 6661,
-      "player_today": 9792,
-      "surplus": 3131,
+      "pick_cost": 6671,
+      "player_today": 9861,
+      "surplus": 3190,
       "flag": "priced_as_2026"
     },
     {
@@ -3453,9 +3453,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 6159,
-      "player_today": 9398,
-      "surplus": 3239,
+      "pick_cost": 6149,
+      "player_today": 9504,
+      "surplus": 3355,
       "flag": "priced_as_2026"
     },
     {
@@ -3473,8 +3473,8 @@
       "drafted_by": "Aballers",
       "startup": false,
       "pick_cost": 5536,
-      "player_today": 9172,
-      "surplus": 3636,
+      "player_today": 9131,
+      "surplus": 3595,
       "flag": "priced_as_2026"
     },
     {
@@ -3491,9 +3491,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 5088,
-      "player_today": 4364,
-      "surplus": -724,
+      "pick_cost": 5094,
+      "player_today": 4157,
+      "surplus": -937,
       "flag": "priced_as_2026"
     },
     {
@@ -3510,9 +3510,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 4756,
-      "player_today": 9012,
-      "surplus": 4256,
+      "pick_cost": 4765,
+      "player_today": 9192,
+      "surplus": 4427,
       "flag": "priced_as_2026"
     },
     {
@@ -3529,9 +3529,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 4500,
-      "player_today": 8673,
-      "surplus": 4173,
+      "pick_cost": 4511,
+      "player_today": 8583,
+      "surplus": 4072,
       "flag": "priced_as_2026"
     },
     {
@@ -3548,9 +3548,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 4294,
-      "player_today": 3771,
-      "surplus": -523,
+      "pick_cost": 4305,
+      "player_today": 3626,
+      "surplus": -679,
       "flag": "priced_as_2026"
     },
     {
@@ -3567,9 +3567,9 @@
       "drafted_by_user_id": "1259573343355404288",
       "drafted_by": "JnastyGBE300",
       "startup": false,
-      "pick_cost": 4121,
-      "player_today": 7687,
-      "surplus": 3566,
+      "pick_cost": 4132,
+      "player_today": 7938,
+      "surplus": 3806,
       "flag": "priced_as_2026"
     },
     {
@@ -3586,9 +3586,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 3968,
+      "pick_cost": 3981,
       "player_today": 5937,
-      "surplus": 1969,
+      "surplus": 1956,
       "flag": "priced_as_2026"
     },
     {
@@ -3605,9 +3605,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 3830,
-      "player_today": 8174,
-      "surplus": 4344,
+      "pick_cost": 3843,
+      "player_today": 8062,
+      "surplus": 4219,
       "flag": "priced_as_2026"
     },
     {
@@ -3624,9 +3624,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 3701,
+      "pick_cost": 3715,
       "player_today": 9092,
-      "surplus": 5391,
+      "surplus": 5377,
       "flag": "priced_as_2026"
     },
     {
@@ -3643,9 +3643,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 3578,
-      "player_today": 3503,
-      "surplus": -75,
+      "pick_cost": 3594,
+      "player_today": 3546,
+      "surplus": -48,
       "flag": "priced_as_2026"
     },
     {
@@ -3662,9 +3662,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 2373,
-      "player_today": 6330,
-      "surplus": 3957,
+      "pick_cost": 2394,
+      "player_today": 6190,
+      "surplus": 3796,
       "flag": "priced_as_2026"
     },
     {
@@ -3681,9 +3681,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 2458,
-      "player_today": 5922,
-      "surplus": 3464,
+      "pick_cost": 2478,
+      "player_today": 6250,
+      "surplus": 3772,
       "flag": "priced_as_2026"
     },
     {
@@ -3700,9 +3700,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 2542,
-      "player_today": 3860,
-      "surplus": 1318,
+      "pick_cost": 2564,
+      "player_today": 3934,
+      "surplus": 1370,
       "flag": "priced_as_2026"
     },
     {
@@ -3719,9 +3719,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 2632,
-      "player_today": 6565,
-      "surplus": 3933,
+      "pick_cost": 2653,
+      "player_today": 6646,
+      "surplus": 3993,
       "flag": "priced_as_2026"
     },
     {
@@ -3738,9 +3738,9 @@
       "drafted_by_user_id": "1259573343355404288",
       "drafted_by": "JnastyGBE300",
       "startup": false,
-      "pick_cost": 2724,
-      "player_today": 8477,
-      "surplus": 5753,
+      "pick_cost": 2746,
+      "player_today": 8691,
+      "surplus": 5945,
       "flag": "priced_as_2026"
     },
     {
@@ -3757,9 +3757,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 2820,
-      "player_today": 6969,
-      "surplus": 4149,
+      "pick_cost": 2840,
+      "player_today": 7051,
+      "surplus": 4211,
       "flag": "priced_as_2026"
     },
     {
@@ -3776,9 +3776,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 2920,
-      "player_today": 7439,
-      "surplus": 4519,
+      "pick_cost": 2938,
+      "player_today": 7334,
+      "surplus": 4396,
       "flag": "priced_as_2026"
     },
     {
@@ -3795,9 +3795,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 3022,
-      "player_today": 4560,
-      "surplus": 1538,
+      "pick_cost": 3041,
+      "player_today": 4369,
+      "surplus": 1328,
       "flag": "priced_as_2026"
     },
     {
@@ -3814,9 +3814,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 3127,
-      "player_today": 5153,
-      "surplus": 2026,
+      "pick_cost": 3144,
+      "player_today": 4954,
+      "surplus": 1810,
       "flag": "priced_as_2026"
     },
     {
@@ -3833,9 +3833,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 3235,
-      "player_today": 5608,
-      "surplus": 2373,
+      "pick_cost": 3252,
+      "player_today": 4583,
+      "surplus": 1331,
       "flag": "priced_as_2026"
     },
     {
@@ -3852,9 +3852,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 3346,
+      "pick_cost": 3363,
       "player_today": 6605,
-      "surplus": 3259,
+      "surplus": 3242,
       "flag": "priced_as_2026"
     },
     {
@@ -3871,9 +3871,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 3460,
-      "player_today": 4806,
-      "surplus": 1346,
+      "pick_cost": 3476,
+      "player_today": 4850,
+      "surplus": 1374,
       "flag": "priced_as_2026"
     },
     {
@@ -3890,9 +3890,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 2292,
-      "player_today": 4613,
-      "surplus": 2321,
+      "pick_cost": 2315,
+      "player_today": 4631,
+      "surplus": 2316,
       "flag": "priced_as_2026"
     },
     {
@@ -3909,9 +3909,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 2218,
-      "player_today": 5172,
-      "surplus": 2954,
+      "pick_cost": 2237,
+      "player_today": 4970,
+      "surplus": 2733,
       "flag": "priced_as_2026"
     },
     {
@@ -3928,9 +3928,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 2149,
-      "player_today": 4892,
-      "surplus": 2743,
+      "pick_cost": 2162,
+      "player_today": 4604,
+      "surplus": 2442,
       "flag": "priced_as_2026"
     },
     {
@@ -3947,9 +3947,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 2078,
-      "player_today": 4775,
-      "surplus": 2697,
+      "pick_cost": 2092,
+      "player_today": 4724,
+      "surplus": 2632,
       "flag": "priced_as_2026"
     },
     {
@@ -3966,9 +3966,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 2007,
-      "player_today": 5359,
-      "surplus": 3352,
+      "pick_cost": 2022,
+      "player_today": 5430,
+      "surplus": 3408,
       "flag": "priced_as_2026"
     },
     {
@@ -3985,9 +3985,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1947,
-      "player_today": 7716,
-      "surplus": 5769,
+      "pick_cost": 1962,
+      "player_today": 7833,
+      "surplus": 5871,
       "flag": "priced_as_2026"
     },
     {
@@ -4004,9 +4004,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1879,
-      "player_today": 6357,
-      "surplus": 4478,
+      "pick_cost": 1895,
+      "player_today": 6190,
+      "surplus": 4295,
       "flag": "priced_as_2026"
     },
     {
@@ -4023,9 +4023,9 @@
       "drafted_by_user_id": "1259573343355404288",
       "drafted_by": "JnastyGBE300",
       "startup": false,
-      "pick_cost": 1826,
+      "pick_cost": 1843,
       "player_today": 10000,
-      "surplus": 8174,
+      "surplus": 8157,
       "flag": "priced_as_2026"
     },
     {
@@ -4042,9 +4042,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1768,
-      "player_today": 4180,
-      "surplus": 2412,
+      "pick_cost": 1786,
+      "player_today": 4092,
+      "surplus": 2306,
       "flag": "priced_as_2026"
     },
     {
@@ -4061,9 +4061,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1717,
-      "player_today": 5922,
-      "surplus": 4205,
+      "pick_cost": 1736,
+      "player_today": 5652,
+      "surplus": 3916,
       "flag": "priced_as_2026"
     },
     {
@@ -4080,9 +4080,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1662,
-      "player_today": 3878,
-      "surplus": 2216,
+      "pick_cost": 1681,
+      "player_today": 3865,
+      "surplus": 2184,
       "flag": "priced_as_2026"
     },
     {
@@ -4099,9 +4099,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 1616,
-      "player_today": 1858,
-      "surplus": 242,
+      "pick_cost": 1637,
+      "player_today": 1864,
+      "surplus": 227,
       "flag": "priced_as_2026"
     },
     {
@@ -4118,9 +4118,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 1212,
-      "player_today": 4224,
-      "surplus": 3012,
+      "pick_cost": 1216,
+      "player_today": 4326,
+      "surplus": 3110,
       "flag": "priced_as_2026"
     },
     {
@@ -4137,9 +4137,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1246,
-      "player_today": 5452,
-      "surplus": 4206,
+      "pick_cost": 1250,
+      "player_today": 5553,
+      "surplus": 4303,
       "flag": "priced_as_2026"
     },
     {
@@ -4156,9 +4156,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1246,
-      "player_today": 2968,
-      "surplus": 1722,
+      "pick_cost": 1281,
+      "player_today": 2874,
+      "surplus": 1593,
       "flag": "priced_as_2026"
     },
     {
@@ -4175,9 +4175,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1277,
-      "player_today": 3412,
-      "surplus": 2135,
+      "pick_cost": 1281,
+      "player_today": 3502,
+      "surplus": 2221,
       "flag": "priced_as_2026"
     },
     {
@@ -4194,9 +4194,9 @@
       "drafted_by_user_id": "1259573343355404288",
       "drafted_by": "JnastyGBE300",
       "startup": false,
-      "pick_cost": 1306,
-      "player_today": 8207,
-      "surplus": 6901,
+      "pick_cost": 1310,
+      "player_today": 8391,
+      "surplus": 7081,
       "flag": "priced_as_2026"
     },
     {
@@ -4213,9 +4213,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1333,
-      "player_today": 3743,
-      "surplus": 2410,
+      "pick_cost": 1364,
+      "player_today": 3612,
+      "surplus": 2248,
       "flag": "priced_as_2026"
     },
     {
@@ -4232,9 +4232,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1384,
+      "pick_cost": 1389,
       "player_today": 0,
-      "surplus": -1384,
+      "surplus": -1389,
       "flag": "priced_as_2026"
     },
     {
@@ -4251,9 +4251,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 1408,
-      "player_today": 4487,
-      "surplus": 3079,
+      "pick_cost": 1413,
+      "player_today": 4458,
+      "surplus": 3045,
       "flag": "priced_as_2026"
     },
     {
@@ -4270,9 +4270,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 1452,
-      "player_today": 2800,
-      "surplus": 1348,
+      "pick_cost": 1457,
+      "player_today": 2859,
+      "surplus": 1402,
       "flag": "priced_as_2026"
     },
     {
@@ -4289,9 +4289,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1493,
-      "player_today": 6891,
-      "surplus": 5398,
+      "pick_cost": 1498,
+      "player_today": 7159,
+      "surplus": 5661,
       "flag": "priced_as_2026"
     },
     {
@@ -4308,9 +4308,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 1531,
-      "player_today": 3722,
-      "surplus": 2191,
+      "pick_cost": 1536,
+      "player_today": 3772,
+      "surplus": 2236,
       "flag": "priced_as_2026"
     },
     {
@@ -4327,9 +4327,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 1567,
-      "player_today": 3924,
-      "surplus": 2357,
+      "pick_cost": 1589,
+      "player_today": 3892,
+      "surplus": 2303,
       "flag": "priced_as_2026"
     },
     {
@@ -4346,9 +4346,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 1177,
-      "player_today": 3793,
-      "surplus": 2616,
+      "pick_cost": 1180,
+      "player_today": 3726,
+      "surplus": 2546,
       "flag": "priced_as_2026"
     },
     {
@@ -4365,9 +4365,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 1177,
-      "player_today": 5751,
-      "surplus": 4574,
+      "pick_cost": 1180,
+      "player_today": 5922,
+      "surplus": 4742,
       "flag": "priced_as_2026"
     },
     {
@@ -4384,9 +4384,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1138,
-      "player_today": 1212,
-      "surplus": 74,
+      "pick_cost": 1141,
+      "player_today": 1216,
+      "surplus": 75,
       "flag": "priced_as_2026"
     },
     {
@@ -4403,9 +4403,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 1138,
-      "player_today": 3350,
-      "surplus": 2212,
+      "pick_cost": 1141,
+      "player_today": 3420,
+      "surplus": 2279,
       "flag": "priced_as_2026"
     },
     {
@@ -4422,9 +4422,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 1095,
-      "player_today": 5186,
-      "surplus": 4091,
+      "pick_cost": 1099,
+      "player_today": 5215,
+      "surplus": 4116,
       "flag": "priced_as_2026"
     },
     {
@@ -4441,8 +4441,8 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1095,
-      "player_today": 1246,
+      "pick_cost": 1099,
+      "player_today": 1250,
       "surplus": 151,
       "flag": "priced_as_2026"
     },
@@ -4460,9 +4460,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3152,
-      "surplus": 2104,
+      "pick_cost": 1099,
+      "player_today": 3179,
+      "surplus": 2080,
       "flag": "priced_as_2026"
     },
     {
@@ -4479,9 +4479,9 @@
       "drafted_by_user_id": "1259573343355404288",
       "drafted_by": "JnastyGBE300",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 6375,
-      "surplus": 5327,
+      "pick_cost": 1051,
+      "player_today": 6286,
+      "surplus": 5235,
       "flag": "priced_as_2026"
     },
     {
@@ -4498,9 +4498,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4389,
-      "surplus": 3341,
+      "pick_cost": 1051,
+      "player_today": 4362,
+      "surplus": 3311,
       "flag": "priced_as_2026"
     },
     {
@@ -4517,9 +4517,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4903,
-      "surplus": 3855,
+      "pick_cost": 1051,
+      "player_today": 4970,
+      "surplus": 3919,
       "flag": "priced_as_2026"
     },
     {
@@ -4536,9 +4536,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 994,
-      "player_today": 4397,
-      "surplus": 3403,
+      "pick_cost": 997,
+      "player_today": 4435,
+      "surplus": 3438,
       "flag": "priced_as_2026"
     },
     {
@@ -4555,9 +4555,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 994,
-      "player_today": 5704,
-      "surplus": 4710,
+      "pick_cost": 997,
+      "player_today": 5765,
+      "surplus": 4768,
       "flag": "priced_as_2026"
     },
     {
@@ -4574,9 +4574,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4471,
-      "surplus": 3423,
+      "pick_cost": 1051,
+      "player_today": 4269,
+      "surplus": 3218,
       "flag": "priced_as_2027r5"
     },
     {
@@ -4593,9 +4593,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3187,
-      "surplus": 2139,
+      "pick_cost": 1051,
+      "player_today": 3353,
+      "surplus": 2302,
       "flag": "priced_as_2027r5"
     },
     {
@@ -4612,9 +4612,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 5172,
-      "surplus": 4124,
+      "pick_cost": 1051,
+      "player_today": 5140,
+      "surplus": 4089,
       "flag": "priced_as_2027r5"
     },
     {
@@ -4631,9 +4631,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4782,
-      "surplus": 3734,
+      "pick_cost": 1051,
+      "player_today": 4922,
+      "surplus": 3871,
       "flag": "priced_as_2027r5"
     },
     {
@@ -4650,9 +4650,9 @@
       "drafted_by_user_id": "1259573343355404288",
       "drafted_by": "JnastyGBE300",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4659,
-      "surplus": 3611,
+      "pick_cost": 1051,
+      "player_today": 4455,
+      "surplus": 3404,
       "flag": "priced_as_2027r5"
     },
     {
@@ -4669,9 +4669,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2668,
-      "surplus": 1620,
+      "pick_cost": 1051,
+      "player_today": 2653,
+      "surplus": 1602,
       "flag": "priced_as_2027r5"
     },
     {
@@ -4688,9 +4688,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4067,
-      "surplus": 3019,
+      "pick_cost": 1051,
+      "player_today": 4019,
+      "surplus": 2968,
       "flag": "priced_as_2027r5"
     },
     {
@@ -4707,9 +4707,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2224,
-      "surplus": 1176,
+      "pick_cost": 1051,
+      "player_today": 2231,
+      "surplus": 1180,
       "flag": "priced_as_2027r5"
     },
     {
@@ -4726,9 +4726,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 5914,
-      "surplus": 4866,
+      "pick_cost": 1051,
+      "player_today": 5959,
+      "surplus": 4908,
       "flag": "priced_as_2027r5"
     },
     {
@@ -4745,9 +4745,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 1384,
-      "surplus": 336,
+      "pick_cost": 1051,
+      "player_today": 1389,
+      "surplus": 338,
       "flag": "priced_as_2027r5"
     },
     {
@@ -4764,9 +4764,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 5296,
-      "surplus": 4248,
+      "pick_cost": 1051,
+      "player_today": 5280,
+      "surplus": 4229,
       "flag": "priced_as_2027r5"
     },
     {
@@ -4783,9 +4783,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2142,
-      "surplus": 1094,
+      "pick_cost": 1051,
+      "player_today": 2069,
+      "surplus": 1018,
       "flag": "priced_as_2027r5"
     },
     {
@@ -4802,9 +4802,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2763,
-      "surplus": 1715,
+      "pick_cost": 1051,
+      "player_today": 2656,
+      "surplus": 1605,
       "flag": "priced_as_2027r5"
     },
     {
@@ -4821,9 +4821,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2900,
-      "surplus": 1852,
+      "pick_cost": 1051,
+      "player_today": 3001,
+      "surplus": 1950,
       "flag": "priced_as_2027r5"
     },
     {
@@ -4840,9 +4840,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 5364,
-      "surplus": 4316,
+      "pick_cost": 1051,
+      "player_today": 5453,
+      "surplus": 4402,
       "flag": "priced_as_2027r5"
     },
     {
@@ -4859,9 +4859,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2344,
-      "surplus": 1296,
+      "pick_cost": 1051,
+      "player_today": 2375,
+      "surplus": 1324,
       "flag": "priced_as_2027r5"
     },
     {
@@ -4878,9 +4878,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2212,
-      "surplus": 1164,
+      "pick_cost": 1051,
+      "player_today": 2219,
+      "surplus": 1168,
       "flag": "priced_as_2027r5"
     },
     {
@@ -4897,9 +4897,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2905,
-      "surplus": 1857,
+      "pick_cost": 1051,
+      "player_today": 2883,
+      "surplus": 1832,
       "flag": "priced_as_2027r5"
     },
     {
@@ -4916,9 +4916,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 6836,
-      "surplus": 5788,
+      "pick_cost": 1051,
+      "player_today": 6969,
+      "surplus": 5918,
       "flag": "priced_as_2027r5"
     },
     {
@@ -4935,9 +4935,9 @@
       "drafted_by_user_id": "1259573343355404288",
       "drafted_by": "JnastyGBE300",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4231,
-      "surplus": 3183,
+      "pick_cost": 1051,
+      "player_today": 4195,
+      "surplus": 3144,
       "flag": "priced_as_2027r5"
     },
     {
@@ -4954,9 +4954,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 6781,
-      "surplus": 5733,
+      "pick_cost": 1051,
+      "player_today": 6880,
+      "surplus": 5829,
       "flag": "priced_as_2027r5"
     },
     {
@@ -4973,9 +4973,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 5332,
-      "surplus": 4284,
+      "pick_cost": 1051,
+      "player_today": 5230,
+      "surplus": 4179,
       "flag": "priced_as_2027r5"
     },
     {
@@ -4992,9 +4992,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4437,
-      "surplus": 3389,
+      "pick_cost": 1051,
+      "player_today": 4364,
+      "surplus": 3313,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5011,9 +5011,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3283,
-      "surplus": 2235,
+      "pick_cost": 1051,
+      "player_today": 3309,
+      "surplus": 2258,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5030,9 +5030,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3371,
-      "surplus": 2323,
+      "pick_cost": 1051,
+      "player_today": 3315,
+      "surplus": 2264,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5049,9 +5049,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3785,
-      "surplus": 2737,
+      "pick_cost": 1051,
+      "player_today": 3826,
+      "surplus": 2775,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5068,9 +5068,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3639,
-      "surplus": 2591,
+      "pick_cost": 1051,
+      "player_today": 3579,
+      "surplus": 2528,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5087,9 +5087,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4116,
-      "surplus": 3068,
+      "pick_cost": 1051,
+      "player_today": 4016,
+      "surplus": 2965,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5106,9 +5106,9 @@
       "drafted_by_user_id": "1259573343355404288",
       "drafted_by": "JnastyGBE300",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2683,
-      "surplus": 1635,
+      "pick_cost": 1051,
+      "player_today": 2653,
+      "surplus": 1602,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5125,9 +5125,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3022,
-      "surplus": 1974,
+      "pick_cost": 1051,
+      "player_today": 3003,
+      "surplus": 1952,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5144,9 +5144,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2935,
-      "surplus": 1887,
+      "pick_cost": 1051,
+      "player_today": 2971,
+      "surplus": 1920,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5163,9 +5163,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3033,
-      "surplus": 1985,
+      "pick_cost": 1051,
+      "player_today": 3191,
+      "surplus": 2140,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5182,9 +5182,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2187,
-      "surplus": 1139,
+      "pick_cost": 1051,
+      "player_today": 2175,
+      "surplus": 1124,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5201,9 +5201,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 1277,
-      "surplus": 229,
+      "pick_cost": 1051,
+      "player_today": 1281,
+      "surplus": 230,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5220,9 +5220,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 1837,
-      "surplus": 789,
+      "pick_cost": 1051,
+      "player_today": 1997,
+      "surplus": 946,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5239,9 +5239,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5258,9 +5258,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3797,
-      "surplus": 2749,
+      "pick_cost": 1051,
+      "player_today": 3860,
+      "surplus": 2809,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5277,9 +5277,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2538,
-      "surplus": 1490,
+      "pick_cost": 1051,
+      "player_today": 2606,
+      "surplus": 1555,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5296,9 +5296,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4884,
-      "surplus": 3836,
+      "pick_cost": 1051,
+      "player_today": 5076,
+      "surplus": 4025,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5315,9 +5315,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 1306,
-      "surplus": 258,
+      "pick_cost": 1051,
+      "player_today": 1310,
+      "surplus": 259,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5334,9 +5334,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2142,
-      "surplus": 1094,
+      "pick_cost": 1051,
+      "player_today": 2014,
+      "surplus": 963,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5353,9 +5353,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3922,
-      "surplus": 2874,
+      "pick_cost": 1051,
+      "player_today": 3817,
+      "surplus": 2766,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5372,9 +5372,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3258,
-      "surplus": 2210,
+      "pick_cost": 1051,
+      "player_today": 3488,
+      "surplus": 2437,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5391,9 +5391,9 @@
       "drafted_by_user_id": "1259573343355404288",
       "drafted_by": "JnastyGBE300",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3484,
-      "surplus": 2436,
+      "pick_cost": 1051,
+      "player_today": 3575,
+      "surplus": 2524,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5410,8 +5410,8 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 932,
+      "pick_cost": 1051,
+      "player_today": 935,
       "surplus": -116,
       "flag": "priced_as_2027r5"
     },
@@ -5429,9 +5429,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -5448,9 +5448,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3022,
-      "surplus": 1974,
+      "pick_cost": 1051,
+      "player_today": 2800,
+      "surplus": 1749,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5467,9 +5467,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 1600,
-      "surplus": 552,
+      "pick_cost": 1051,
+      "player_today": 1605,
+      "surplus": 554,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5486,8 +5486,8 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 761,
+      "pick_cost": 1051,
+      "player_today": 764,
       "surplus": -287,
       "flag": "priced_as_2027r5"
     },
@@ -5505,9 +5505,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4411,
-      "surplus": 3363,
+      "pick_cost": 1051,
+      "player_today": 4397,
+      "surplus": 3346,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5524,9 +5524,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3628,
-      "surplus": 2580,
+      "pick_cost": 1051,
+      "player_today": 3662,
+      "surplus": 2611,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5543,9 +5543,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2155,
-      "surplus": 1107,
+      "pick_cost": 1051,
+      "player_today": 2181,
+      "surplus": 1130,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5562,9 +5562,9 @@
       "drafted_by_user_id": "1259573343355404288",
       "drafted_by": "JnastyGBE300",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3871,
-      "surplus": 2823,
+      "pick_cost": 1051,
+      "player_today": 3927,
+      "surplus": 2876,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5581,9 +5581,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2866,
-      "surplus": 1818,
+      "pick_cost": 1051,
+      "player_today": 2867,
+      "surplus": 1816,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5600,9 +5600,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5619,9 +5619,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3960,
-      "surplus": 2912,
+      "pick_cost": 1051,
+      "player_today": 3772,
+      "surplus": 2721,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5638,9 +5638,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3337,
-      "surplus": 2289,
+      "pick_cost": 1051,
+      "player_today": 3287,
+      "surplus": 2236,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5657,9 +5657,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 1359,
-      "surplus": 311,
+      "pick_cost": 1051,
+      "player_today": 1364,
+      "surplus": 313,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5676,9 +5676,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 5458,
-      "surplus": 4410,
+      "pick_cost": 1051,
+      "player_today": 5510,
+      "surplus": 4459,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5695,9 +5695,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3436,
-      "surplus": 2388,
+      "pick_cost": 1051,
+      "player_today": 3392,
+      "surplus": 2341,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5714,9 +5714,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4903,
-      "surplus": 3855,
+      "pick_cost": 1051,
+      "player_today": 5046,
+      "surplus": 3995,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5733,9 +5733,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 5952,
-      "surplus": 4904,
+      "pick_cost": 1051,
+      "player_today": 6060,
+      "surplus": 5009,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5752,8 +5752,8 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 994,
+      "pick_cost": 1051,
+      "player_today": 997,
       "surplus": -54,
       "flag": "priced_as_2027r5"
     },
@@ -5771,9 +5771,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2810,
-      "surplus": 1762,
+      "pick_cost": 1051,
+      "player_today": 2818,
+      "surplus": 1767,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5790,9 +5790,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 1991,
-      "surplus": 943,
+      "pick_cost": 1051,
+      "player_today": 1997,
+      "surplus": 946,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5809,9 +5809,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5828,9 +5828,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2677,
-      "surplus": 1629,
+      "pick_cost": 1051,
+      "player_today": 2684,
+      "surplus": 1633,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5847,9 +5847,9 @@
       "drafted_by_user_id": "1259573343355404288",
       "drafted_by": "JnastyGBE300",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3471,
-      "surplus": 2423,
+      "pick_cost": 1051,
+      "player_today": 3511,
+      "surplus": 2460,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5866,8 +5866,8 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 761,
+      "pick_cost": 1051,
+      "player_today": 764,
       "surplus": -287,
       "flag": "priced_as_2027r5"
     },
@@ -5885,9 +5885,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2248,
-      "surplus": 1200,
+      "pick_cost": 1051,
+      "player_today": 2254,
+      "surplus": 1203,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5904,9 +5904,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4205,
-      "surplus": 3157,
+      "pick_cost": 1051,
+      "player_today": 4209,
+      "surplus": 3158,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5923,7 +5923,7 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": null,
       "surplus": null,
       "flag": "unpriced"
@@ -5942,8 +5942,8 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 761,
+      "pick_cost": 1051,
+      "player_today": 764,
       "surplus": -287,
       "flag": "priced_as_2027r5"
     },
@@ -5961,9 +5961,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -5980,9 +5980,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 1730,
-      "surplus": 682,
+      "pick_cost": 1051,
+      "player_today": 1605,
+      "surplus": 554,
       "flag": "priced_as_2027r5"
     },
     {
@@ -5999,9 +5999,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2592,
-      "surplus": 1544,
+      "pick_cost": 1051,
+      "player_today": 2589,
+      "surplus": 1538,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6018,9 +6018,9 @@
       "drafted_by_user_id": "1259573343355404288",
       "drafted_by": "JnastyGBE300",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2441,
-      "surplus": 1393,
+      "pick_cost": 1051,
+      "player_today": 2304,
+      "surplus": 1253,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6037,9 +6037,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6056,7 +6056,7 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": null,
       "surplus": null,
       "flag": "unpriced"
@@ -6075,9 +6075,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3627,
-      "surplus": 2579,
+      "pick_cost": 1051,
+      "player_today": 3475,
+      "surplus": 2424,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6094,9 +6094,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 1452,
-      "surplus": 404,
+      "pick_cost": 1051,
+      "player_today": 1250,
+      "surplus": 199,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6113,7 +6113,7 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": null,
       "surplus": null,
       "flag": "unpriced"
@@ -6132,9 +6132,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2698,
-      "surplus": 1650,
+      "pick_cost": 1051,
+      "player_today": 2672,
+      "surplus": 1621,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6151,9 +6151,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 5929,
-      "surplus": 4881,
+      "pick_cost": 1051,
+      "player_today": 5870,
+      "surplus": 4819,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6170,9 +6170,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -6189,9 +6189,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 1212,
-      "surplus": 164,
+      "pick_cost": 1051,
+      "player_today": 1216,
+      "surplus": 165,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6208,9 +6208,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 5359,
-      "surplus": 4311,
+      "pick_cost": 1051,
+      "player_today": 5386,
+      "surplus": 4335,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6227,9 +6227,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -6246,9 +6246,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2623,
-      "surplus": 1575,
+      "pick_cost": 1051,
+      "player_today": 2734,
+      "surplus": 1683,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6265,9 +6265,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2100,
-      "surplus": 1052,
+      "pick_cost": 1051,
+      "player_today": 2106,
+      "surplus": 1055,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6284,8 +6284,8 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 761,
+      "pick_cost": 1051,
+      "player_today": 764,
       "surplus": -287,
       "flag": "priced_as_2027r5"
     },
@@ -6303,9 +6303,9 @@
       "drafted_by_user_id": "1259573343355404288",
       "drafted_by": "JnastyGBE300",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 3738,
-      "surplus": 2690,
+      "pick_cost": 1051,
+      "player_today": 3758,
+      "surplus": 2707,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6322,9 +6322,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2900,
-      "surplus": 1852,
+      "pick_cost": 1051,
+      "player_today": 3031,
+      "surplus": 1980,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6341,7 +6341,7 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": null,
       "surplus": null,
       "flag": "unpriced"
@@ -6360,9 +6360,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2181,
-      "surplus": 1133,
+      "pick_cost": 1051,
+      "player_today": 2336,
+      "surplus": 1285,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6379,9 +6379,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4569,
-      "surplus": 3521,
+      "pick_cost": 1051,
+      "player_today": 4666,
+      "surplus": 3615,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6398,9 +6398,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 2818,
-      "surplus": 1770,
+      "surplus": 1767,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6417,9 +6417,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2467,
-      "surplus": 1419,
+      "pick_cost": 1051,
+      "player_today": 2474,
+      "surplus": 1423,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6436,9 +6436,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -6455,9 +6455,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2733,
-      "surplus": 1685,
+      "pick_cost": 1051,
+      "player_today": 2779,
+      "surplus": 1728,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6474,7 +6474,7 @@
       "drafted_by_user_id": "1259573343355404288",
       "drafted_by": "JnastyGBE300",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": null,
       "surplus": null,
       "flag": "unpriced"
@@ -6493,7 +6493,7 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": null,
       "surplus": null,
       "flag": "unpriced"
@@ -6512,9 +6512,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -6531,7 +6531,7 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": null,
       "surplus": null,
       "flag": "unpriced"
@@ -6550,9 +6550,9 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2986,
-      "surplus": 1938,
+      "pick_cost": 1051,
+      "player_today": 3213,
+      "surplus": 2162,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6569,7 +6569,7 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": null,
       "surplus": null,
       "flag": "unpriced"
@@ -6588,9 +6588,9 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -6607,9 +6607,9 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 4714,
-      "surplus": 3666,
+      "pick_cost": 1051,
+      "player_today": 4793,
+      "surplus": 3742,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6626,7 +6626,7 @@
       "drafted_by_user_id": "1132552110328983552",
       "drafted_by": "collinmccaskill",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": null,
       "surplus": null,
       "flag": "unpriced"
@@ -6645,7 +6645,7 @@
       "drafted_by_user_id": "1132151320410140672",
       "drafted_by": "ztrain123",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": null,
       "surplus": null,
       "flag": "unpriced"
@@ -6664,9 +6664,9 @@
       "drafted_by_user_id": "1132149096636141568",
       "drafted_by": "Aballers",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -6683,7 +6683,7 @@
       "drafted_by_user_id": "1132146625205567488",
       "drafted_by": "Adizzl3",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": null,
       "surplus": null,
       "flag": "unpriced"
@@ -6702,9 +6702,9 @@
       "drafted_by_user_id": "741001884449525760",
       "drafted_by": "fatassmexican",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -6721,9 +6721,9 @@
       "drafted_by_user_id": "1131056110791880704",
       "drafted_by": "sbzy11",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2859,
-      "surplus": 1811,
+      "pick_cost": 1051,
+      "player_today": 2833,
+      "surplus": 1782,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6740,9 +6740,9 @@
       "drafted_by_user_id": "1132151393051095040",
       "drafted_by": "Tbow00",
       "startup": false,
-      "pick_cost": 1048,
-      "player_today": 2121,
-      "surplus": 1073,
+      "pick_cost": 1051,
+      "player_today": 2128,
+      "surplus": 1077,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6759,9 +6759,9 @@
       "drafted_by_user_id": "1259573343355404288",
       "drafted_by": "JnastyGBE300",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -6778,9 +6778,9 @@
       "drafted_by_user_id": "1132355027018035200",
       "drafted_by": "Biff34",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -6797,9 +6797,9 @@
       "drafted_by_user_id": "719995760556478464",
       "drafted_by": "TaylorJohnson16",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -6816,9 +6816,9 @@
       "drafted_by_user_id": "458342725222133760",
       "drafted_by": "TrumanCooper",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     },
     {
@@ -6835,9 +6835,9 @@
       "drafted_by_user_id": "740721014035660800",
       "drafted_by": "kotula69",
       "startup": false,
-      "pick_cost": 1048,
+      "pick_cost": 1051,
       "player_today": 0,
-      "surplus": -1048,
+      "surplus": -1051,
       "flag": "unpriced"
     }
   ],
@@ -6847,17 +6847,17 @@
       "name": "JnastyGBE300",
       "used": 15,
       "graded": 14,
-      "surplus": 48867,
-      "per_pick": 3490.5,
+      "surplus": 49143,
+      "per_pick": 3510.214285714286,
       "best": {
         "player": "Jaxon Smith-Njigba",
         "season": "2025",
-        "surplus": 8174
+        "surplus": 8157
       },
       "worst": {
         "player": "Washington Commanders",
         "season": "2025",
-        "surplus": -1048
+        "surplus": -1051
       }
     },
     {
@@ -6865,17 +6865,17 @@
       "name": "SethHenry12",
       "used": 15,
       "graded": 14,
-      "surplus": 37480,
-      "per_pick": 2677.1428571428573,
+      "surplus": 37840,
+      "per_pick": 2702.8571428571427,
       "best": {
         "player": "Jaxon Smith-Njigba",
         "season": "2026",
-        "surplus": 6032
+        "surplus": 6019
       },
       "worst": {
         "player": "Los Angeles Rams",
         "season": "2026",
-        "surplus": -1048
+        "surplus": -1051
       }
     },
     {
@@ -6883,17 +6883,17 @@
       "name": "Biff34",
       "used": 30,
       "graded": 29,
-      "surplus": 75289,
-      "per_pick": 2596.1724137931033,
+      "surplus": 75525,
+      "per_pick": 2604.310344827586,
       "best": {
         "player": "Matthew Golden",
         "season": "2026",
-        "surplus": 5788
+        "surplus": 5918
       },
       "worst": {
         "player": "Minnesota Vikings",
         "season": "2026",
-        "surplus": -1048
+        "surplus": -1051
       }
     },
     {
@@ -6901,17 +6901,17 @@
       "name": "Aballers",
       "used": 30,
       "graded": 27,
-      "surplus": 69251,
-      "per_pick": 2564.8518518518517,
+      "surplus": 68722,
+      "per_pick": 2545.259259259259,
       "best": {
         "player": "Tetairoa McMillan",
         "season": "2025",
-        "surplus": 5398
+        "surplus": 5661
       },
       "worst": {
         "player": "Pittsburgh Steelers",
         "season": "2026",
-        "surplus": -1048
+        "surplus": -1051
       }
     },
     {
@@ -6919,17 +6919,17 @@
       "name": "TrumanCooper",
       "used": 30,
       "graded": 29,
-      "surplus": 71801,
-      "per_pick": 2475.896551724138,
+      "surplus": 70821,
+      "per_pick": 2442.103448275862,
       "best": {
-        "player": "Jeremiyah Love",
-        "season": "2026",
-        "surplus": 6036
+        "player": "Amon-Ra St. Brown",
+        "season": "2025",
+        "surplus": 5377
       },
       "worst": {
         "player": "Philadelphia Eagles",
         "season": "2026",
-        "surplus": -1048
+        "surplus": -1051
       }
     },
     {
@@ -6937,17 +6937,17 @@
       "name": "ztrain123",
       "used": 30,
       "graded": 28,
-      "surplus": 68101,
-      "per_pick": 2432.1785714285716,
+      "surplus": 68009,
+      "per_pick": 2428.8928571428573,
       "best": {
-        "player": "Luther Burden",
+        "player": "Drake Maye",
         "season": "2026",
-        "surplus": 4935
+        "surplus": 5009
       },
       "worst": {
         "player": "Los Angeles Chargers",
         "season": "2026",
-        "surplus": -1048
+        "surplus": -1051
       }
     },
     {
@@ -6955,17 +6955,17 @@
       "name": "fatassmexican",
       "used": 30,
       "graded": 29,
-      "surplus": 70126,
-      "per_pick": 2418.137931034483,
+      "surplus": 70431,
+      "per_pick": 2428.655172413793,
       "best": {
         "player": "Malik Nabers",
         "season": "2026",
-        "surplus": 6096
+        "surplus": 5970
       },
       "worst": {
         "player": "Detroit Lions",
         "season": "2026",
-        "surplus": -1048
+        "surplus": -1051
       }
     },
     {
@@ -6973,17 +6973,17 @@
       "name": "collinmccaskill",
       "used": 30,
       "graded": 28,
-      "surplus": 63642,
-      "per_pick": 2272.9285714285716,
+      "surplus": 64360,
+      "per_pick": 2298.5714285714284,
       "best": {
         "player": "Luther Burden",
         "season": "2025",
-        "surplus": 4881
+        "surplus": 4819
       },
       "worst": {
         "player": "Denver Broncos",
         "season": "2026",
-        "surplus": -1048
+        "surplus": -1051
       }
     },
     {
@@ -6991,17 +6991,17 @@
       "name": "sbzy11",
       "used": 30,
       "graded": 28,
-      "surplus": 61734,
-      "per_pick": 2204.785714285714,
+      "surplus": 61142,
+      "per_pick": 2183.6428571428573,
       "best": {
         "player": "James Cook",
         "season": "2025",
-        "surplus": 5769
+        "surplus": 5871
       },
       "worst": {
         "player": "Tyreek Hill",
         "season": "2025",
-        "surplus": -1384
+        "surplus": -1389
       }
     },
     {
@@ -7009,17 +7009,17 @@
       "name": "TaylorJohnson16",
       "used": 30,
       "graded": 28,
-      "surplus": 59960,
-      "per_pick": 2141.4285714285716,
+      "surplus": 59161,
+      "per_pick": 2112.8928571428573,
       "best": {
         "player": "Josh Allen",
         "season": "2026",
-        "surplus": 4677
+        "surplus": 4736
       },
       "worst": {
         "player": "Seattle Seahawks",
         "season": "2026",
-        "surplus": -1048
+        "surplus": -1051
       }
     },
     {
@@ -7027,17 +7027,17 @@
       "name": "Tbow00",
       "used": 30,
       "graded": 29,
-      "surplus": 59699,
-      "per_pick": 2058.5862068965516,
+      "surplus": 59965,
+      "per_pick": 2067.7586206896553,
       "best": {
         "player": "Matthew Golden",
         "season": "2025",
-        "surplus": 5788
+        "surplus": 5918
       },
       "worst": {
         "player": "New England Patriots",
         "season": "2026",
-        "surplus": -1048
+        "surplus": -1051
       }
     },
     {
@@ -7045,17 +7045,17 @@
       "name": "kotula69",
       "used": 30,
       "graded": 28,
-      "surplus": 57518,
-      "per_pick": 2054.214285714286,
+      "surplus": 56859,
+      "per_pick": 2030.6785714285713,
       "best": {
         "player": "Garrett Wilson",
         "season": "2026",
-        "surplus": 4967
+        "surplus": 4873
       },
       "worst": {
         "player": "Jacksonville Jaguars",
         "season": "2026",
-        "surplus": -1048
+        "surplus": -1051
       }
     },
     {
@@ -7063,17 +7063,17 @@
       "name": "Adizzl3",
       "used": 30,
       "graded": 28,
-      "surplus": 51473,
-      "per_pick": 1838.3214285714287,
+      "surplus": 49847,
+      "per_pick": 1780.25,
       "best": {
         "player": "Zay Flowers",
         "season": "2025",
-        "surplus": 4866
+        "surplus": 4908
       },
       "worst": {
         "player": "Houston Texans",
         "season": "2026",
-        "surplus": -1048
+        "surplus": -1051
       }
     },
     {

@@ -1,51 +1,34 @@
 [
   {
-    "user_id": "1132151393051095040",
-    "name": "Tbow00",
-    "two_way": 1,
-    "incomplete": 0,
-    "pick_total": 1390,
-    "pick_per_trade": 1390,
-    "even_total": 1257,
-    "even_per_trade": 1257,
-    "style": {
-      "label": "Balanced",
-      "now_share": 1,
-      "horizon": 133,
-      "sold_picks_for_players": 0,
-      "sold_players_for_picks": 0
-    }
-  },
-  {
-    "user_id": "1132552110328983552",
-    "name": "collinmccaskill",
-    "two_way": 2,
-    "incomplete": 0,
-    "pick_total": 1968,
-    "pick_per_trade": 984,
-    "even_total": 2459,
-    "even_per_trade": 1229.5,
-    "style": {
-      "label": "Win-now",
-      "now_share": 1,
-      "horizon": -21,
-      "sold_picks_for_players": 0,
-      "sold_players_for_picks": 0
-    }
-  },
-  {
     "user_id": "740721014035660800",
     "name": "kotula69",
     "two_way": 4,
     "incomplete": 0,
-    "pick_total": 5074,
-    "pick_per_trade": 1268.5,
-    "even_total": 4284,
-    "even_per_trade": 1071,
+    "pick_total": 5506,
+    "pick_per_trade": 1376.5,
+    "even_total": 4767,
+    "even_per_trade": 1191.75,
     "style": {
       "label": "Balanced",
       "now_share": 1,
-      "horizon": 294.75,
+      "horizon": 282,
+      "sold_picks_for_players": 0,
+      "sold_players_for_picks": 0
+    }
+  },
+  {
+    "user_id": "1132151393051095040",
+    "name": "Tbow00",
+    "two_way": 1,
+    "incomplete": 0,
+    "pick_total": 1196,
+    "pick_per_trade": 1196,
+    "even_total": 1183,
+    "even_per_trade": 1183,
+    "style": {
+      "label": "Balanced",
+      "now_share": 1,
+      "horizon": 13,
       "sold_picks_for_players": 0,
       "sold_players_for_picks": 0
     }
@@ -55,14 +38,31 @@
     "name": "sbzy11",
     "two_way": 2,
     "incomplete": 0,
-    "pick_total": 2847,
-    "pick_per_trade": 1423.5,
-    "even_total": 2033,
-    "even_per_trade": 1016.5,
+    "pick_total": 2979,
+    "pick_per_trade": 1489.5,
+    "even_total": 2173,
+    "even_per_trade": 1086.5,
     "style": {
       "label": "Win-now",
       "now_share": 1,
-      "horizon": -429.5,
+      "horizon": -452.5,
+      "sold_picks_for_players": 0,
+      "sold_players_for_picks": 0
+    }
+  },
+  {
+    "user_id": "1132552110328983552",
+    "name": "collinmccaskill",
+    "two_way": 2,
+    "incomplete": 0,
+    "pick_total": 1241,
+    "pick_per_trade": 620.5,
+    "even_total": 2012,
+    "even_per_trade": 1006,
+    "style": {
+      "label": "Win-now",
+      "now_share": 1,
+      "horizon": -174,
       "sold_picks_for_players": 0,
       "sold_players_for_picks": 0
     }
@@ -72,14 +72,14 @@
     "name": "fatassmexican",
     "two_way": 3,
     "incomplete": 0,
-    "pick_total": 1150,
-    "pick_per_trade": 383.3333333333333,
-    "even_total": 423,
-    "even_per_trade": 141,
+    "pick_total": 836,
+    "pick_per_trade": 278.6666666666667,
+    "even_total": 207,
+    "even_per_trade": 69,
     "style": {
       "label": "Balanced",
       "now_share": 1,
-      "horizon": 112.66666666666667,
+      "horizon": 80,
       "sold_picks_for_players": 0,
       "sold_players_for_picks": 0
     }
@@ -89,14 +89,14 @@
     "name": "TaylorJohnson16",
     "two_way": 3,
     "incomplete": 0,
-    "pick_total": 108,
-    "pick_per_trade": 36,
-    "even_total": -110,
-    "even_per_trade": -36.666666666666664,
+    "pick_total": 260,
+    "pick_per_trade": 86.66666666666667,
+    "even_total": 78,
+    "even_per_trade": 26,
     "style": {
       "label": "Balanced",
       "now_share": 1,
-      "horizon": 49,
+      "horizon": 55,
       "sold_picks_for_players": 0,
       "sold_players_for_picks": 0
     }
@@ -106,14 +106,14 @@
     "name": "TrumanCooper",
     "two_way": 9,
     "incomplete": 0,
-    "pick_total": 3372,
-    "pick_per_trade": 374.6666666666667,
-    "even_total": -1702,
-    "even_per_trade": -189.11111111111111,
+    "pick_total": 4034,
+    "pick_per_trade": 448.22222222222223,
+    "even_total": -1405,
+    "even_per_trade": -156.11111111111111,
     "style": {
       "label": "Balanced",
       "now_share": 1,
-      "horizon": 187.66666666666666,
+      "horizon": 225.11111111111111,
       "sold_picks_for_players": 0,
       "sold_players_for_picks": 0
     }
@@ -123,10 +123,10 @@
     "name": "Aballers",
     "two_way": 2,
     "incomplete": 0,
-    "pick_total": -4564,
-    "pick_per_trade": -2282,
-    "even_total": -548,
-    "even_per_trade": -274,
+    "pick_total": -4747,
+    "pick_per_trade": -2373.5,
+    "even_total": -685,
+    "even_per_trade": -342.5,
     "style": {
       "label": "Win-now",
       "now_share": 1,
@@ -140,14 +140,14 @@
     "name": "ztrain123",
     "two_way": 5,
     "incomplete": 0,
-    "pick_total": -6162,
-    "pick_per_trade": -1232.4,
-    "even_total": -5182,
-    "even_per_trade": -1036.4,
+    "pick_total": -5830,
+    "pick_per_trade": -1166,
+    "even_total": -5178,
+    "even_per_trade": -1035.6,
     "style": {
-      "label": "Win-now",
+      "label": "Balanced",
       "now_share": 1,
-      "horizon": -63.2,
+      "horizon": 0.8,
       "sold_picks_for_players": 0,
       "sold_players_for_picks": 0
     }
@@ -157,14 +157,14 @@
     "name": "Biff34",
     "two_way": 1,
     "incomplete": 0,
-    "pick_total": -5183,
-    "pick_per_trade": -5183,
-    "even_total": -2914,
-    "even_per_trade": -2914,
+    "pick_total": -5475,
+    "pick_per_trade": -5475,
+    "even_total": -3152,
+    "even_per_trade": -3152,
     "style": {
       "label": "Win-now",
       "now_share": 1,
-      "horizon": -2269,
+      "horizon": -2323,
       "sold_picks_for_players": 0,
       "sold_players_for_picks": 0
     }

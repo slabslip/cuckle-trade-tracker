@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-24",
-  "n": 102,
+  "as_of": "2026-12-25",
+  "n": 90,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -14,13 +14,6 @@
       "injury_status": "Questionable",
       "status": "Active",
       "team": "SF",
-      "pos": "WR"
-    },
-    "2449": {
-      "name": "Stefon Diggs",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "WAS",
       "pos": "WR"
     },
     "2505": {
@@ -44,32 +37,11 @@
       "team": "CLE",
       "pos": "QB"
     },
-    "4033": {
-      "name": "David Njoku",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "LAC",
-      "pos": "TE"
-    },
     "4137": {
       "name": "James Conner",
       "injury_status": "IR",
       "status": "Inactive",
       "team": "ARI",
-      "pos": "RB"
-    },
-    "4147": {
-      "name": "Samaje Perine",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CIN",
-      "pos": "RB"
-    },
-    "4199": {
-      "name": "Aaron Jones Sr.",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "MIN",
       "pos": "RB"
     },
     "4866": {
@@ -99,13 +71,6 @@
       "status": "Active",
       "team": "PIT",
       "pos": "QB"
-    },
-    "5850": {
-      "name": "Josh Jacobs",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "GB",
-      "pos": "RB"
     },
     "5854": {
       "name": "Drew Lock",
@@ -142,13 +107,6 @@
       "team": "WAS",
       "pos": "WR"
     },
-    "6770": {
-      "name": "Joe Burrow",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CIN",
-      "pos": "QB"
-    },
     "6803": {
       "name": "Brandon Aiyuk",
       "injury_status": "Questionable",
@@ -183,13 +141,6 @@
       "status": "Active",
       "team": "NYG",
       "pos": "WR"
-    },
-    "7523": {
-      "name": "Trevor Lawrence",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "JAX",
-      "pos": "QB"
     },
     "7547": {
       "name": "Amon-Ra St. Brown",
@@ -263,7 +214,7 @@
     },
     "8135": {
       "name": "Treylon Burks",
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "status": "Active",
       "team": "WAS",
       "pos": "WR"
@@ -273,13 +224,6 @@
       "injury_status": "IR",
       "status": "Inactive",
       "team": "IND",
-      "pos": "WR"
-    },
-    "8167": {
-      "name": "Christian Watson",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "GB",
       "pos": "WR"
     },
     "8188": {
@@ -345,16 +289,9 @@
       "team": "LAR",
       "pos": "WR"
     },
-    "9501": {
-      "name": "DeMario Douglas",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "NE",
-      "pos": "WR"
-    },
     "9502": {
       "name": "Tank Dell",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "HOU",
       "pos": "WR"
@@ -375,16 +312,9 @@
     },
     "9753": {
       "name": "Zach Charbonnet",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "SEA",
-      "pos": "RB"
-    },
-    "10219": {
-      "name": "Chris Rodriguez Jr.",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "JAX",
       "pos": "RB"
     },
     "10222": {
@@ -450,13 +380,6 @@
       "team": "ARI",
       "pos": "RB"
     },
-    "11604": {
-      "name": "Brock Bowers",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "LV",
-      "pos": "TE"
-    },
     "11610": {
       "name": "Malik Washington",
       "injury_status": "IR",
@@ -484,6 +407,13 @@
       "status": "Active",
       "team": "MIA",
       "pos": "RB"
+    },
+    "11646": {
+      "name": "Jalen Coker",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "CAR",
+      "pos": "WR"
     },
     "11647": {
       "name": "Kimani Vidal",
@@ -625,13 +555,6 @@
       "team": "TEN",
       "pos": "WR"
     },
-    "13281": {
-      "name": "Jordyn Tyson",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "NO",
-      "pos": "WR"
-    },
     "13286": {
       "name": "Jadarian Price",
       "injury_status": "IR",
@@ -641,8 +564,8 @@
     },
     "13287": {
       "name": "Jeremiyah Love",
-      "injury_status": "IR",
-      "status": "Inactive",
+      "injury_status": "Questionable",
+      "status": "Active",
       "team": "ARI",
       "pos": "RB"
     },
@@ -651,13 +574,6 @@
       "injury_status": "Questionable",
       "status": "Active",
       "team": "CLE",
-      "pos": "WR"
-    },
-    "13301": {
-      "name": "Antonio Williams",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "WAS",
       "pos": "WR"
     },
     "13307": {

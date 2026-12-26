@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-25",
-  "n": 30,
+  "as_of": "2026-12-26",
+  "n": 25,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -11,14 +11,14 @@
     },
     "2216": {
       "name": "Mike Evans",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "SF",
       "pos": "WR"
     },
     "2505": {
       "name": "Darren Waller",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "status": "Active",
       "team": "CAR",
       "pos": "TE"
@@ -46,7 +46,7 @@
     },
     "5872": {
       "name": "Deebo Samuel Sr.",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "SF",
       "pos": "WR"
@@ -57,13 +57,6 @@
       "status": "Active",
       "team": "DET",
       "pos": "WR"
-    },
-    "7553": {
-      "name": "Kyle Pitts Sr.",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "ATL",
-      "pos": "TE"
     },
     "7600": {
       "name": "Pat Freiermuth",
@@ -81,7 +74,7 @@
     },
     "8112": {
       "name": "Drake London",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "ATL",
       "pos": "WR"
@@ -95,7 +88,7 @@
     },
     "9482": {
       "name": "Michael Mayer",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "LV",
       "pos": "TE"
@@ -123,7 +116,7 @@
     },
     "9509": {
       "name": "Bijan Robinson",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "ATL",
       "pos": "RB"
@@ -144,7 +137,7 @@
     },
     "11584": {
       "name": "Bucky Irving",
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "status": "Active",
       "team": "TB",
       "pos": "RB"
@@ -163,46 +156,18 @@
       "team": "HOU",
       "pos": "RB"
     },
-    "12490": {
-      "name": "Bhayshul Tuten",
-      "injury_status": "Questionable",
+    "12534": {
+      "name": "Kyle Monangai",
+      "injury_status": "Out",
       "status": "Active",
-      "team": "JAX",
-      "pos": "RB"
-    },
-    "12495": {
-      "name": "Ollie Gordon II",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "MIA",
-      "pos": "RB"
-    },
-    "12512": {
-      "name": "Quinshon Judkins",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CLE",
+      "team": "CHI",
       "pos": "RB"
     },
     "13279": {
       "name": "Carnell Tate",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "TEN",
-      "pos": "WR"
-    },
-    "13287": {
-      "name": "Jeremiyah Love",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "ARI",
-      "pos": "RB"
-    },
-    "13298": {
-      "name": "KC Concepcion Jr.",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CLE",
       "pos": "WR"
     },
     "13968": {

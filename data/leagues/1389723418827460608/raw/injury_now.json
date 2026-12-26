@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-26",
-  "n": 25,
+  "n": 27,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -36,6 +36,13 @@
       "status": "Inactive",
       "team": "BAL",
       "pos": "QB"
+    },
+    "4983": {
+      "name": "DJ Moore",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "BUF",
+      "pos": "WR"
     },
     "5859": {
       "name": "A.J. Brown",
@@ -127,6 +134,13 @@
       "status": "Active",
       "team": "SEA",
       "pos": "RB"
+    },
+    "10236": {
+      "name": "Dalton Kincaid",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "BUF",
+      "pos": "TE"
     },
     "11564": {
       "name": "Drake Maye",

@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-27",
-  "n": 91,
+  "n": 90,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -18,7 +18,7 @@
     },
     "2505": {
       "name": "Darren Waller",
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "status": "Active",
       "team": "CAR",
       "pos": "TE"
@@ -36,13 +36,6 @@
       "status": "Inactive",
       "team": "CLE",
       "pos": "QB"
-    },
-    "4033": {
-      "name": "David Njoku",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "LAC",
-      "pos": "TE"
     },
     "4137": {
       "name": "James Conner",
@@ -183,13 +176,6 @@
       "status": "Active",
       "team": "PIT",
       "pos": "TE"
-    },
-    "7611": {
-      "name": "Rhamondre Stevenson",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "NE",
-      "pos": "RB"
     },
     "8110": {
       "name": "Jake Ferguson",
@@ -352,13 +338,6 @@
       "team": "BUF",
       "pos": "TE"
     },
-    "11292": {
-      "name": "Tommy DeVito",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "NE",
-      "pos": "QB"
-    },
     "11557": {
       "name": "Joe Milton",
       "injury_status": "IR",
@@ -421,20 +400,6 @@
       "status": "Inactive",
       "team": "SF",
       "pos": "WR"
-    },
-    "11646": {
-      "name": "Jalen Coker",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CAR",
-      "pos": "WR"
-    },
-    "11647": {
-      "name": "Kimani Vidal",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "LAC",
-      "pos": "RB"
     },
     "11648": {
       "name": "Kedon Slovis",
@@ -576,6 +541,20 @@
       "team": "SEA",
       "pos": "RB"
     },
+    "13302": {
+      "name": "Adam Randall",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "BAL",
+      "pos": "RB"
+    },
+    "13306": {
+      "name": "Taylen Green",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "CLE",
+      "pos": "QB"
+    },
     "13307": {
       "name": "Marlin Klein",
       "injury_status": "Out",
@@ -618,6 +597,13 @@
       "team": "SF",
       "pos": "WR"
     },
+    "13423": {
+      "name": "Eli Heidenreich",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "PIT",
+      "pos": "RB"
+    },
     "13477": {
       "name": "Colbie Young",
       "injury_status": "Out",
@@ -631,6 +617,13 @@
       "status": "Active",
       "team": "NO",
       "pos": "WR"
+    },
+    "13602": {
+      "name": "Jack Strand",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "ATL",
+      "pos": "QB"
     },
     "13726": {
       "name": "Camden Brown",

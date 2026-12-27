@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-26",
-  "n": 90,
+  "as_of": "2026-12-27",
+  "n": 91,
   "players": {
     "2133": {
       "name": "Davante Adams",
@@ -123,7 +123,7 @@
     },
     "6803": {
       "name": "Brandon Aiyuk",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "WAS",
       "pos": "WR"
@@ -151,7 +151,7 @@
     },
     "7090": {
       "name": "Darnell Mooney",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "NYG",
       "pos": "WR"
@@ -179,7 +179,7 @@
     },
     "7600": {
       "name": "Pat Freiermuth",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "PIT",
       "pos": "TE"
@@ -256,7 +256,7 @@
     },
     "9224": {
       "name": "Chase Brown",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "CIN",
       "pos": "RB"
@@ -267,6 +267,13 @@
       "status": "Inactive",
       "team": "MIA",
       "pos": "RB"
+    },
+    "9229": {
+      "name": "Anthony Richardson Sr.",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "IND",
+      "pos": "QB"
     },
     "9482": {
       "name": "Michael Mayer",
@@ -613,7 +620,7 @@
     },
     "13477": {
       "name": "Colbie Young",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "CIN",
       "pos": "WR"
@@ -627,7 +634,7 @@
     },
     "13726": {
       "name": "Camden Brown",
-      "injury_status": "Out",
+      "injury_status": "IR",
       "status": "Active",
       "team": "DAL",
       "pos": "WR"

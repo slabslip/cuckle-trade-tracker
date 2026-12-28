@@ -1,7 +1,14 @@
 {
-  "as_of": "2026-12-27",
-  "n": 90,
+  "as_of": "2026-12-28",
+  "n": 96,
   "players": {
+    "1373": {
+      "name": "Geno Smith",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "NYJ",
+      "pos": "QB"
+    },
     "2133": {
       "name": "Davante Adams",
       "injury_status": "IR",
@@ -217,6 +224,13 @@
       "injury_status": "IR",
       "status": "Inactive",
       "team": "IND",
+      "pos": "WR"
+    },
+    "8146": {
+      "name": "Garrett Wilson",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "NYJ",
       "pos": "WR"
     },
     "8188": {
@@ -480,7 +494,7 @@
     },
     "12530": {
       "name": "Travis Hunter",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "JAX",
       "pos": "DB"
@@ -504,6 +518,13 @@
       "injury_status": "IR",
       "status": "Inactive",
       "team": "TEN",
+      "pos": "WR"
+    },
+    "12541": {
+      "name": "Dont'e Thornton Jr.",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "LV",
       "pos": "WR"
     },
     "12544": {
@@ -548,6 +569,13 @@
       "team": "BAL",
       "pos": "RB"
     },
+    "13305": {
+      "name": "Mike Washington Jr.",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "LV",
+      "pos": "RB"
+    },
     "13306": {
       "name": "Taylen Green",
       "injury_status": "Out",
@@ -561,6 +589,13 @@
       "status": "Active",
       "team": "HOU",
       "pos": "TE"
+    },
+    "13346": {
+      "name": "Denzel Boston",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "CLE",
+      "pos": "WR"
     },
     "13347": {
       "name": "Demond Claiborne",
@@ -589,6 +624,13 @@
       "status": "Active",
       "team": "BUF",
       "pos": "WR"
+    },
+    "13404": {
+      "name": "Garrett Nussmeier",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "KC",
+      "pos": "QB"
     },
     "13417": {
       "name": "De'Zhaun Stribling",

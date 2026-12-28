@@ -1,7 +1,14 @@
 {
-  "as_of": "2026-12-27",
-  "n": 26,
+  "as_of": "2026-12-28",
+  "n": 30,
   "players": {
+    "1373": {
+      "name": "Geno Smith",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "NYJ",
+      "pos": "QB"
+    },
     "2133": {
       "name": "Davante Adams",
       "injury_status": "IR",
@@ -77,6 +84,13 @@
       "injury_status": "Out",
       "status": "Active",
       "team": "ATL",
+      "pos": "WR"
+    },
+    "8146": {
+      "name": "Garrett Wilson",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "NYJ",
       "pos": "WR"
     },
     "9224": {
@@ -175,6 +189,20 @@
       "injury_status": "Out",
       "status": "Active",
       "team": "TEN",
+      "pos": "WR"
+    },
+    "13305": {
+      "name": "Mike Washington Jr.",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "LV",
+      "pos": "RB"
+    },
+    "13346": {
+      "name": "Denzel Boston",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "CLE",
       "pos": "WR"
     },
     "13968": {

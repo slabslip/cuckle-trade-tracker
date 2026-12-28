@@ -5601,8 +5601,8 @@
       "drafted_by": "sbzy11",
       "startup": false,
       "pick_cost": 1051,
-      "player_today": 0,
-      "surplus": -1051,
+      "player_today": 1798,
+      "surplus": 747,
       "flag": "priced_as_2027r5"
     },
     {
@@ -6991,8 +6991,8 @@
       "name": "sbzy11",
       "used": 30,
       "graded": 28,
-      "surplus": 61142,
-      "per_pick": 2183.6428571428573,
+      "surplus": 62940,
+      "per_pick": 2247.8571428571427,
       "best": {
         "player": "James Cook",
         "season": "2025",

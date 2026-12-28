@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-28",
-  "n": 96,
+  "n": 100,
   "players": {
     "1373": {
       "name": "Geno Smith",
@@ -121,6 +121,13 @@
       "team": "WAS",
       "pos": "WR"
     },
+    "6786": {
+      "name": "CeeDee Lamb",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "DAL",
+      "pos": "WR"
+    },
     "6803": {
       "name": "Brandon Aiyuk",
       "injury_status": "Out",
@@ -232,6 +239,13 @@
       "status": "Active",
       "team": "NYJ",
       "pos": "WR"
+    },
+    "8161": {
+      "name": "Malik Willis",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "MIA",
+      "pos": "QB"
     },
     "8188": {
       "name": "Tyquan Thornton",
@@ -406,6 +420,13 @@
       "injury_status": "IR",
       "status": "Inactive",
       "team": "CAR",
+      "pos": "WR"
+    },
+    "11631": {
+      "name": "Brian Thomas Jr.",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "JAX",
       "pos": "WR"
     },
     "11638": {
@@ -616,6 +637,13 @@
       "injury_status": "IR",
       "status": "Inactive",
       "team": "LAC",
+      "pos": "WR"
+    },
+    "13394": {
+      "name": "Josh Cameron",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "JAX",
       "pos": "WR"
     },
     "13402": {

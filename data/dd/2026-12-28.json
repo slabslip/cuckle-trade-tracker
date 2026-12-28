@@ -1,0 +1,5598 @@
+{
+  "as_of": "2026-12-28",
+  "source": "dynastydealer",
+  "format": "superflex",
+  "fetched_at": "2026-12-28T20:55:32.746Z",
+  "url": "https://www.dynastydealer.com/api/player-values?perSlot=true",
+  "players": [
+    {
+      "name": "Jahmyr Gibbs",
+      "sleeper_id": "9221",
+      "pos": "RB",
+      "team": "DET",
+      "age": 24,
+      "value": 10000,
+      "current_value": 10000
+    },
+    {
+      "name": "Jaxon Smith-Njigba",
+      "sleeper_id": "9488",
+      "pos": "WR",
+      "team": "SEA",
+      "age": 24,
+      "value": 9764,
+      "current_value": 9764
+    },
+    {
+      "name": "Josh Allen",
+      "sleeper_id": "4984",
+      "pos": "QB",
+      "team": "BUF",
+      "age": 30,
+      "value": 9303,
+      "current_value": 9303
+    },
+    {
+      "name": "Ja'Marr Chase",
+      "sleeper_id": "7564",
+      "pos": "WR",
+      "team": "CIN",
+      "age": 26,
+      "value": 9221,
+      "current_value": 9186
+    },
+    {
+      "name": "Bijan Robinson",
+      "sleeper_id": "9509",
+      "pos": "RB",
+      "team": "ATL",
+      "age": 24,
+      "value": 8936,
+      "current_value": 8936
+    },
+    {
+      "name": "Caleb Williams",
+      "sleeper_id": "11560",
+      "pos": "QB",
+      "team": "CHI",
+      "age": 25,
+      "value": 8732,
+      "current_value": 8732
+    },
+    {
+      "name": "Joe Burrow",
+      "sleeper_id": "6770",
+      "pos": "QB",
+      "team": "CIN",
+      "age": 30,
+      "value": 8441,
+      "current_value": 8441
+    },
+    {
+      "name": "2027 Pick 1.01",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 8373,
+      "current_value": 8373,
+      "pick_key": "pickval:2027:1:Early"
+    },
+    {
+      "name": "Brock Bowers",
+      "sleeper_id": "11604",
+      "pos": "TE",
+      "team": "LV",
+      "age": 24,
+      "value": 8499,
+      "current_value": 8337
+    },
+    {
+      "name": "CeeDee Lamb",
+      "sleeper_id": "6786",
+      "pos": "WR",
+      "team": "DAL",
+      "age": 27,
+      "value": 8254,
+      "current_value": 8254
+    },
+    {
+      "name": "Trey McBride",
+      "sleeper_id": "8130",
+      "pos": "TE",
+      "team": "ARI",
+      "age": 27,
+      "value": 8053,
+      "current_value": 8053
+    },
+    {
+      "name": "Malik Nabers",
+      "sleeper_id": "11632",
+      "pos": "WR",
+      "team": "NYG",
+      "age": 23,
+      "value": 7890,
+      "current_value": 7890
+    },
+    {
+      "name": "Amon-Ra St. Brown",
+      "sleeper_id": "7547",
+      "pos": "WR",
+      "team": "DET",
+      "age": 27,
+      "value": 7806,
+      "current_value": 7806
+    },
+    {
+      "name": "Justin Jefferson",
+      "sleeper_id": "6794",
+      "pos": "WR",
+      "team": "MIN",
+      "age": 27,
+      "value": 7714,
+      "current_value": 7714
+    },
+    {
+      "name": "Drake Maye",
+      "sleeper_id": "11564",
+      "pos": "QB",
+      "team": "NE",
+      "age": 24,
+      "value": 7708,
+      "current_value": 7708
+    },
+    {
+      "name": "Brock Purdy",
+      "sleeper_id": "8183",
+      "pos": "QB",
+      "team": "SF",
+      "age": 27,
+      "value": 7760,
+      "current_value": 7657
+    },
+    {
+      "name": "2027 Round 1 Early",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 7648,
+      "current_value": 7648,
+      "pick_key": "pickval:2027:1:Early"
+    },
+    {
+      "name": "Puka Nacua",
+      "sleeper_id": "9493",
+      "pos": "WR",
+      "team": "LAR",
+      "age": 25,
+      "value": 7618,
+      "current_value": 7618
+    },
+    {
+      "name": "2027 Pick 1.02",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 7617,
+      "current_value": 7617,
+      "pick_key": "pickval:2027:1:Early"
+    },
+    {
+      "name": "Kenneth Walker III",
+      "sleeper_id": "8151",
+      "pos": "RB",
+      "team": "KC",
+      "age": 26,
+      "value": 7399,
+      "current_value": 7399
+    },
+    {
+      "name": "2027 Pick 1.03",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 7371,
+      "current_value": 7371,
+      "pick_key": "pickval:2027:1:Early"
+    },
+    {
+      "name": "2027 Pick 1.04",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 7232,
+      "current_value": 7232,
+      "pick_key": "pickval:2027:1:Early"
+    },
+    {
+      "name": "Trevor Lawrence",
+      "sleeper_id": "7523",
+      "pos": "QB",
+      "team": "JAX",
+      "age": 27,
+      "value": 7161,
+      "current_value": 7161
+    },
+    {
+      "name": "Patrick Mahomes",
+      "sleeper_id": "4046",
+      "pos": "QB",
+      "team": "KC",
+      "age": 31,
+      "value": 6998,
+      "current_value": 6998
+    },
+    {
+      "name": "Matthew Golden",
+      "sleeper_id": "12501",
+      "pos": "WR",
+      "team": "GB",
+      "age": 23,
+      "value": 6923,
+      "current_value": 6923
+    },
+    {
+      "name": "Jeremiyah Love",
+      "sleeper_id": "13287",
+      "pos": "RB",
+      "team": "ARI",
+      "age": 21,
+      "value": 6903,
+      "current_value": 6903
+    },
+    {
+      "name": "Jayden Daniels",
+      "sleeper_id": "11566",
+      "pos": "QB",
+      "team": "WAS",
+      "age": 26,
+      "value": 6900,
+      "current_value": 6900
+    },
+    {
+      "name": "James Cook III",
+      "sleeper_id": "8138",
+      "pos": "RB",
+      "team": "BUF",
+      "age": 27,
+      "value": 6866,
+      "current_value": 6866
+    },
+    {
+      "name": "Tetairoa McMillan",
+      "sleeper_id": "12526",
+      "pos": "WR",
+      "team": "CAR",
+      "age": 23,
+      "value": 6852,
+      "current_value": 6852
+    },
+    {
+      "name": "Lamar Jackson",
+      "sleeper_id": "4881",
+      "pos": "QB",
+      "team": "BAL",
+      "age": 29,
+      "value": 6730,
+      "current_value": 6730
+    },
+    {
+      "name": "Drake London",
+      "sleeper_id": "8112",
+      "pos": "WR",
+      "team": "ATL",
+      "age": 25,
+      "value": 6674,
+      "current_value": 6674
+    },
+    {
+      "name": "2027 Pick 1.05",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 6647,
+      "current_value": 6647,
+      "pick_key": "pickval:2027:1:Mid"
+    },
+    {
+      "name": "Carnell Tate",
+      "sleeper_id": "13279",
+      "pos": "WR",
+      "team": "TEN",
+      "age": 21,
+      "value": 6633,
+      "current_value": 6633
+    },
+    {
+      "name": "Chris Olave",
+      "sleeper_id": "8144",
+      "pos": "WR",
+      "team": "NO",
+      "age": 26,
+      "value": 6545,
+      "current_value": 6545
+    },
+    {
+      "name": "Jordan Love",
+      "sleeper_id": "6804",
+      "pos": "QB",
+      "team": "GB",
+      "age": 28,
+      "value": 6942,
+      "current_value": 6518
+    },
+    {
+      "name": "Parker Washington",
+      "sleeper_id": "9487",
+      "pos": "WR",
+      "team": "JAX",
+      "age": 24,
+      "value": 6337,
+      "current_value": 6337
+    },
+    {
+      "name": "Dak Prescott",
+      "sleeper_id": "3294",
+      "pos": "QB",
+      "team": "DAL",
+      "age": 33,
+      "value": 6306,
+      "current_value": 6306
+    },
+    {
+      "name": "Ashton Jeanty",
+      "sleeper_id": "12527",
+      "pos": "RB",
+      "team": "LV",
+      "age": 23,
+      "value": 6947,
+      "current_value": 6288
+    },
+    {
+      "name": "Jonathan Taylor",
+      "sleeper_id": "6813",
+      "pos": "RB",
+      "team": "IND",
+      "age": 27,
+      "value": 6206,
+      "current_value": 6206
+    },
+    {
+      "name": "2027 Pick 1.06",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 6193,
+      "current_value": 6193,
+      "pick_key": "pickval:2027:1:Mid"
+    },
+    {
+      "name": "2027 Pick 1.07",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 6193,
+      "current_value": 6193,
+      "pick_key": "pickval:2027:1:Mid"
+    },
+    {
+      "name": "2027 Round 1 Mid",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 6165,
+      "current_value": 6165,
+      "pick_key": "pickval:2027:1:Mid"
+    },
+    {
+      "name": "Christian McCaffrey",
+      "sleeper_id": "4034",
+      "pos": "RB",
+      "team": "SF",
+      "age": 30,
+      "value": 6163,
+      "current_value": 6163
+    },
+    {
+      "name": "Zay Flowers",
+      "sleeper_id": "9997",
+      "pos": "WR",
+      "team": "BAL",
+      "age": 26,
+      "value": 6424,
+      "current_value": 6123
+    },
+    {
+      "name": "2028 Round 1 Early",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 6117,
+      "current_value": 6117,
+      "pick_key": "pickval:2028:1:Early"
+    },
+    {
+      "name": "C.J. Stroud",
+      "sleeper_id": "9758",
+      "pos": "QB",
+      "team": "HOU",
+      "age": 25,
+      "value": 6748,
+      "current_value": 6116
+    },
+    {
+      "name": "Chuba Hubbard",
+      "sleeper_id": "7594",
+      "pos": "RB",
+      "team": "CAR",
+      "age": 27,
+      "value": 6108,
+      "current_value": 6108
+    },
+    {
+      "name": "Harold Fannin Jr.",
+      "sleeper_id": "12506",
+      "pos": "TE",
+      "team": "CLE",
+      "age": 22,
+      "value": 6071,
+      "current_value": 6071
+    },
+    {
+      "name": "Christian Watson",
+      "sleeper_id": "8167",
+      "pos": "WR",
+      "team": "GB",
+      "age": 27,
+      "value": 6253,
+      "current_value": 6050
+    },
+    {
+      "name": "George Pickens",
+      "sleeper_id": "8137",
+      "pos": "WR",
+      "team": "DAL",
+      "age": 25,
+      "value": 6041,
+      "current_value": 6041
+    },
+    {
+      "name": "Fernando Mendoza",
+      "sleeper_id": "13269",
+      "pos": "QB",
+      "team": "LV",
+      "age": 23,
+      "value": 6650,
+      "current_value": 5985
+    },
+    {
+      "name": "Luther Burden III",
+      "sleeper_id": "12519",
+      "pos": "WR",
+      "team": "CHI",
+      "age": 23,
+      "value": 5979,
+      "current_value": 5979
+    },
+    {
+      "name": "Colston Loveland",
+      "sleeper_id": "12517",
+      "pos": "TE",
+      "team": "CHI",
+      "age": 22,
+      "value": 5963,
+      "current_value": 5963
+    },
+    {
+      "name": "Bhayshul Tuten",
+      "sleeper_id": "12490",
+      "pos": "RB",
+      "team": "JAX",
+      "age": 23,
+      "value": 5875,
+      "current_value": 5875
+    },
+    {
+      "name": "Nico Collins",
+      "sleeper_id": "7569",
+      "pos": "WR",
+      "team": "HOU",
+      "age": 27,
+      "value": 5852,
+      "current_value": 5852
+    },
+    {
+      "name": "Tee Higgins",
+      "sleeper_id": "6801",
+      "pos": "WR",
+      "team": "CIN",
+      "age": 27,
+      "value": 6157,
+      "current_value": 5842
+    },
+    {
+      "name": "Isaiah Likely",
+      "sleeper_id": "8131",
+      "pos": "TE",
+      "team": "NYG",
+      "age": 26,
+      "value": 5825,
+      "current_value": 5825
+    },
+    {
+      "name": "De'Von Achane",
+      "sleeper_id": "9226",
+      "pos": "RB",
+      "team": "MIA",
+      "age": 25,
+      "value": 5808,
+      "current_value": 5808
+    },
+    {
+      "name": "Jared Goff",
+      "sleeper_id": "3163",
+      "pos": "QB",
+      "team": "DET",
+      "age": 32,
+      "value": 5903,
+      "current_value": 5795
+    },
+    {
+      "name": "Bryce Young",
+      "sleeper_id": "9228",
+      "pos": "QB",
+      "team": "CAR",
+      "age": 25,
+      "value": 6020,
+      "current_value": 5789
+    },
+    {
+      "name": "Garrett Wilson",
+      "sleeper_id": "8146",
+      "pos": "WR",
+      "team": "NYJ",
+      "age": 26,
+      "value": 5709,
+      "current_value": 5709
+    },
+    {
+      "name": "2027 Pick 1.08",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 5626,
+      "current_value": 5626,
+      "pick_key": "pickval:2027:1:Late"
+    },
+    {
+      "name": "Cam Ward",
+      "sleeper_id": "12522",
+      "pos": "QB",
+      "team": "TEN",
+      "age": 24,
+      "value": 6046,
+      "current_value": 5625
+    },
+    {
+      "name": "Bo Nix",
+      "sleeper_id": "11563",
+      "pos": "QB",
+      "team": "DEN",
+      "age": 26,
+      "value": 5550,
+      "current_value": 5550
+    },
+    {
+      "name": "Rome Odunze",
+      "sleeper_id": "11620",
+      "pos": "WR",
+      "team": "CHI",
+      "age": 24,
+      "value": 5541,
+      "current_value": 5541
+    },
+    {
+      "name": "Omarion Hampton",
+      "sleeper_id": "12507",
+      "pos": "RB",
+      "team": "LAC",
+      "age": 23,
+      "value": 5528,
+      "current_value": 5528
+    },
+    {
+      "name": "Tyler Warren",
+      "sleeper_id": "12518",
+      "pos": "TE",
+      "team": "IND",
+      "age": 24,
+      "value": 5515,
+      "current_value": 5515
+    },
+    {
+      "name": "Jonah Coleman",
+      "sleeper_id": "13345",
+      "pos": "RB",
+      "team": "DEN",
+      "age": 23,
+      "value": 5861,
+      "current_value": 5423
+    },
+    {
+      "name": "2029 Round 1 Early",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 5404,
+      "current_value": 5404,
+      "pick_key": "pickval:2029:1:Early"
+    },
+    {
+      "name": "Javonte Williams",
+      "sleeper_id": "7588",
+      "pos": "RB",
+      "team": "DAL",
+      "age": 26,
+      "value": 5399,
+      "current_value": 5399
+    },
+    {
+      "name": "Jordyn Tyson",
+      "sleeper_id": "13281",
+      "pos": "WR",
+      "team": "NO",
+      "age": 22,
+      "value": 5221,
+      "current_value": 5392
+    },
+    {
+      "name": "2028 Round 1 Mid",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 5347,
+      "current_value": 5347,
+      "pick_key": "pickval:2028:1:Mid"
+    },
+    {
+      "name": "Blake Corum",
+      "sleeper_id": "11586",
+      "pos": "RB",
+      "team": "LAR",
+      "age": 26,
+      "value": 5335,
+      "current_value": 5335
+    },
+    {
+      "name": "Jaxson Dart",
+      "sleeper_id": "12508",
+      "pos": "QB",
+      "team": "NYG",
+      "age": 23,
+      "value": 5873,
+      "current_value": 5300
+    },
+    {
+      "name": "DeVonta Smith",
+      "sleeper_id": "7525",
+      "pos": "WR",
+      "team": "PHI",
+      "age": 28,
+      "value": 5281,
+      "current_value": 5281
+    },
+    {
+      "name": "KC Concepcion Jr.",
+      "sleeper_id": "13298",
+      "pos": "WR",
+      "team": "CLE",
+      "age": 22,
+      "value": 5265,
+      "current_value": 5265
+    },
+    {
+      "name": "Justin Herbert",
+      "sleeper_id": "6797",
+      "pos": "QB",
+      "team": "LAC",
+      "age": 28,
+      "value": 5773,
+      "current_value": 5196
+    },
+    {
+      "name": "Jalen Hurts",
+      "sleeper_id": "6904",
+      "pos": "QB",
+      "team": "PHI",
+      "age": 28,
+      "value": 5117,
+      "current_value": 5117
+    },
+    {
+      "name": "Jameson Williams",
+      "sleeper_id": "8148",
+      "pos": "WR",
+      "team": "DET",
+      "age": 25,
+      "value": 5094,
+      "current_value": 5094
+    },
+    {
+      "name": "Sam LaPorta",
+      "sleeper_id": "10859",
+      "pos": "TE",
+      "team": "DET",
+      "age": 25,
+      "value": 5060,
+      "current_value": 5060
+    },
+    {
+      "name": "Bucky Irving",
+      "sleeper_id": "11584",
+      "pos": "RB",
+      "team": "TB",
+      "age": 24,
+      "value": 5003,
+      "current_value": 5003
+    },
+    {
+      "name": "Ladd McConkey",
+      "sleeper_id": "11635",
+      "pos": "WR",
+      "team": "LAC",
+      "age": 25,
+      "value": 4880,
+      "current_value": 4880
+    },
+    {
+      "name": "2027 Pick 1.09",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 4845,
+      "current_value": 4845,
+      "pick_key": "pickval:2027:1:Late"
+    },
+    {
+      "name": "Breece Hall",
+      "sleeper_id": "8155",
+      "pos": "RB",
+      "team": "NYJ",
+      "age": 25,
+      "value": 4828,
+      "current_value": 4828
+    },
+    {
+      "name": "2027 Pick 1.10",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 4807,
+      "current_value": 4807,
+      "pick_key": "pickval:2027:1:Late"
+    },
+    {
+      "name": "D'Andre Swift",
+      "sleeper_id": "6790",
+      "pos": "RB",
+      "team": "CHI",
+      "age": 27,
+      "value": 4766,
+      "current_value": 4766
+    },
+    {
+      "name": "2027 Round 1 Late",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 4747,
+      "current_value": 4747,
+      "pick_key": "pickval:2027:1:Late"
+    },
+    {
+      "name": "2027 Pick 1.11",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 4744,
+      "current_value": 4744,
+      "pick_key": "pickval:2027:1:Late"
+    },
+    {
+      "name": "Emeka Egbuka",
+      "sleeper_id": "12514",
+      "pos": "WR",
+      "team": "TB",
+      "age": 24,
+      "value": 4744,
+      "current_value": 4744
+    },
+    {
+      "name": "2029 Round 1 Mid",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 4723,
+      "current_value": 4723,
+      "pick_key": "pickval:2029:1:Mid"
+    },
+    {
+      "name": "George Kittle",
+      "sleeper_id": "4217",
+      "pos": "TE",
+      "team": "SF",
+      "age": 33,
+      "value": 4633,
+      "current_value": 4633
+    },
+    {
+      "name": "2028 Round 1 Late",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 4610,
+      "current_value": 4610,
+      "pick_key": "pickval:2028:1:Late"
+    },
+    {
+      "name": "2027 Pick 1.12",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 4593,
+      "current_value": 4593,
+      "pick_key": "pickval:2027:1:Late"
+    },
+    {
+      "name": "Cam Skattebo",
+      "sleeper_id": "12481",
+      "pos": "RB",
+      "team": "NYG",
+      "age": 24,
+      "value": 4259,
+      "current_value": 4499
+    },
+    {
+      "name": "Quinshon Judkins",
+      "sleeper_id": "12512",
+      "pos": "RB",
+      "team": "CLE",
+      "age": 23,
+      "value": 4496,
+      "current_value": 4496
+    },
+    {
+      "name": "2027 Pick 2.01",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 4479,
+      "current_value": 4479,
+      "pick_key": "pickval:2027:2:Early"
+    },
+    {
+      "name": "2027 Pick 2.02",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 4479,
+      "current_value": 4479,
+      "pick_key": "pickval:2027:2:Early"
+    },
+    {
+      "name": "2027 Pick 2.03",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 4479,
+      "current_value": 4479,
+      "pick_key": "pickval:2027:2:Early"
+    },
+    {
+      "name": "2027 Round 2 Early",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 4454,
+      "current_value": 4454,
+      "pick_key": "pickval:2027:2:Early"
+    },
+    {
+      "name": "Makai Lemon",
+      "sleeper_id": "13294",
+      "pos": "WR",
+      "team": "PHI",
+      "age": 22,
+      "value": 4441,
+      "current_value": 4441
+    },
+    {
+      "name": "2027 Pick 2.04",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 4377,
+      "current_value": 4377,
+      "pick_key": "pickval:2027:2:Early"
+    },
+    {
+      "name": "2027 Pick 2.05",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 4377,
+      "current_value": 4377,
+      "pick_key": "pickval:2027:2:Mid"
+    },
+    {
+      "name": "Zach Charbonnet",
+      "sleeper_id": "9753",
+      "pos": "RB",
+      "team": "SEA",
+      "age": 25,
+      "value": 4336,
+      "current_value": 4336
+    },
+    {
+      "name": "Chase Brown",
+      "sleeper_id": "9224",
+      "pos": "RB",
+      "team": "CIN",
+      "age": 26,
+      "value": 4287,
+      "current_value": 4287
+    },
+    {
+      "name": "Denzel Boston",
+      "sleeper_id": "13346",
+      "pos": "WR",
+      "team": "CLE",
+      "age": 23,
+      "value": 4240,
+      "current_value": 4240
+    },
+    {
+      "name": "Sam Darnold",
+      "sleeper_id": "4943",
+      "pos": "QB",
+      "team": "SEA",
+      "age": 29,
+      "value": 4190,
+      "current_value": 4190
+    },
+    {
+      "name": "Baker Mayfield",
+      "sleeper_id": "4892",
+      "pos": "QB",
+      "team": "TB",
+      "age": 31,
+      "value": 4169,
+      "current_value": 4169
+    },
+    {
+      "name": "Tyler Shough",
+      "sleeper_id": "12545",
+      "pos": "QB",
+      "team": "NO",
+      "age": 27,
+      "value": 4339,
+      "current_value": 4167
+    },
+    {
+      "name": "Tucker Kraft",
+      "sleeper_id": "9484",
+      "pos": "TE",
+      "team": "GB",
+      "age": 26,
+      "value": 4157,
+      "current_value": 4157
+    },
+    {
+      "name": "Pat Bryant",
+      "sleeper_id": "12492",
+      "pos": "WR",
+      "team": "DEN",
+      "age": 24,
+      "value": 4141,
+      "current_value": 4141
+    },
+    {
+      "name": "Jadarian Price",
+      "sleeper_id": "13286",
+      "pos": "RB",
+      "team": "SEA",
+      "age": 23,
+      "value": 4120,
+      "current_value": 4120
+    },
+    {
+      "name": "Kyren Williams",
+      "sleeper_id": "8150",
+      "pos": "RB",
+      "team": "LAR",
+      "age": 26,
+      "value": 4107,
+      "current_value": 4107
+    },
+    {
+      "name": "Kenyon Sadiq",
+      "sleeper_id": "13330",
+      "pos": "TE",
+      "team": "NYJ",
+      "age": 21,
+      "value": 4102,
+      "current_value": 4102
+    },
+    {
+      "name": "2029 Round 1 Late",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 4072,
+      "current_value": 4072,
+      "pick_key": "pickval:2029:1:Late"
+    },
+    {
+      "name": "Josh Jacobs",
+      "sleeper_id": "5850",
+      "pos": "RB",
+      "team": "GB",
+      "age": 28,
+      "value": 3995,
+      "current_value": 3995
+    },
+    {
+      "name": "J.J. McCarthy",
+      "sleeper_id": "11565",
+      "pos": "QB",
+      "team": "NYG",
+      "age": 23,
+      "value": 3627,
+      "current_value": 3990
+    },
+    {
+      "name": "Omar Cooper Jr.",
+      "sleeper_id": "13276",
+      "pos": "WR",
+      "team": "NYJ",
+      "age": 23,
+      "value": 3982,
+      "current_value": 3982
+    },
+    {
+      "name": "Tony Pollard",
+      "sleeper_id": "5967",
+      "pos": "RB",
+      "team": "TEN",
+      "age": 29,
+      "value": 3950,
+      "current_value": 3950
+    },
+    {
+      "name": "2027 Pick 2.06",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 3950,
+      "current_value": 3950,
+      "pick_key": "pickval:2027:2:Mid"
+    },
+    {
+      "name": "2027 Round 2 Mid",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 3936,
+      "current_value": 3936,
+      "pick_key": "pickval:2027:2:Mid"
+    },
+    {
+      "name": "Rashee Rice",
+      "sleeper_id": "10229",
+      "pos": "WR",
+      "team": "KC",
+      "age": 26,
+      "value": 3882,
+      "current_value": 3882
+    },
+    {
+      "name": "Marvin Harrison Jr.",
+      "sleeper_id": "11628",
+      "pos": "WR",
+      "team": "HOU",
+      "age": 24,
+      "value": 3810,
+      "current_value": 3866
+    },
+    {
+      "name": "DJ Moore",
+      "sleeper_id": "4983",
+      "pos": "WR",
+      "team": "BUF",
+      "age": 29,
+      "value": 3843,
+      "current_value": 3843
+    },
+    {
+      "name": "Saquon Barkley",
+      "sleeper_id": "4866",
+      "pos": "RB",
+      "team": "PHI",
+      "age": 29,
+      "value": 3830,
+      "current_value": 3830
+    },
+    {
+      "name": "2028 Round 2 Early",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 3827,
+      "current_value": 3827,
+      "pick_key": "pickval:2028:2:Early"
+    },
+    {
+      "name": "Kyle Pitts Sr.",
+      "sleeper_id": "7553",
+      "pos": "TE",
+      "team": "ATL",
+      "age": 26,
+      "value": 3746,
+      "current_value": 3821
+    },
+    {
+      "name": "Jaylen Warren",
+      "sleeper_id": "8228",
+      "pos": "RB",
+      "team": "PIT",
+      "age": 28,
+      "value": 3816,
+      "current_value": 3816
+    },
+    {
+      "name": "Derrick Henry",
+      "sleeper_id": "3198",
+      "pos": "RB",
+      "team": "BAL",
+      "age": 32,
+      "value": 3796,
+      "current_value": 3796
+    },
+    {
+      "name": "2027 Pick 2.07",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 3776,
+      "current_value": 3776,
+      "pick_key": "pickval:2027:2:Mid"
+    },
+    {
+      "name": "Antonio Williams",
+      "sleeper_id": "13301",
+      "pos": "WR",
+      "team": "WAS",
+      "age": 22,
+      "value": 3753,
+      "current_value": 3753
+    },
+    {
+      "name": "Travis Etienne Jr.",
+      "sleeper_id": "7543",
+      "pos": "RB",
+      "team": "NO",
+      "age": 27,
+      "value": 3742,
+      "current_value": 3742
+    },
+    {
+      "name": "Josh Downs",
+      "sleeper_id": "9500",
+      "pos": "WR",
+      "team": "KC",
+      "age": 25,
+      "value": 3731,
+      "current_value": 3731
+    },
+    {
+      "name": "Rhamondre Stevenson",
+      "sleeper_id": "7611",
+      "pos": "RB",
+      "team": "NE",
+      "age": 28,
+      "value": 3726,
+      "current_value": 3726
+    },
+    {
+      "name": "Ty Simpson",
+      "sleeper_id": "13275",
+      "pos": "QB",
+      "team": "LAR",
+      "age": 24,
+      "value": 3836,
+      "current_value": 3720
+    },
+    {
+      "name": "Jalen Coker",
+      "sleeper_id": "11646",
+      "pos": "WR",
+      "team": "CAR",
+      "age": 25,
+      "value": 3719,
+      "current_value": 3719
+    },
+    {
+      "name": "Braelon Allen",
+      "sleeper_id": "11576",
+      "pos": "RB",
+      "team": "NYJ",
+      "age": 22,
+      "value": 3700,
+      "current_value": 3700
+    },
+    {
+      "name": "Shedeur Sanders",
+      "sleeper_id": "12524",
+      "pos": "QB",
+      "team": "CLE",
+      "age": 24,
+      "value": 3658,
+      "current_value": 3658
+    },
+    {
+      "name": "2027 Pick 2.08",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 3642,
+      "current_value": 3642,
+      "pick_key": "pickval:2027:2:Late"
+    },
+    {
+      "name": "2027 Pick 2.09",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 3642,
+      "current_value": 3642,
+      "pick_key": "pickval:2027:2:Late"
+    },
+    {
+      "name": "T.J. Hockenson",
+      "sleeper_id": "5844",
+      "pos": "TE",
+      "team": "MIN",
+      "age": 29,
+      "value": 3636,
+      "current_value": 3636
+    },
+    {
+      "name": "Dalton Kincaid",
+      "sleeper_id": "10236",
+      "pos": "TE",
+      "team": "BUF",
+      "age": 27,
+      "value": 3572,
+      "current_value": 3630
+    },
+    {
+      "name": "Jaylen Waddle",
+      "sleeper_id": "7526",
+      "pos": "WR",
+      "team": "DEN",
+      "age": 28,
+      "value": 3293,
+      "current_value": 3622
+    },
+    {
+      "name": "Michael Wilson",
+      "sleeper_id": "10232",
+      "pos": "WR",
+      "team": "ARI",
+      "age": 26,
+      "value": 3586,
+      "current_value": 3586
+    },
+    {
+      "name": "2027 Pick 2.10",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 3583,
+      "current_value": 3583,
+      "pick_key": "pickval:2027:2:Late"
+    },
+    {
+      "name": "2027 Round 2 Late",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 3570,
+      "current_value": 3570,
+      "pick_key": "pickval:2027:2:Late"
+    },
+    {
+      "name": "TreVeyon Henderson",
+      "sleeper_id": "12529",
+      "pos": "RB",
+      "team": "NE",
+      "age": 24,
+      "value": 3569,
+      "current_value": 3569
+    },
+    {
+      "name": "2028 Round 2 Mid",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 3548,
+      "current_value": 3548,
+      "pick_key": "pickval:2028:2:Mid"
+    },
+    {
+      "name": "Jordan Addison",
+      "sleeper_id": "9756",
+      "pos": "WR",
+      "team": "MIN",
+      "age": 24,
+      "value": 3537,
+      "current_value": 3537
+    },
+    {
+      "name": "Anthony Richardson Sr.",
+      "sleeper_id": "9229",
+      "pos": "QB",
+      "team": "IND",
+      "age": 24,
+      "value": 3535,
+      "current_value": 3535
+    },
+    {
+      "name": "RJ Harvey",
+      "sleeper_id": "12489",
+      "pos": "RB",
+      "team": "DEN",
+      "age": 25,
+      "value": 3534,
+      "current_value": 3534
+    },
+    {
+      "name": "2027 Pick 2.11",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 3527,
+      "current_value": 3527,
+      "pick_key": "pickval:2027:2:Late"
+    },
+    {
+      "name": "2027 Pick 2.12",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 3527,
+      "current_value": 3527,
+      "pick_key": "pickval:2027:2:Late"
+    },
+    {
+      "name": "Kyle Monangai",
+      "sleeper_id": "12534",
+      "pos": "RB",
+      "team": "CHI",
+      "age": 24,
+      "value": 3492,
+      "current_value": 3492
+    },
+    {
+      "name": "Emmett Johnson",
+      "sleeper_id": "13337",
+      "pos": "RB",
+      "team": "KC",
+      "age": 23,
+      "value": 3610,
+      "current_value": 3416
+    },
+    {
+      "name": "Kirk Cousins",
+      "sleeper_id": "1166",
+      "pos": "QB",
+      "team": "MIN",
+      "age": 38,
+      "value": 3388,
+      "current_value": 3388
+    },
+    {
+      "name": "2029 Round 2 Early",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 3381,
+      "current_value": 3381,
+      "pick_key": "pickval:2029:2:Early"
+    },
+    {
+      "name": "2028 Round 2 Late",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 3351,
+      "current_value": 3351,
+      "pick_key": "pickval:2028:2:Late"
+    },
+    {
+      "name": "Matthew Stafford",
+      "sleeper_id": "421",
+      "pos": "QB",
+      "team": "LAR",
+      "age": 38,
+      "value": 3323,
+      "current_value": 3323
+    },
+    {
+      "name": "Khalil Shakir",
+      "sleeper_id": "8134",
+      "pos": "WR",
+      "team": "BUF",
+      "age": 26,
+      "value": 3322,
+      "current_value": 3322
+    },
+    {
+      "name": "Kaelon Black",
+      "sleeper_id": "13414",
+      "pos": "RB",
+      "team": "SF",
+      "age": 25,
+      "value": 3024,
+      "current_value": 3316
+    },
+    {
+      "name": "A.J. Brown",
+      "sleeper_id": "5859",
+      "pos": "WR",
+      "team": "NE",
+      "age": 29,
+      "value": 3306,
+      "current_value": 3306
+    },
+    {
+      "name": "De'Zhaun Stribling",
+      "sleeper_id": "13417",
+      "pos": "WR",
+      "team": "SF",
+      "age": 24,
+      "value": 3297,
+      "current_value": 3297
+    },
+    {
+      "name": "Ted Hurst III",
+      "sleeper_id": "13317",
+      "pos": "WR",
+      "team": "TB",
+      "age": 22,
+      "value": 3033,
+      "current_value": 3265
+    },
+    {
+      "name": "Caleb Douglas",
+      "sleeper_id": "13296",
+      "pos": "WR",
+      "team": "MIA",
+      "age": 23,
+      "value": 3264,
+      "current_value": 3264
+    },
+    {
+      "name": "Alec Pierce",
+      "sleeper_id": "8142",
+      "pos": "WR",
+      "team": "IND",
+      "age": 26,
+      "value": 3108,
+      "current_value": 3259
+    },
+    {
+      "name": "Mike Evans",
+      "sleeper_id": "2216",
+      "pos": "WR",
+      "team": "SF",
+      "age": 33,
+      "value": 3243,
+      "current_value": 3243
+    },
+    {
+      "name": "Ollie Gordon II",
+      "sleeper_id": "12495",
+      "pos": "RB",
+      "team": "MIA",
+      "age": 22,
+      "value": 3241,
+      "current_value": 3241
+    },
+    {
+      "name": "Malik Willis",
+      "sleeper_id": "8161",
+      "pos": "QB",
+      "team": "MIA",
+      "age": 27,
+      "value": 3183,
+      "current_value": 3183
+    },
+    {
+      "name": "Davante Adams",
+      "sleeper_id": "2133",
+      "pos": "WR",
+      "team": "LAR",
+      "age": 34,
+      "value": 3146,
+      "current_value": 3146
+    },
+    {
+      "name": "Eli Raridon",
+      "sleeper_id": "13421",
+      "pos": "TE",
+      "team": "NE",
+      "age": 22,
+      "value": 3144,
+      "current_value": 3144
+    },
+    {
+      "name": "2029 Round 2 Mid",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 3134,
+      "current_value": 3134,
+      "pick_key": "pickval:2029:2:Mid"
+    },
+    {
+      "name": "Malachi Fields",
+      "sleeper_id": "13285",
+      "pos": "WR",
+      "team": "NYG",
+      "age": 23,
+      "value": 3122,
+      "current_value": 3122
+    },
+    {
+      "name": "Michael Penix Jr.",
+      "sleeper_id": "11559",
+      "pos": "QB",
+      "team": "ATL",
+      "age": 26,
+      "value": 2813,
+      "current_value": 3094
+    },
+    {
+      "name": "Travis Kelce",
+      "sleeper_id": "1466",
+      "pos": "TE",
+      "team": "KC",
+      "age": 37,
+      "value": 3090,
+      "current_value": 3090
+    },
+    {
+      "name": "Jacory Croskey-Merritt",
+      "sleeper_id": "12533",
+      "pos": "RB",
+      "team": "WAS",
+      "age": 25,
+      "value": 3083,
+      "current_value": 3083
+    },
+    {
+      "name": "Woody Marks",
+      "sleeper_id": "12474",
+      "pos": "RB",
+      "team": "HOU",
+      "age": 25,
+      "value": 2791,
+      "current_value": 3070
+    },
+    {
+      "name": "Sean Tucker",
+      "sleeper_id": "9506",
+      "pos": "RB",
+      "team": "TB",
+      "age": 25,
+      "value": 3060,
+      "current_value": 3060
+    },
+    {
+      "name": "Travis Hunter",
+      "sleeper_id": "12530",
+      "pos": "WR",
+      "team": "JAX",
+      "age": 23,
+      "value": 3376,
+      "current_value": 3038
+    },
+    {
+      "name": "Eli Stowers",
+      "sleeper_id": "13349",
+      "pos": "TE",
+      "team": "PHI",
+      "age": 23,
+      "value": 3030,
+      "current_value": 3030
+    },
+    {
+      "name": "Brenton Strange",
+      "sleeper_id": "9480",
+      "pos": "TE",
+      "team": "JAX",
+      "age": 26,
+      "value": 3006,
+      "current_value": 3006
+    },
+    {
+      "name": "Germie Bernard",
+      "sleeper_id": "13274",
+      "pos": "WR",
+      "team": "PIT",
+      "age": 23,
+      "value": 3002,
+      "current_value": 3002
+    },
+    {
+      "name": "Brian Thomas Jr.",
+      "sleeper_id": "11631",
+      "pos": "WR",
+      "team": "JAX",
+      "age": 24,
+      "value": 2981,
+      "current_value": 2981
+    },
+    {
+      "name": "Terrance Ferguson",
+      "sleeper_id": "12487",
+      "pos": "TE",
+      "team": "LAR",
+      "age": 23,
+      "value": 2928,
+      "current_value": 2971
+    },
+    {
+      "name": "2029 Round 2 Late",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 2960,
+      "current_value": 2960,
+      "pick_key": "pickval:2029:2:Late"
+    },
+    {
+      "name": "Mike Washington Jr.",
+      "sleeper_id": "13305",
+      "pos": "RB",
+      "team": "LV",
+      "age": 23,
+      "value": 2665,
+      "current_value": 2932
+    },
+    {
+      "name": "Drew Allar",
+      "sleeper_id": "13289",
+      "pos": "QB",
+      "team": "PIT",
+      "age": 22,
+      "value": 2900,
+      "current_value": 2900
+    },
+    {
+      "name": "DK Metcalf",
+      "sleeper_id": "5846",
+      "pos": "WR",
+      "team": "PIT",
+      "age": 29,
+      "value": 2886,
+      "current_value": 2886
+    },
+    {
+      "name": "Michael Mayer",
+      "sleeper_id": "9482",
+      "pos": "TE",
+      "team": "LV",
+      "age": 25,
+      "value": 2601,
+      "current_value": 2819
+    },
+    {
+      "name": "Noah Fant",
+      "sleeper_id": "5857",
+      "pos": "TE",
+      "team": "NO",
+      "age": 29,
+      "value": 2803,
+      "current_value": 2803
+    },
+    {
+      "name": "Adonai Mitchell",
+      "sleeper_id": "11625",
+      "pos": "WR",
+      "team": "NYJ",
+      "age": 24,
+      "value": 2540,
+      "current_value": 2794
+    },
+    {
+      "name": "Carson Beck",
+      "sleeper_id": "13272",
+      "pos": "QB",
+      "team": "ARI",
+      "age": 24,
+      "value": 2767,
+      "current_value": 2767
+    },
+    {
+      "name": "Deshaun Watson",
+      "sleeper_id": "4017",
+      "pos": "QB",
+      "team": "CLE",
+      "age": 31,
+      "value": 2530,
+      "current_value": 2745
+    },
+    {
+      "name": "Joe Milton",
+      "sleeper_id": "11557",
+      "pos": "QB",
+      "team": "PHI",
+      "age": 26,
+      "value": 2743,
+      "current_value": 2743
+    },
+    {
+      "name": "Geno Smith",
+      "sleeper_id": "1373",
+      "pos": "QB",
+      "team": "NYJ",
+      "age": 36,
+      "value": 2726,
+      "current_value": 2726
+    },
+    {
+      "name": "Ja'Kobi Lane",
+      "sleeper_id": "13293",
+      "pos": "WR",
+      "team": "BAL",
+      "age": 22,
+      "value": 2715,
+      "current_value": 2715
+    },
+    {
+      "name": "Harrison Wallace III",
+      "sleeper_id": "13670",
+      "pos": "WR",
+      "team": "ARI",
+      "age": 23,
+      "value": 2714,
+      "current_value": 2714
+    },
+    {
+      "name": "Jakobi Meyers",
+      "sleeper_id": "5947",
+      "pos": "WR",
+      "team": "JAX",
+      "age": 30,
+      "value": 2708,
+      "current_value": 2708
+    },
+    {
+      "name": "Tyler Allgeier",
+      "sleeper_id": "8132",
+      "pos": "RB",
+      "team": "ARI",
+      "age": 26,
+      "value": 2708,
+      "current_value": 2708
+    },
+    {
+      "name": "Chris Bell",
+      "sleeper_id": "13311",
+      "pos": "WR",
+      "team": "MIA",
+      "age": 22,
+      "value": 2694,
+      "current_value": 2694
+    },
+    {
+      "name": "Stefon Diggs",
+      "sleeper_id": "2449",
+      "pos": "WR",
+      "team": "WAS",
+      "age": 33,
+      "value": 2690,
+      "current_value": 2690
+    },
+    {
+      "name": "Elic Ayomanor",
+      "sleeper_id": "12499",
+      "pos": "WR",
+      "team": "TEN",
+      "age": 23,
+      "value": 2690,
+      "current_value": 2690
+    },
+    {
+      "name": "Gunnar Helm",
+      "sleeper_id": "12502",
+      "pos": "TE",
+      "team": "TEN",
+      "age": 24,
+      "value": 2689,
+      "current_value": 2689
+    },
+    {
+      "name": "Quentin Johnston",
+      "sleeper_id": "9754",
+      "pos": "WR",
+      "team": "LAC",
+      "age": 25,
+      "value": 2687,
+      "current_value": 2687
+    },
+    {
+      "name": "Tre Tucker",
+      "sleeper_id": "10213",
+      "pos": "WR",
+      "team": "LV",
+      "age": 25,
+      "value": 2429,
+      "current_value": 2672
+    },
+    {
+      "name": "Dylan Sampson",
+      "sleeper_id": "12469",
+      "pos": "RB",
+      "team": "CLE",
+      "age": 22,
+      "value": 2644,
+      "current_value": 2644
+    },
+    {
+      "name": "Jayden Higgins",
+      "sleeper_id": "12484",
+      "pos": "WR",
+      "team": "HOU",
+      "age": 24,
+      "value": 2622,
+      "current_value": 2622
+    },
+    {
+      "name": "AJ Barner",
+      "sleeper_id": "11603",
+      "pos": "TE",
+      "team": "SEA",
+      "age": 24,
+      "value": 2596,
+      "current_value": 2596
+    },
+    {
+      "name": "Tez Johnson",
+      "sleeper_id": "12485",
+      "pos": "WR",
+      "team": "TB",
+      "age": 24,
+      "value": 2596,
+      "current_value": 2596
+    },
+    {
+      "name": "Aaron Jones Sr.",
+      "sleeper_id": "4199",
+      "pos": "RB",
+      "team": "MIN",
+      "age": 32,
+      "value": 2354,
+      "current_value": 2589
+    },
+    {
+      "name": "Nicholas Singleton",
+      "sleeper_id": "13288",
+      "pos": "RB",
+      "team": "TEN",
+      "age": 22,
+      "value": 2342,
+      "current_value": 2576
+    },
+    {
+      "name": "Mac Jones",
+      "sleeper_id": "7527",
+      "pos": "QB",
+      "team": "SF",
+      "age": 28,
+      "value": 2564,
+      "current_value": 2564
+    },
+    {
+      "name": "Terry McLaurin",
+      "sleeper_id": "5927",
+      "pos": "WR",
+      "team": "WAS",
+      "age": 31,
+      "value": 2325,
+      "current_value": 2558
+    },
+    {
+      "name": "Isaac TeSlaa",
+      "sleeper_id": "12535",
+      "pos": "WR",
+      "team": "DET",
+      "age": 24,
+      "value": 2544,
+      "current_value": 2544
+    },
+    {
+      "name": "Tommy Tremble",
+      "sleeper_id": "7694",
+      "pos": "TE",
+      "team": "CAR",
+      "age": 26,
+      "value": 2537,
+      "current_value": 2537
+    },
+    {
+      "name": "Chig Okonkwo",
+      "sleeper_id": "8210",
+      "pos": "TE",
+      "team": "WAS",
+      "age": 27,
+      "value": 2361,
+      "current_value": 2536
+    },
+    {
+      "name": "Hunter Henry",
+      "sleeper_id": "3214",
+      "pos": "TE",
+      "team": "NE",
+      "age": 32,
+      "value": 2534,
+      "current_value": 2534
+    },
+    {
+      "name": "Jonathon Brooks",
+      "sleeper_id": "11583",
+      "pos": "RB",
+      "team": "CAR",
+      "age": 23,
+      "value": 2513,
+      "current_value": 2513
+    },
+    {
+      "name": "Deebo Samuel Sr.",
+      "sleeper_id": "5872",
+      "pos": "WR",
+      "team": "SF",
+      "age": 30,
+      "value": 2507,
+      "current_value": 2507
+    },
+    {
+      "name": "Brian Robinson Jr.",
+      "sleeper_id": "8154",
+      "pos": "RB",
+      "team": "ATL",
+      "age": 27,
+      "value": 2491,
+      "current_value": 2491
+    },
+    {
+      "name": "Tre' Harris",
+      "sleeper_id": "12509",
+      "pos": "WR",
+      "team": "LAC",
+      "age": 24,
+      "value": 2262,
+      "current_value": 2488
+    },
+    {
+      "name": "Juwan Johnson",
+      "sleeper_id": "7002",
+      "pos": "TE",
+      "team": "NO",
+      "age": 30,
+      "value": 2483,
+      "current_value": 2483
+    },
+    {
+      "name": "Pat Freiermuth",
+      "sleeper_id": "7600",
+      "pos": "TE",
+      "team": "PIT",
+      "age": 28,
+      "value": 2478,
+      "current_value": 2478
+    },
+    {
+      "name": "CJ Daniels",
+      "sleeper_id": "13270",
+      "pos": "WR",
+      "team": "LAR",
+      "age": 24,
+      "value": 2469,
+      "current_value": 2469
+    },
+    {
+      "name": "Rico Dowdle",
+      "sleeper_id": "7021",
+      "pos": "RB",
+      "team": "PIT",
+      "age": 28,
+      "value": 2457,
+      "current_value": 2457
+    },
+    {
+      "name": "Jordan Mason",
+      "sleeper_id": "8408",
+      "pos": "RB",
+      "team": "MIN",
+      "age": 27,
+      "value": 2441,
+      "current_value": 2441
+    },
+    {
+      "name": "Reggie Virgil",
+      "sleeper_id": "13297",
+      "pos": "WR",
+      "team": "ARI",
+      "age": 22,
+      "value": 2439,
+      "current_value": 2439
+    },
+    {
+      "name": "Daniel Jones",
+      "sleeper_id": "5870",
+      "pos": "QB",
+      "team": "ATL",
+      "age": 29,
+      "value": 2437,
+      "current_value": 2437
+    },
+    {
+      "name": "Tank Bigsby",
+      "sleeper_id": "9225",
+      "pos": "RB",
+      "team": "PHI",
+      "age": 24,
+      "value": 2434,
+      "current_value": 2434
+    },
+    {
+      "name": "Jayden Reed",
+      "sleeper_id": "10222",
+      "pos": "WR",
+      "team": "GB",
+      "age": 26,
+      "value": 2410,
+      "current_value": 2410
+    },
+    {
+      "name": "Seth McGowan",
+      "sleeper_id": "13424",
+      "pos": "RB",
+      "team": "IND",
+      "age": 25,
+      "value": 2400,
+      "current_value": 2400
+    },
+    {
+      "name": "Spencer Rattler",
+      "sleeper_id": "11562",
+      "pos": "QB",
+      "team": "NO",
+      "age": 26,
+      "value": 2400,
+      "current_value": 2400
+    },
+    {
+      "name": "Ricky Pearsall",
+      "sleeper_id": "11638",
+      "pos": "WR",
+      "team": "SF",
+      "age": 26,
+      "value": 2383,
+      "current_value": 2383
+    },
+    {
+      "name": "Audric Estime",
+      "sleeper_id": "11579",
+      "pos": "RB",
+      "team": "NO",
+      "age": 23,
+      "value": 2382,
+      "current_value": 2382
+    },
+    {
+      "name": "Jake Ferguson",
+      "sleeper_id": "8110",
+      "pos": "TE",
+      "team": "DAL",
+      "age": 27,
+      "value": 2163,
+      "current_value": 2379
+    },
+    {
+      "name": "Cade Otton",
+      "sleeper_id": "8111",
+      "pos": "TE",
+      "team": "TB",
+      "age": 27,
+      "value": 2363,
+      "current_value": 2363
+    },
+    {
+      "name": "Jaylin Noel",
+      "sleeper_id": "12536",
+      "pos": "WR",
+      "team": "HOU",
+      "age": 24,
+      "value": 2363,
+      "current_value": 2363
+    },
+    {
+      "name": "Jacoby Brissett",
+      "sleeper_id": "3257",
+      "pos": "QB",
+      "team": "BAL",
+      "age": 34,
+      "value": 2361,
+      "current_value": 2361
+    },
+    {
+      "name": "Chris Rodriguez Jr.",
+      "sleeper_id": "10219",
+      "pos": "RB",
+      "team": "JAX",
+      "age": 27,
+      "value": 2354,
+      "current_value": 2354
+    },
+    {
+      "name": "David Montgomery",
+      "sleeper_id": "5892",
+      "pos": "RB",
+      "team": "HOU",
+      "age": 29,
+      "value": 2348,
+      "current_value": 2348
+    },
+    {
+      "name": "Wan'Dale Robinson",
+      "sleeper_id": "8126",
+      "pos": "WR",
+      "team": "TEN",
+      "age": 25,
+      "value": 2347,
+      "current_value": 2347
+    },
+    {
+      "name": "Konata Mumpfield",
+      "sleeper_id": "12718",
+      "pos": "WR",
+      "team": "LAR",
+      "age": 24,
+      "value": 2337,
+      "current_value": 2337
+    },
+    {
+      "name": "Keon Coleman",
+      "sleeper_id": "11637",
+      "pos": "WR",
+      "team": "BUF",
+      "age": 23,
+      "value": 2122,
+      "current_value": 2334
+    },
+    {
+      "name": "Kedon Slovis",
+      "sleeper_id": "11648",
+      "pos": "QB",
+      "team": "ARI",
+      "age": 25,
+      "value": 2305,
+      "current_value": 2305
+    },
+    {
+      "name": "Romeo Doubs",
+      "sleeper_id": "8121",
+      "pos": "WR",
+      "team": "NE",
+      "age": 26,
+      "value": 2295,
+      "current_value": 2295
+    },
+    {
+      "name": "Chimere Dike",
+      "sleeper_id": "12540",
+      "pos": "WR",
+      "team": "TEN",
+      "age": 25,
+      "value": 2279,
+      "current_value": 2279
+    },
+    {
+      "name": "Mason Taylor",
+      "sleeper_id": "12498",
+      "pos": "TE",
+      "team": "NYJ",
+      "age": 22,
+      "value": 2277,
+      "current_value": 2277
+    },
+    {
+      "name": "Xavier Worthy",
+      "sleeper_id": "11624",
+      "pos": "WR",
+      "team": "KC",
+      "age": 23,
+      "value": 2275,
+      "current_value": 2275
+    },
+    {
+      "name": "Brandon Aiyuk",
+      "sleeper_id": "6803",
+      "pos": "WR",
+      "team": "WAS",
+      "age": 28,
+      "value": 2273,
+      "current_value": 2273
+    },
+    {
+      "name": "Austin Ekeler",
+      "sleeper_id": "4663",
+      "pos": "RB",
+      "team": "WAS",
+      "age": 31,
+      "value": 2268,
+      "current_value": 2268
+    },
+    {
+      "name": "Will Howard",
+      "sleeper_id": "12511",
+      "pos": "QB",
+      "team": "PIT",
+      "age": 25,
+      "value": 2268,
+      "current_value": 2268
+    },
+    {
+      "name": "Raheim Sanders",
+      "sleeper_id": "12472",
+      "pos": "RB",
+      "team": "CLE",
+      "age": 24,
+      "value": 2260,
+      "current_value": 2260
+    },
+    {
+      "name": "Cade Klubnik",
+      "sleeper_id": "13303",
+      "pos": "QB",
+      "team": "NYJ",
+      "age": 23,
+      "value": 2255,
+      "current_value": 2255
+    },
+    {
+      "name": "Kyler Murray",
+      "sleeper_id": "5849",
+      "pos": "QB",
+      "team": "MIN",
+      "age": 29,
+      "value": 2251,
+      "current_value": 2251
+    },
+    {
+      "name": "Oronde Gadsden",
+      "sleeper_id": "12493",
+      "pos": "TE",
+      "team": "LAC",
+      "age": 23,
+      "value": 2393,
+      "current_value": 2242
+    },
+    {
+      "name": "Kenny Gainwell",
+      "sleeper_id": "7567",
+      "pos": "RB",
+      "team": "TB",
+      "age": 27,
+      "value": 2098,
+      "current_value": 2242
+    },
+    {
+      "name": "Greg Dulcich",
+      "sleeper_id": "8172",
+      "pos": "TE",
+      "team": "MIA",
+      "age": 26,
+      "value": 2239,
+      "current_value": 2239
+    },
+    {
+      "name": "Zavion Thomas",
+      "sleeper_id": "13411",
+      "pos": "WR",
+      "team": "CHI",
+      "age": 22,
+      "value": 2066,
+      "current_value": 2235
+    },
+    {
+      "name": "Dallas Goedert",
+      "sleeper_id": "5022",
+      "pos": "TE",
+      "team": "PHI",
+      "age": 31,
+      "value": 2219,
+      "current_value": 2219
+    },
+    {
+      "name": "Samaje Perine",
+      "sleeper_id": "4147",
+      "pos": "RB",
+      "team": "CIN",
+      "age": 31,
+      "value": 2214,
+      "current_value": 2214
+    },
+    {
+      "name": "Michael Pittman Jr.",
+      "sleeper_id": "6819",
+      "pos": "WR",
+      "team": "PIT",
+      "age": 29,
+      "value": 2213,
+      "current_value": 2213
+    },
+    {
+      "name": "Jack Bech",
+      "sleeper_id": "12483",
+      "pos": "WR",
+      "team": "LV",
+      "age": 24,
+      "value": 2034,
+      "current_value": 2212
+    },
+    {
+      "name": "Xavier Hutchinson",
+      "sleeper_id": "10218",
+      "pos": "WR",
+      "team": "HOU",
+      "age": 26,
+      "value": 2207,
+      "current_value": 2207
+    },
+    {
+      "name": "Emanuel Wilson",
+      "sleeper_id": "11435",
+      "pos": "RB",
+      "team": "SEA",
+      "age": 27,
+      "value": 2204,
+      "current_value": 2204
+    },
+    {
+      "name": "Marcus Mariota",
+      "sleeper_id": "2307",
+      "pos": "QB",
+      "team": "WAS",
+      "age": 33,
+      "value": 1999,
+      "current_value": 2199
+    },
+    {
+      "name": "Jalen McMillan",
+      "sleeper_id": "11618",
+      "pos": "WR",
+      "team": "TB",
+      "age": 25,
+      "value": 1981,
+      "current_value": 2179
+    },
+    {
+      "name": "Zachariah Branch",
+      "sleeper_id": "13320",
+      "pos": "WR",
+      "team": "ATL",
+      "age": 22,
+      "value": 2037,
+      "current_value": 2177
+    },
+    {
+      "name": "Ryan Flournoy",
+      "sleeper_id": "11783",
+      "pos": "WR",
+      "team": "DAL",
+      "age": 27,
+      "value": 2175,
+      "current_value": 2175
+    },
+    {
+      "name": "Jordan Watkins",
+      "sleeper_id": "12634",
+      "pos": "WR",
+      "team": "SF",
+      "age": 24,
+      "value": 2172,
+      "current_value": 2172
+    },
+    {
+      "name": "Mike Gesicki",
+      "sleeper_id": "4993",
+      "pos": "TE",
+      "team": "CIN",
+      "age": 31,
+      "value": 2163,
+      "current_value": 2163
+    },
+    {
+      "name": "Tank Dell",
+      "sleeper_id": "9502",
+      "pos": "WR",
+      "team": "HOU",
+      "age": 27,
+      "value": 2148,
+      "current_value": 2148
+    },
+    {
+      "name": "Keenan Allen",
+      "sleeper_id": "1479",
+      "pos": "WR",
+      "team": "SF",
+      "age": 34,
+      "value": 2143,
+      "current_value": 2143
+    },
+    {
+      "name": "Adam Randall",
+      "sleeper_id": "13302",
+      "pos": "RB",
+      "team": "BAL",
+      "age": 22,
+      "value": 2141,
+      "current_value": 2141
+    },
+    {
+      "name": "Cooper Kupp",
+      "sleeper_id": "4039",
+      "pos": "WR",
+      "team": "SEA",
+      "age": 33,
+      "value": 2132,
+      "current_value": 2132
+    },
+    {
+      "name": "Josh Cameron",
+      "sleeper_id": "13394",
+      "pos": "WR",
+      "team": "JAX",
+      "age": 23,
+      "value": 2131,
+      "current_value": 2131
+    },
+    {
+      "name": "Tommy DeVito",
+      "sleeper_id": "11292",
+      "pos": "QB",
+      "team": "NE",
+      "age": 28,
+      "value": 2114,
+      "current_value": 2114
+    },
+    {
+      "name": "Tyler Huntley",
+      "sleeper_id": "7083",
+      "pos": "QB",
+      "team": "BAL",
+      "age": 28,
+      "value": 2107,
+      "current_value": 2107
+    },
+    {
+      "name": "Mason Rudolph",
+      "sleeper_id": "4972",
+      "pos": "QB",
+      "team": "PIT",
+      "age": 31,
+      "value": 2090,
+      "current_value": 2090
+    },
+    {
+      "name": "Jameis Winston",
+      "sleeper_id": "2306",
+      "pos": "QB",
+      "team": "NYG",
+      "age": 32,
+      "value": 2084,
+      "current_value": 2084
+    },
+    {
+      "name": "Oscar Delp",
+      "sleeper_id": "13319",
+      "pos": "TE",
+      "team": "NO",
+      "age": 23,
+      "value": 2081,
+      "current_value": 2081
+    },
+    {
+      "name": "Rashid Shaheed",
+      "sleeper_id": "8676",
+      "pos": "WR",
+      "team": "SEA",
+      "age": 28,
+      "value": 1909,
+      "current_value": 2074
+    },
+    {
+      "name": "Tyrone Tracy Jr.",
+      "sleeper_id": "11655",
+      "pos": "RB",
+      "team": "NYG",
+      "age": 27,
+      "value": 2071,
+      "current_value": 2071
+    },
+    {
+      "name": "Myles Price",
+      "sleeper_id": "13075",
+      "pos": "WR",
+      "team": "MIN",
+      "age": 25,
+      "value": 2062,
+      "current_value": 2062
+    },
+    {
+      "name": "Jalen Milroe",
+      "sleeper_id": "12510",
+      "pos": "QB",
+      "team": "SEA",
+      "age": 24,
+      "value": 2062,
+      "current_value": 2062
+    },
+    {
+      "name": "Isiah Pacheco",
+      "sleeper_id": "8205",
+      "pos": "RB",
+      "team": "DET",
+      "age": 27,
+      "value": 2052,
+      "current_value": 2052
+    },
+    {
+      "name": "Aaron Rodgers",
+      "sleeper_id": "96",
+      "pos": "QB",
+      "team": "FA",
+      "age": 42,
+      "value": 1857,
+      "current_value": 2043
+    },
+    {
+      "name": "Malik Washington",
+      "sleeper_id": "11610",
+      "pos": "WR",
+      "team": "MIA",
+      "age": 25,
+      "value": 2042,
+      "current_value": 2042
+    },
+    {
+      "name": "Sione Vaki",
+      "sleeper_id": "11729",
+      "pos": "RB",
+      "team": "DET",
+      "age": 25,
+      "value": 2026,
+      "current_value": 2026
+    },
+    {
+      "name": "Drew Lock",
+      "sleeper_id": "5854",
+      "pos": "QB",
+      "team": "SEA",
+      "age": 30,
+      "value": 2025,
+      "current_value": 2025
+    },
+    {
+      "name": "Kimani Vidal",
+      "sleeper_id": "11647",
+      "pos": "RB",
+      "team": "LAC",
+      "age": 25,
+      "value": 1845,
+      "current_value": 2018
+    },
+    {
+      "name": "Jerry Jeudy",
+      "sleeper_id": "6783",
+      "pos": "WR",
+      "team": "CLE",
+      "age": 27,
+      "value": 2012,
+      "current_value": 2012
+    },
+    {
+      "name": "Tyler Higbee",
+      "sleeper_id": "3271",
+      "pos": "TE",
+      "team": "LAR",
+      "age": 33,
+      "value": 2011,
+      "current_value": 2011
+    },
+    {
+      "name": "Justice Hill",
+      "sleeper_id": "5995",
+      "pos": "RB",
+      "team": "BAL",
+      "age": 29,
+      "value": 2009,
+      "current_value": 2009
+    },
+    {
+      "name": "Alvin Kamara",
+      "sleeper_id": "4035",
+      "pos": "RB",
+      "team": "NO",
+      "age": 31,
+      "value": 1823,
+      "current_value": 2005
+    },
+    {
+      "name": "Cyrus Allen",
+      "sleeper_id": "13413",
+      "pos": "WR",
+      "team": "KC",
+      "age": 23,
+      "value": 2002,
+      "current_value": 2002
+    },
+    {
+      "name": "Devaughn Vele",
+      "sleeper_id": "11834",
+      "pos": "WR",
+      "team": "NO",
+      "age": 29,
+      "value": 1989,
+      "current_value": 1989
+    },
+    {
+      "name": "Xavier Restrepo",
+      "sleeper_id": "12520",
+      "pos": "WR",
+      "team": "TEN",
+      "age": 24,
+      "value": 1989,
+      "current_value": 1989
+    },
+    {
+      "name": "Chris Godwin Jr.",
+      "sleeper_id": "4037",
+      "pos": "WR",
+      "team": "TB",
+      "age": 30,
+      "value": 1988,
+      "current_value": 1988
+    },
+    {
+      "name": "Jahan Dotson",
+      "sleeper_id": "8119",
+      "pos": "WR",
+      "team": "ATL",
+      "age": 26,
+      "value": 1804,
+      "current_value": 1984
+    },
+    {
+      "name": "Darnell Washington",
+      "sleeper_id": "9479",
+      "pos": "TE",
+      "team": "PIT",
+      "age": 25,
+      "value": 1979,
+      "current_value": 1979
+    },
+    {
+      "name": "Joe Mixon",
+      "sleeper_id": "4018",
+      "pos": "RB",
+      "team": "SEA",
+      "age": 30,
+      "value": 1979,
+      "current_value": 1979
+    },
+    {
+      "name": "Josh Cuevas",
+      "sleeper_id": "13273",
+      "pos": "TE",
+      "team": "BAL",
+      "age": 23,
+      "value": 1977,
+      "current_value": 1977
+    },
+    {
+      "name": "Zonovan Knight",
+      "sleeper_id": "8122",
+      "pos": "RB",
+      "team": "ARI",
+      "age": 25,
+      "value": 1973,
+      "current_value": 1973
+    },
+    {
+      "name": "J.K. Dobbins",
+      "sleeper_id": "6806",
+      "pos": "RB",
+      "team": "JAX",
+      "age": 28,
+      "value": 1970,
+      "current_value": 1970
+    },
+    {
+      "name": "Jaylen Wright",
+      "sleeper_id": "11643",
+      "pos": "RB",
+      "team": "MIA",
+      "age": 23,
+      "value": 1968,
+      "current_value": 1968
+    },
+    {
+      "name": "Tyreek Hill",
+      "sleeper_id": "3321",
+      "pos": "WR",
+      "team": "FA",
+      "age": 31,
+      "value": 1966,
+      "current_value": 1966
+    },
+    {
+      "name": "Dalton Schultz",
+      "sleeper_id": "5001",
+      "pos": "TE",
+      "team": "HOU",
+      "age": 30,
+      "value": 1959,
+      "current_value": 1959
+    },
+    {
+      "name": "DeMario Douglas",
+      "sleeper_id": "9501",
+      "pos": "WR",
+      "team": "NE",
+      "age": 26,
+      "value": 1951,
+      "current_value": 1951
+    },
+    {
+      "name": "Darren Waller",
+      "sleeper_id": "2505",
+      "pos": "TE",
+      "team": "CAR",
+      "age": 34,
+      "value": 1772,
+      "current_value": 1949
+    },
+    {
+      "name": "Dontayvion Wicks",
+      "sleeper_id": "9486",
+      "pos": "WR",
+      "team": "PHI",
+      "age": 25,
+      "value": 1764,
+      "current_value": 1940
+    },
+    {
+      "name": "Quinn Ewers",
+      "sleeper_id": "12500",
+      "pos": "QB",
+      "team": "JAX",
+      "age": 23,
+      "value": 1938,
+      "current_value": 1938
+    },
+    {
+      "name": "Tyjae Spears",
+      "sleeper_id": "9508",
+      "pos": "RB",
+      "team": "TEN",
+      "age": 25,
+      "value": 1926,
+      "current_value": 1926
+    },
+    {
+      "name": "Mark Andrews",
+      "sleeper_id": "5012",
+      "pos": "TE",
+      "team": "BAL",
+      "age": 31,
+      "value": 1910,
+      "current_value": 1910
+    },
+    {
+      "name": "Rashod Bateman",
+      "sleeper_id": "7571",
+      "pos": "WR",
+      "team": "BAL",
+      "age": 27,
+      "value": 1734,
+      "current_value": 1907
+    },
+    {
+      "name": "Sam Roush",
+      "sleeper_id": "13322",
+      "pos": "TE",
+      "team": "CHI",
+      "age": 23,
+      "value": 1905,
+      "current_value": 1905
+    },
+    {
+      "name": "MarShawn Lloyd",
+      "sleeper_id": "11581",
+      "pos": "RB",
+      "team": "GB",
+      "age": 25,
+      "value": 1885,
+      "current_value": 1885
+    },
+    {
+      "name": "David Njoku",
+      "sleeper_id": "4033",
+      "pos": "TE",
+      "team": "LAC",
+      "age": 30,
+      "value": 1884,
+      "current_value": 1884
+    },
+    {
+      "name": "Theo Johnson",
+      "sleeper_id": "11597",
+      "pos": "TE",
+      "team": "NYG",
+      "age": 25,
+      "value": 1882,
+      "current_value": 1882
+    },
+    {
+      "name": "Colby Parkinson",
+      "sleeper_id": "6865",
+      "pos": "TE",
+      "team": "LAR",
+      "age": 27,
+      "value": 1880,
+      "current_value": 1880
+    },
+    {
+      "name": "Troy Franklin",
+      "sleeper_id": "11627",
+      "pos": "WR",
+      "team": "DEN",
+      "age": 23,
+      "value": 1866,
+      "current_value": 1866
+    },
+    {
+      "name": "Kyle McCord",
+      "sleeper_id": "12494",
+      "pos": "QB",
+      "team": "MIA",
+      "age": 24,
+      "value": 1891,
+      "current_value": 1857
+    },
+    {
+      "name": "Brevyn Spann-Ford",
+      "sleeper_id": "11593",
+      "pos": "TE",
+      "team": "DAL",
+      "age": 27,
+      "value": 1854,
+      "current_value": 1854
+    },
+    {
+      "name": "Devin Singletary",
+      "sleeper_id": "6130",
+      "pos": "RB",
+      "team": "NYG",
+      "age": 29,
+      "value": 1854,
+      "current_value": 1854
+    },
+    {
+      "name": "Tai Felton",
+      "sleeper_id": "12496",
+      "pos": "WR",
+      "team": "MIN",
+      "age": 23,
+      "value": 1847,
+      "current_value": 1847
+    },
+    {
+      "name": "Andy Dalton",
+      "sleeper_id": "829",
+      "pos": "QB",
+      "team": "ATL",
+      "age": 39,
+      "value": 1836,
+      "current_value": 1836
+    },
+    {
+      "name": "Tyquan Thornton",
+      "sleeper_id": "8188",
+      "pos": "WR",
+      "team": "KC",
+      "age": 26,
+      "value": 1666,
+      "current_value": 1833
+    },
+    {
+      "name": "Courtland Sutton",
+      "sleeper_id": "5045",
+      "pos": "WR",
+      "team": "DEN",
+      "age": 31,
+      "value": 1832,
+      "current_value": 1832
+    },
+    {
+      "name": "2027 Pick 3.01",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1831,
+      "current_value": 1831,
+      "pick_key": "pickval:2027:3:Early"
+    },
+    {
+      "name": "Roman Wilson",
+      "sleeper_id": "11630",
+      "pos": "WR",
+      "team": "PIT",
+      "age": 25,
+      "value": 1825,
+      "current_value": 1825
+    },
+    {
+      "name": "Marlin Klein",
+      "sleeper_id": "13307",
+      "pos": "TE",
+      "team": "HOU",
+      "age": 24,
+      "value": 1824,
+      "current_value": 1824
+    },
+    {
+      "name": "2027 Pick 3.02",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1817,
+      "current_value": 1817,
+      "pick_key": "pickval:2027:3:Early"
+    },
+    {
+      "name": "Mack Hollins",
+      "sleeper_id": "4177",
+      "pos": "WR",
+      "team": "NE",
+      "age": 33,
+      "value": 1650,
+      "current_value": 1815
+    },
+    {
+      "name": "Kyle Williams",
+      "sleeper_id": "12547",
+      "pos": "WR",
+      "team": "NE",
+      "age": 24,
+      "value": 1814,
+      "current_value": 1814
+    },
+    {
+      "name": "Kendre Miller",
+      "sleeper_id": "9757",
+      "pos": "RB",
+      "team": "DAL",
+      "age": 24,
+      "value": 1649,
+      "current_value": 1814
+    },
+    {
+      "name": "2027 Round 3 Early",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1806,
+      "current_value": 1806,
+      "pick_key": "pickval:2027:3:Early"
+    },
+    {
+      "name": "Chris Brazzell II",
+      "sleeper_id": "13353",
+      "pos": "WR",
+      "team": "CAR",
+      "age": 23,
+      "value": 1794,
+      "current_value": 1794
+    },
+    {
+      "name": "Barion Brown",
+      "sleeper_id": "13533",
+      "pos": "WR",
+      "team": "NO",
+      "age": 23,
+      "value": 1789,
+      "current_value": 1789
+    },
+    {
+      "name": "Andrei Iosivas",
+      "sleeper_id": "10226",
+      "pos": "WR",
+      "team": "CIN",
+      "age": 27,
+      "value": 1788,
+      "current_value": 1788
+    },
+    {
+      "name": "2027 Pick 3.03",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1787,
+      "current_value": 1787,
+      "pick_key": "pickval:2027:3:Early"
+    },
+    {
+      "name": "2027 Pick 3.04",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1787,
+      "current_value": 1787,
+      "pick_key": "pickval:2027:3:Early"
+    },
+    {
+      "name": "2027 Pick 3.05",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1787,
+      "current_value": 1787,
+      "pick_key": "pickval:2027:3:Mid"
+    },
+    {
+      "name": "Justin Fields",
+      "sleeper_id": "7591",
+      "pos": "QB",
+      "team": "KC",
+      "age": 27,
+      "value": 1784,
+      "current_value": 1784
+    },
+    {
+      "name": "Jalon Daniels",
+      "sleeper_id": "13425",
+      "pos": "QB",
+      "team": "TB",
+      "age": 24,
+      "value": 1782,
+      "current_value": 1782
+    },
+    {
+      "name": "Elijah Arroyo",
+      "sleeper_id": "12521",
+      "pos": "TE",
+      "team": "SEA",
+      "age": 23,
+      "value": 1773,
+      "current_value": 1773
+    },
+    {
+      "name": "Anthony Gould",
+      "sleeper_id": "11762",
+      "pos": "WR",
+      "team": "IND",
+      "age": 25,
+      "value": 1759,
+      "current_value": 1759
+    },
+    {
+      "name": "Rachaad White",
+      "sleeper_id": "8136",
+      "pos": "RB",
+      "team": "WAS",
+      "age": 27,
+      "value": 1748,
+      "current_value": 1748
+    },
+    {
+      "name": "Treylon Burks",
+      "sleeper_id": "8135",
+      "pos": "WR",
+      "team": "WAS",
+      "age": 26,
+      "value": 1588,
+      "current_value": 1747
+    },
+    {
+      "name": "2027 Round 3 Mid",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1745,
+      "current_value": 1745,
+      "pick_key": "pickval:2027:3:Mid"
+    },
+    {
+      "name": "Kayshon Boutte",
+      "sleeper_id": "9504",
+      "pos": "WR",
+      "team": "HOU",
+      "age": 24,
+      "value": 1579,
+      "current_value": 1737
+    },
+    {
+      "name": "2027 Pick 3.06",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1731,
+      "current_value": 1731,
+      "pick_key": "pickval:2027:3:Mid"
+    },
+    {
+      "name": "2027 Pick 3.07",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1731,
+      "current_value": 1731,
+      "pick_key": "pickval:2027:3:Mid"
+    },
+    {
+      "name": "2027 Pick 3.08",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1731,
+      "current_value": 1731,
+      "pick_key": "pickval:2027:3:Late"
+    },
+    {
+      "name": "Tanner McKee",
+      "sleeper_id": "9230",
+      "pos": "QB",
+      "team": "PHI",
+      "age": 26,
+      "value": 1729,
+      "current_value": 1729
+    },
+    {
+      "name": "Tory Horton",
+      "sleeper_id": "12497",
+      "pos": "WR",
+      "team": "SEA",
+      "age": 24,
+      "value": 1649,
+      "current_value": 1723
+    },
+    {
+      "name": "Max Klare",
+      "sleeper_id": "13278",
+      "pos": "TE",
+      "team": "LAR",
+      "age": 23,
+      "value": 1722,
+      "current_value": 1722
+    },
+    {
+      "name": "Jack Endries",
+      "sleeper_id": "13282",
+      "pos": "TE",
+      "team": "CIN",
+      "age": 22,
+      "value": 1714,
+      "current_value": 1713
+    },
+    {
+      "name": "KaVontae Turpin",
+      "sleeper_id": "8917",
+      "pos": "WR",
+      "team": "DAL",
+      "age": 30,
+      "value": 1694,
+      "current_value": 1694
+    },
+    {
+      "name": "Kaleb Johnson",
+      "sleeper_id": "12504",
+      "pos": "RB",
+      "team": "GB",
+      "age": 23,
+      "value": 1692,
+      "current_value": 1692
+    },
+    {
+      "name": "2028 Round 3 Early",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1688,
+      "current_value": 1688,
+      "pick_key": "pickval:2028:3:Early"
+    },
+    {
+      "name": "Elijah Sarratt",
+      "sleeper_id": "13268",
+      "pos": "WR",
+      "team": "BAL",
+      "age": 23,
+      "value": 1709,
+      "current_value": 1680
+    },
+    {
+      "name": "Josh Williams",
+      "sleeper_id": "12787",
+      "pos": "RB",
+      "team": "TB",
+      "age": 25,
+      "value": 1680,
+      "current_value": 1680
+    },
+    {
+      "name": "Keaton Mitchell",
+      "sleeper_id": "9511",
+      "pos": "RB",
+      "team": "LAC",
+      "age": 24,
+      "value": 1679,
+      "current_value": 1679
+    },
+    {
+      "name": "2027 Pick 3.09",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1678,
+      "current_value": 1678,
+      "pick_key": "pickval:2027:3:Late"
+    },
+    {
+      "name": "2027 Pick 3.10",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1678,
+      "current_value": 1678,
+      "pick_key": "pickval:2027:3:Late"
+    },
+    {
+      "name": "2027 Round 3 Late",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1677,
+      "current_value": 1677,
+      "pick_key": "pickval:2027:3:Late"
+    },
+    {
+      "name": "2027 Pick 3.11",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1675,
+      "current_value": 1675,
+      "pick_key": "pickval:2027:3:Late"
+    },
+    {
+      "name": "2027 Pick 3.12",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1675,
+      "current_value": 1675,
+      "pick_key": "pickval:2027:3:Late"
+    },
+    {
+      "name": "Kevin Coleman Jr.",
+      "sleeper_id": "13338",
+      "pos": "WR",
+      "team": "MIA",
+      "age": 23,
+      "value": 1670,
+      "current_value": 1670
+    },
+    {
+      "name": "Jonnu Smith",
+      "sleeper_id": "4144",
+      "pos": "TE",
+      "team": "GB",
+      "age": 31,
+      "value": 1661,
+      "current_value": 1661
+    },
+    {
+      "name": "Marvin Mims Jr.",
+      "sleeper_id": "9494",
+      "pos": "WR",
+      "team": "DEN",
+      "age": 24,
+      "value": 1838,
+      "current_value": 1654
+    },
+    {
+      "name": "2028 Round 3 Mid",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1653,
+      "current_value": 1653,
+      "pick_key": "pickval:2028:3:Mid"
+    },
+    {
+      "name": "Corey Kiner",
+      "sleeper_id": "12491",
+      "pos": "RB",
+      "team": "NE",
+      "age": 24,
+      "value": 1649,
+      "current_value": 1649
+    },
+    {
+      "name": "Efton Chism III",
+      "sleeper_id": "12542",
+      "pos": "WR",
+      "team": "NE",
+      "age": 25,
+      "value": 1645,
+      "current_value": 1645
+    },
+    {
+      "name": "Dohnte Meyers",
+      "sleeper_id": "13264",
+      "pos": "WR",
+      "team": "CIN",
+      "age": 26,
+      "value": 1695,
+      "current_value": 1640
+    },
+    {
+      "name": "2028 Round 3 Late",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1614,
+      "current_value": 1614,
+      "pick_key": "pickval:2028:3:Late"
+    },
+    {
+      "name": "Skyler Bell",
+      "sleeper_id": "13402",
+      "pos": "WR",
+      "team": "BUF",
+      "age": 24,
+      "value": 1466,
+      "current_value": 1613
+    },
+    {
+      "name": "Tua Tagovailoa",
+      "sleeper_id": "6768",
+      "pos": "QB",
+      "team": "FA",
+      "age": 28,
+      "value": 1603,
+      "current_value": 1603
+    },
+    {
+      "name": "Evan Engram",
+      "sleeper_id": "4066",
+      "pos": "TE",
+      "team": "DEN",
+      "age": 32,
+      "value": 1545,
+      "current_value": 1545
+    },
+    {
+      "name": "Noah Gray",
+      "sleeper_id": "7828",
+      "pos": "TE",
+      "team": "KC",
+      "age": 27,
+      "value": 1538,
+      "current_value": 1538
+    },
+    {
+      "name": "Will Shipley",
+      "sleeper_id": "11577",
+      "pos": "RB",
+      "team": "PHI",
+      "age": 24,
+      "value": 1535,
+      "current_value": 1535
+    },
+    {
+      "name": "Nate Boerkircher",
+      "sleeper_id": "13299",
+      "pos": "TE",
+      "team": "JAX",
+      "age": 25,
+      "value": 1524,
+      "current_value": 1524
+    },
+    {
+      "name": "Ty Johnson",
+      "sleeper_id": "6039",
+      "pos": "RB",
+      "team": "BUF",
+      "age": 29,
+      "value": 1513,
+      "current_value": 1513
+    },
+    {
+      "name": "Darius Cooper",
+      "sleeper_id": "13150",
+      "pos": "WR",
+      "team": "PHI",
+      "age": 25,
+      "value": 1402,
+      "current_value": 1507
+    },
+    {
+      "name": "Deion Burks",
+      "sleeper_id": "13333",
+      "pos": "WR",
+      "team": "IND",
+      "age": 23,
+      "value": 1365,
+      "current_value": 1502
+    },
+    {
+      "name": "Joe Flacco",
+      "sleeper_id": "19",
+      "pos": "QB",
+      "team": "CIN",
+      "age": 41,
+      "value": 1497,
+      "current_value": 1497
+    },
+    {
+      "name": "Savion Williams",
+      "sleeper_id": "12482",
+      "pos": "WR",
+      "team": "GB",
+      "age": 25,
+      "value": 1494,
+      "current_value": 1494
+    },
+    {
+      "name": "2029 Round 3 Early",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1491,
+      "current_value": 1491,
+      "pick_key": "pickval:2029:3:Early"
+    },
+    {
+      "name": "2027 Pick 4.01",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1488,
+      "current_value": 1488,
+      "pick_key": "pickval:2027:4:Early"
+    },
+    {
+      "name": "2029 Round 3 Mid",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1460,
+      "current_value": 1460,
+      "pick_key": "pickval:2029:3:Mid"
+    },
+    {
+      "name": "Cole Kmet",
+      "sleeper_id": "6826",
+      "pos": "TE",
+      "team": "CHI",
+      "age": 27,
+      "value": 1454,
+      "current_value": 1454
+    },
+    {
+      "name": "Garrett Nussmeier",
+      "sleeper_id": "13404",
+      "pos": "QB",
+      "team": "KC",
+      "age": 24,
+      "value": 1452,
+      "current_value": 1452
+    },
+    {
+      "name": "DJ Uiagalelei",
+      "sleeper_id": "12773",
+      "pos": "QB",
+      "team": "LAC",
+      "age": 25,
+      "value": 1433,
+      "current_value": 1433
+    },
+    {
+      "name": "Kaytron Allen",
+      "sleeper_id": "13405",
+      "pos": "RB",
+      "team": "MIA",
+      "age": 23,
+      "value": 1429,
+      "current_value": 1429
+    },
+    {
+      "name": "2029 Round 3 Late",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1426,
+      "current_value": 1426,
+      "pick_key": "pickval:2029:3:Late"
+    },
+    {
+      "name": "Xavier Legette",
+      "sleeper_id": "11626",
+      "pos": "WR",
+      "team": "CAR",
+      "age": 25,
+      "value": 1401,
+      "current_value": 1401
+    },
+    {
+      "name": "LeQuint Allen Jr.",
+      "sleeper_id": "12544",
+      "pos": "RB",
+      "team": "JAX",
+      "age": 22,
+      "value": 1388,
+      "current_value": 1388
+    },
+    {
+      "name": "2027 Round 4 Early",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1383,
+      "current_value": 1383,
+      "pick_key": "pickval:2027:4:Early"
+    },
+    {
+      "name": "2027 Pick 4.02",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1348,
+      "current_value": 1348,
+      "pick_key": "pickval:2027:4:Early"
+    },
+    {
+      "name": "2027 Pick 4.03",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1348,
+      "current_value": 1348,
+      "pick_key": "pickval:2027:4:Early"
+    },
+    {
+      "name": "2027 Pick 4.04",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1348,
+      "current_value": 1348,
+      "pick_key": "pickval:2027:4:Early"
+    },
+    {
+      "name": "Jalen Nailor",
+      "sleeper_id": "8180",
+      "pos": "WR",
+      "team": "LV",
+      "age": 27,
+      "value": 1345,
+      "current_value": 1345
+    },
+    {
+      "name": "Matt Hibner",
+      "sleeper_id": "13324",
+      "pos": "TE",
+      "team": "BAL",
+      "age": 24,
+      "value": 1333,
+      "current_value": 1333
+    },
+    {
+      "name": "Ray Davis",
+      "sleeper_id": "11575",
+      "pos": "RB",
+      "team": "BUF",
+      "age": 27,
+      "value": 1333,
+      "current_value": 1333
+    },
+    {
+      "name": "2027 Round 4 Mid",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1326,
+      "current_value": 1326,
+      "pick_key": "pickval:2027:4:Mid"
+    },
+    {
+      "name": "2027 Pick 4.05",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1326,
+      "current_value": 1326,
+      "pick_key": "pickval:2027:4:Mid"
+    },
+    {
+      "name": "2027 Pick 4.06",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1326,
+      "current_value": 1326,
+      "pick_key": "pickval:2027:4:Mid"
+    },
+    {
+      "name": "2027 Pick 4.07",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1326,
+      "current_value": 1326,
+      "pick_key": "pickval:2027:4:Mid"
+    },
+    {
+      "name": "2027 Pick 4.08",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1326,
+      "current_value": 1326,
+      "pick_key": "pickval:2027:4:Late"
+    },
+    {
+      "name": "2027 Pick 4.09",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1326,
+      "current_value": 1326,
+      "pick_key": "pickval:2027:4:Late"
+    },
+    {
+      "name": "2027 Pick 4.10",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1326,
+      "current_value": 1326,
+      "pick_key": "pickval:2027:4:Late"
+    },
+    {
+      "name": "2027 Pick 4.11",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1326,
+      "current_value": 1326,
+      "pick_key": "pickval:2027:4:Late"
+    },
+    {
+      "name": "Demond Claiborne",
+      "sleeper_id": "13347",
+      "pos": "RB",
+      "team": "MIN",
+      "age": 23,
+      "value": 1467,
+      "current_value": 1324
+    },
+    {
+      "name": "2027 Round 4 Late",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1323,
+      "current_value": 1323,
+      "pick_key": "pickval:2027:4:Late"
+    },
+    {
+      "name": "2027 Pick 4.12",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1315,
+      "current_value": 1315,
+      "pick_key": "pickval:2027:4:Late"
+    },
+    {
+      "name": "Bryce Lance",
+      "sleeper_id": "13420",
+      "pos": "WR",
+      "team": "NO",
+      "age": 24,
+      "value": 1310,
+      "current_value": 1310
+    },
+    {
+      "name": "Trey Benson",
+      "sleeper_id": "11589",
+      "pos": "RB",
+      "team": "ARI",
+      "age": 24,
+      "value": 1306,
+      "current_value": 1306
+    },
+    {
+      "name": "Taylen Green",
+      "sleeper_id": "13306",
+      "pos": "QB",
+      "team": "CLE",
+      "age": 24,
+      "value": 1450,
+      "current_value": 1305
+    },
+    {
+      "name": "Trevor Etienne",
+      "sleeper_id": "12531",
+      "pos": "RB",
+      "team": "CAR",
+      "age": 22,
+      "value": 1264,
+      "current_value": 1264
+    },
+    {
+      "name": "2028 Round 4 Early",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1253,
+      "current_value": 1253,
+      "pick_key": "pickval:2028:4:Early"
+    },
+    {
+      "name": "2028 Round 4 Mid",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1222,
+      "current_value": 1222,
+      "pick_key": "pickval:2028:4:Mid"
+    },
+    {
+      "name": "2028 Round 4 Late",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1220,
+      "current_value": 1220,
+      "pick_key": "pickval:2028:4:Late"
+    },
+    {
+      "name": "Elijah Higgins",
+      "sleeper_id": "10231",
+      "pos": "TE",
+      "team": "ARI",
+      "age": 26,
+      "value": 1192,
+      "current_value": 1192
+    },
+    {
+      "name": "Justin Joly",
+      "sleeper_id": "13400",
+      "pos": "TE",
+      "team": "MIA",
+      "age": 22,
+      "value": 1079,
+      "current_value": 1187
+    },
+    {
+      "name": "Kalif Raymond",
+      "sleeper_id": "3634",
+      "pos": "WR",
+      "team": "CHI",
+      "age": 32,
+      "value": 1182,
+      "current_value": 1182
+    },
+    {
+      "name": "Demarcus Robinson",
+      "sleeper_id": "3286",
+      "pos": "WR",
+      "team": "SF",
+      "age": 32,
+      "value": 1155,
+      "current_value": 1155
+    },
+    {
+      "name": "2029 Round 4 Early",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1136,
+      "current_value": 1136,
+      "pick_key": "pickval:2029:4:Early"
+    },
+    {
+      "name": "2029 Round 4 Mid",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1108,
+      "current_value": 1108,
+      "pick_key": "pickval:2029:4:Mid"
+    },
+    {
+      "name": "Tahj Brooks",
+      "sleeper_id": "12543",
+      "pos": "RB",
+      "team": "CIN",
+      "age": 24,
+      "value": 1107,
+      "current_value": 1107
+    },
+    {
+      "name": "2029 Round 4 Late",
+      "sleeper_id": null,
+      "pos": "PI",
+      "team": "NFL",
+      "age": 0,
+      "value": 1106,
+      "current_value": 1106,
+      "pick_key": "pickval:2029:4:Late"
+    },
+    {
+      "name": "James Conner",
+      "sleeper_id": "4137",
+      "pos": "RB",
+      "team": "ARI",
+      "age": 31,
+      "value": 1086,
+      "current_value": 1086
+    },
+    {
+      "name": "Jordan James",
+      "sleeper_id": "12467",
+      "pos": "RB",
+      "team": "SF",
+      "age": 22,
+      "value": 1073,
+      "current_value": 1073
+    },
+    {
+      "name": "Riley Leonard",
+      "sleeper_id": "12470",
+      "pos": "QB",
+      "team": "IND",
+      "age": 24,
+      "value": 1047,
+      "current_value": 1047
+    },
+    {
+      "name": "Jaylin Lane",
+      "sleeper_id": "12641",
+      "pos": "WR",
+      "team": "WAS",
+      "age": 24,
+      "value": 1142,
+      "current_value": 1028
+    },
+    {
+      "name": "Tyson Bagent",
+      "sleeper_id": "11256",
+      "pos": "QB",
+      "team": "CHI",
+      "age": 26,
+      "value": 1111,
+      "current_value": 1000
+    },
+    {
+      "name": "Jake Tonges",
+      "sleeper_id": "8698",
+      "pos": "TE",
+      "team": "SF",
+      "age": 27,
+      "value": 977,
+      "current_value": 977
+    },
+    {
+      "name": "Ben Sinnott",
+      "sleeper_id": "11596",
+      "pos": "TE",
+      "team": "WAS",
+      "age": 24,
+      "value": 941,
+      "current_value": 941
+    },
+    {
+      "name": "Max Hurleman",
+      "sleeper_id": "13200",
+      "pos": "WR",
+      "team": "PIT",
+      "age": 25,
+      "value": 851,
+      "current_value": 851
+    },
+    {
+      "name": "Davis Mills",
+      "sleeper_id": "7585",
+      "pos": "QB",
+      "team": "HOU",
+      "age": 28,
+      "value": 936,
+      "current_value": 842
+    },
+    {
+      "name": "Simi Fehoko",
+      "sleeper_id": "7812",
+      "pos": "WR",
+      "team": "ARI",
+      "age": 29,
+      "value": 839,
+      "current_value": 839
+    },
+    {
+      "name": "Gavin Bartholomew",
+      "sleeper_id": "12700",
+      "pos": "TE",
+      "team": "MIN",
+      "age": 23,
+      "value": 826,
+      "current_value": 826
+    },
+    {
+      "name": "Jauan Jennings",
+      "sleeper_id": "7049",
+      "pos": "WR",
+      "team": "FA",
+      "age": 29,
+      "value": 812,
+      "current_value": 812
+    },
+    {
+      "name": "Jalen Royals",
+      "sleeper_id": "12505",
+      "pos": "WR",
+      "team": "KC",
+      "age": 23,
+      "value": 726,
+      "current_value": 799
+    },
+    {
+      "name": "Isaiah Davis",
+      "sleeper_id": "11571",
+      "pos": "RB",
+      "team": "NYJ",
+      "age": 24,
+      "value": 773,
+      "current_value": 773
+    },
+    {
+      "name": "Colbie Young",
+      "sleeper_id": "13477",
+      "pos": "WR",
+      "team": "CIN",
+      "age": 24,
+      "value": 772,
+      "current_value": 772
+    },
+    {
+      "name": "Brenen Thompson",
+      "sleeper_id": "13380",
+      "pos": "WR",
+      "team": "LAC",
+      "age": 23,
+      "value": 762,
+      "current_value": 762
+    },
+    {
+      "name": "Darnell Mooney",
+      "sleeper_id": "7090",
+      "pos": "WR",
+      "team": "NYG",
+      "age": 29,
+      "value": 746,
+      "current_value": 746
+    },
+    {
+      "name": "Aidan O'Connell",
+      "sleeper_id": "10866",
+      "pos": "QB",
+      "team": "LV",
+      "age": 28,
+      "value": 703,
+      "current_value": 703
+    },
+    {
+      "name": "Tutu Atwell",
+      "sleeper_id": "7562",
+      "pos": "WR",
+      "team": "LAR",
+      "age": 27,
+      "value": 681,
+      "current_value": 681
+    },
+    {
+      "name": "Josh Johnson",
+      "sleeper_id": "260",
+      "pos": "QB",
+      "team": "ARI",
+      "age": 40,
+      "value": 675,
+      "current_value": 675
+    },
+    {
+      "name": "Malik Benson",
+      "sleeper_id": "13329",
+      "pos": "WR",
+      "team": "LV",
+      "age": 24,
+      "value": 662,
+      "current_value": 662
+    },
+    {
+      "name": "Ja'Tavion Sanders",
+      "sleeper_id": "11600",
+      "pos": "TE",
+      "team": "CAR",
+      "age": 23,
+      "value": 661,
+      "current_value": 661
+    },
+    {
+      "name": "Jawhar Jordan",
+      "sleeper_id": "11588",
+      "pos": "RB",
+      "team": "HOU",
+      "age": 27,
+      "value": 656,
+      "current_value": 656
+    },
+    {
+      "name": "Isaiah Bond",
+      "sleeper_id": "12503",
+      "pos": "WR",
+      "team": "CLE",
+      "age": 22,
+      "value": 653,
+      "current_value": 653
+    },
+    {
+      "name": "Davis Allen",
+      "sleeper_id": "10214",
+      "pos": "TE",
+      "team": "LAR",
+      "age": 25,
+      "value": 624,
+      "current_value": 624
+    },
+    {
+      "name": "Roschon Johnson",
+      "sleeper_id": "10235",
+      "pos": "RB",
+      "team": "CHI",
+      "age": 25,
+      "value": 614,
+      "current_value": 614
+    },
+    {
+      "name": "Chris Brooks",
+      "sleeper_id": "11370",
+      "pos": "RB",
+      "team": "GB",
+      "age": 26,
+      "value": 572,
+      "current_value": 572
+    },
+    {
+      "name": "Ameer Abdullah",
+      "sleeper_id": "2359",
+      "pos": "RB",
+      "team": "JAX",
+      "age": 33,
+      "value": 541,
+      "current_value": 541
+    },
+    {
+      "name": "Jack Strand",
+      "sleeper_id": "13602",
+      "pos": "QB",
+      "team": "ATL",
+      "age": 22,
+      "value": 516,
+      "current_value": 516
+    },
+    {
+      "name": "Luke Schoonmaker",
+      "sleeper_id": "10871",
+      "pos": "TE",
+      "team": "DAL",
+      "age": 28,
+      "value": 463,
+      "current_value": 463
+    },
+    {
+      "name": "Kyle Allen",
+      "sleeper_id": "5127",
+      "pos": "QB",
+      "team": "BUF",
+      "age": 30,
+      "value": 460,
+      "current_value": 460
+    },
+    {
+      "name": "Christian Kirk",
+      "sleeper_id": "4950",
+      "pos": "WR",
+      "team": "SF",
+      "age": 30,
+      "value": 429,
+      "current_value": 429
+    },
+    {
+      "name": "Tanner Koziol",
+      "sleeper_id": "13408",
+      "pos": "TE",
+      "team": "JAX",
+      "age": 22,
+      "value": 428,
+      "current_value": 428
+    },
+    {
+      "name": "Eli Heidenreich",
+      "sleeper_id": "13423",
+      "pos": "RB",
+      "team": "PIT",
+      "age": 23,
+      "value": 398,
+      "current_value": 398
+    },
+    {
+      "name": "Emari Demercado",
+      "sleeper_id": "11199",
+      "pos": "RB",
+      "team": "HOU",
+      "age": 27,
+      "value": 393,
+      "current_value": 393
+    },
+    {
+      "name": "Luke Musgrave",
+      "sleeper_id": "9481",
+      "pos": "TE",
+      "team": "GB",
+      "age": 26,
+      "value": 329,
+      "current_value": 329
+    },
+    {
+      "name": "Myles Gaskin",
+      "sleeper_id": "5980",
+      "pos": "RB",
+      "team": "FA",
+      "age": 28,
+      "value": 327,
+      "current_value": 327
+    },
+    {
+      "name": "Jeff Wilson",
+      "sleeper_id": "5284",
+      "pos": "RB",
+      "team": "FA",
+      "age": 30,
+      "value": 327,
+      "current_value": 327
+    },
+    {
+      "name": "Stetson Bennett IV",
+      "sleeper_id": "10857",
+      "pos": "QB",
+      "team": "LAR",
+      "age": 29,
+      "value": 286,
+      "current_value": 286
+    },
+    {
+      "name": "Daniel Bellinger",
+      "sleeper_id": "8225",
+      "pos": "TE",
+      "team": "TEN",
+      "age": 26,
+      "value": 239,
+      "current_value": 239
+    },
+    {
+      "name": "Erick All Jr.",
+      "sleeper_id": "11592",
+      "pos": "TE",
+      "team": "CIN",
+      "age": 26,
+      "value": 220,
+      "current_value": 220
+    },
+    {
+      "name": "DJ Giddens",
+      "sleeper_id": "12471",
+      "pos": "RB",
+      "team": "IND",
+      "age": 23,
+      "value": 199,
+      "current_value": 199
+    },
+    {
+      "name": "Sam Howell",
+      "sleeper_id": "8162",
+      "pos": "QB",
+      "team": "DAL",
+      "age": 26,
+      "value": 197,
+      "current_value": 197
+    },
+    {
+      "name": "Joshua Dobbs",
+      "sleeper_id": "4179",
+      "pos": "QB",
+      "team": "DET",
+      "age": 31,
+      "value": 178,
+      "current_value": 178
+    },
+    {
+      "name": "A.J. Dillon",
+      "sleeper_id": "6828",
+      "pos": "RB",
+      "team": "PHI",
+      "age": 28,
+      "value": 155,
+      "current_value": 155
+    },
+    {
+      "name": "Elijah Mitchell",
+      "sleeper_id": "7561",
+      "pos": "RB",
+      "team": "FA",
+      "age": 28,
+      "value": 149,
+      "current_value": 149
+    },
+    {
+      "name": "Brashard Smith",
+      "sleeper_id": "12455",
+      "pos": "RB",
+      "team": "KC",
+      "age": 23,
+      "value": 143,
+      "current_value": 143
+    },
+    {
+      "name": "Dean Connors",
+      "sleeper_id": "13315",
+      "pos": "RB",
+      "team": "LAR",
+      "age": 23,
+      "value": 141,
+      "current_value": 141
+    },
+    {
+      "name": "Luke McCaffrey",
+      "sleeper_id": "11650",
+      "pos": "WR",
+      "team": "WAS",
+      "age": 25,
+      "value": 116,
+      "current_value": 116
+    },
+    {
+      "name": "Jalen Brooks",
+      "sleeper_id": "11034",
+      "pos": "WR",
+      "team": "ARI",
+      "age": 26,
+      "value": 111,
+      "current_value": 111
+    },
+    {
+      "name": "Ashton Dulin",
+      "sleeper_id": "6427",
+      "pos": "WR",
+      "team": "IND",
+      "age": 29,
+      "value": 108,
+      "current_value": 108
+    },
+    {
+      "name": "Drew Sample",
+      "sleeper_id": "6001",
+      "pos": "TE",
+      "team": "CIN",
+      "age": 30,
+      "value": 104,
+      "current_value": 104
+    },
+    {
+      "name": "Jeff Caldwell",
+      "sleeper_id": "13392",
+      "pos": "WR",
+      "team": "KC",
+      "age": 23,
+      "value": 100,
+      "current_value": 100
+    },
+    {
+      "name": "Lan Larison",
+      "sleeper_id": "12969",
+      "pos": "RB",
+      "team": "NE",
+      "age": 25,
+      "value": 91,
+      "current_value": 91
+    },
+    {
+      "name": "Cole Payton",
+      "sleeper_id": "13335",
+      "pos": "QB",
+      "team": "PHI",
+      "age": 24,
+      "value": 86,
+      "current_value": 86
+    },
+    {
+      "name": "Dameon Pierce",
+      "sleeper_id": "8129",
+      "pos": "RB",
+      "team": "CHI",
+      "age": 26,
+      "value": 74,
+      "current_value": 74
+    },
+    {
+      "name": "Dawson Knox",
+      "sleeper_id": "5906",
+      "pos": "TE",
+      "team": "BUF",
+      "age": 30,
+      "value": 71,
+      "current_value": 71
+    },
+    {
+      "name": "Ramel Keyton",
+      "sleeper_id": "11885",
+      "pos": "WR",
+      "team": "FA",
+      "age": 24,
+      "value": 64,
+      "current_value": 64
+    },
+    {
+      "name": "Jam Miller",
+      "sleeper_id": "13403",
+      "pos": "RB",
+      "team": "ATL",
+      "age": 22,
+      "value": 63,
+      "current_value": 63
+    },
+    {
+      "name": "CJ Donaldson",
+      "sleeper_id": "13277",
+      "pos": "RB",
+      "team": "NO",
+      "age": 22,
+      "value": 60,
+      "current_value": 60
+    },
+    {
+      "name": "Mitchell Evans",
+      "sleeper_id": "12473",
+      "pos": "TE",
+      "team": "CAR",
+      "age": 23,
+      "value": 59,
+      "current_value": 59
+    },
+    {
+      "name": "Gardner Minshew II",
+      "sleeper_id": "6011",
+      "pos": "QB",
+      "team": "ARI",
+      "age": 30,
+      "value": 57,
+      "current_value": 57
+    },
+    {
+      "name": "John Metchie III",
+      "sleeper_id": "8147",
+      "pos": "WR",
+      "team": "CAR",
+      "age": 26,
+      "value": 55,
+      "current_value": 55
+    },
+    {
+      "name": "Dont'e Thornton Jr.",
+      "sleeper_id": "12541",
+      "pos": "WR",
+      "team": "LV",
+      "age": 24,
+      "value": 53,
+      "current_value": 53
+    },
+    {
+      "name": "Danny Amendola",
+      "sleeper_id": "491",
+      "pos": "WR",
+      "team": "FA",
+      "age": 36,
+      "value": 50,
+      "current_value": 50
+    },
+    {
+      "name": "Jordan Whittington",
+      "sleeper_id": "11623",
+      "pos": "WR",
+      "team": "LAR",
+      "age": 26,
+      "value": 50,
+      "current_value": 50
+    },
+    {
+      "name": "Kadarius Toney",
+      "sleeper_id": "7606",
+      "pos": "WR",
+      "team": "FA",
+      "age": 25,
+      "value": 47,
+      "current_value": 47
+    },
+    {
+      "name": "Jalen Tolbert",
+      "sleeper_id": "8117",
+      "pos": "WR",
+      "team": "MIA",
+      "age": 27,
+      "value": 47,
+      "current_value": 47
+    },
+    {
+      "name": "Isaiah Williams",
+      "sleeper_id": "11608",
+      "pos": "WR",
+      "team": "NYJ",
+      "age": 25,
+      "value": 45,
+      "current_value": 45
+    },
+    {
+      "name": "Jackson Hawes",
+      "sleeper_id": "12658",
+      "pos": "TE",
+      "team": "BUF",
+      "age": 26,
+      "value": 43,
+      "current_value": 43
+    },
+    {
+      "name": "Joe Royer",
+      "sleeper_id": "13435",
+      "pos": "TE",
+      "team": "CLE",
+      "age": 24,
+      "value": 41,
+      "current_value": 41
+    },
+    {
+      "name": "Stevie Scott",
+      "sleeper_id": "7904",
+      "pos": "RB",
+      "team": "FA",
+      "age": 23,
+      "value": 40,
+      "current_value": 40
+    },
+    {
+      "name": "Calvin Ridley",
+      "sleeper_id": "4981",
+      "pos": "WR",
+      "team": "TEN",
+      "age": 32,
+      "value": 36,
+      "current_value": 36
+    },
+    {
+      "name": "Jacob Cowing",
+      "sleeper_id": "11616",
+      "pos": "WR",
+      "team": "SF",
+      "age": 25,
+      "value": 35,
+      "current_value": 35
+    },
+    {
+      "name": "Isaac Guerendo",
+      "sleeper_id": "11651",
+      "pos": "RB",
+      "team": "SF",
+      "age": 26,
+      "value": 35,
+      "current_value": 35
+    },
+    {
+      "name": "Julio Jones",
+      "sleeper_id": "947",
+      "pos": "WR",
+      "team": "FA",
+      "age": 35,
+      "value": 35,
+      "current_value": 35
+    },
+    {
+      "name": "Camden Brown",
+      "sleeper_id": "13726",
+      "pos": "WR",
+      "team": "DAL",
+      "age": 22,
+      "value": 34,
+      "current_value": 34
+    },
+    {
+      "name": "Dylan Laube",
+      "sleeper_id": "11574",
+      "pos": "RB",
+      "team": "LV",
+      "age": 27,
+      "value": 34,
+      "current_value": 34
+    },
+    {
+      "name": "Bauer Sharp",
+      "sleeper_id": "13308",
+      "pos": "TE",
+      "team": "TB",
+      "age": 23,
+      "value": 33,
+      "current_value": 33
+    },
+    {
+      "name": "Jaydon Blue",
+      "sleeper_id": "12457",
+      "pos": "RB",
+      "team": "NO",
+      "age": 22,
+      "value": 33,
+      "current_value": 33
+    },
+    {
+      "name": "Kenji Bahar",
+      "sleeper_id": "8057",
+      "pos": "QB",
+      "team": "FA",
+      "age": 0,
+      "value": 33,
+      "current_value": 33
+    },
+    {
+      "name": "Charlie Kolar",
+      "sleeper_id": "8127",
+      "pos": "TE",
+      "team": "LAC",
+      "age": 27,
+      "value": 32,
+      "current_value": 32
+    },
+    {
+      "name": "Myles Montgomery",
+      "sleeper_id": "13964",
+      "pos": "RB",
+      "team": "NE",
+      "age": 23,
+      "value": 32,
+      "current_value": 32
+    },
+    {
+      "name": "Zach Ertz",
+      "sleeper_id": "1339",
+      "pos": "TE",
+      "team": "PHI",
+      "age": 36,
+      "value": 30,
+      "current_value": 30
+    },
+    {
+      "name": "Devin Neal",
+      "sleeper_id": "12476",
+      "pos": "RB",
+      "team": "WAS",
+      "age": 23,
+      "value": 29,
+      "current_value": 29
+    },
+    {
+      "name": "Will Kacmarek",
+      "sleeper_id": "13434",
+      "pos": "TE",
+      "team": "MIA",
+      "age": 23,
+      "value": 28,
+      "current_value": 28
+    },
+    {
+      "name": "Jaleel McLaughlin",
+      "sleeper_id": "11439",
+      "pos": "RB",
+      "team": "LAC",
+      "age": 26,
+      "value": 28,
+      "current_value": 28
+    },
+    {
+      "name": "Joe Fagnano",
+      "sleeper_id": "13350",
+      "pos": "QB",
+      "team": "BAL",
+      "age": 25,
+      "value": 27,
+      "current_value": 27
+    },
+    {
+      "name": "Lamar Miller",
+      "sleeper_id": "1048",
+      "pos": "RB",
+      "team": "FA",
+      "age": 30,
+      "value": 25,
+      "current_value": 25
+    },
+    {
+      "name": "Kaden Wetjen",
+      "sleeper_id": "13491",
+      "pos": "WR",
+      "team": "PIT",
+      "age": 24,
+      "value": 23,
+      "current_value": 23
+    },
+    {
+      "name": "Michael Trigg",
+      "sleeper_id": "13401",
+      "pos": "TE",
+      "team": "DAL",
+      "age": 24,
+      "value": 23,
+      "current_value": 23
+    },
+    {
+      "name": "Kendrick Bourne",
+      "sleeper_id": "4454",
+      "pos": "WR",
+      "team": "ARI",
+      "age": 31,
+      "value": 21,
+      "current_value": 21
+    },
+    {
+      "name": "Antonio Brown",
+      "sleeper_id": "536",
+      "pos": "WR",
+      "team": "FA",
+      "age": 33,
+      "value": 21,
+      "current_value": 21
+    },
+    {
+      "name": "John Michael Gyllenborg",
+      "sleeper_id": "13342",
+      "pos": "TE",
+      "team": "KC",
+      "age": 24,
+      "value": 20,
+      "current_value": 20
+    },
+    {
+      "name": "Dillon Gabriel",
+      "sleeper_id": "12486",
+      "pos": "QB",
+      "team": "CLE",
+      "age": 26,
+      "value": 20,
+      "current_value": 20
+    },
+    {
+      "name": "Kenny Pickett",
+      "sleeper_id": "8160",
+      "pos": "QB",
+      "team": "CAR",
+      "age": 28,
+      "value": 19,
+      "current_value": 19
+    },
+    {
+      "name": "Tyler Goodson",
+      "sleeper_id": "8207",
+      "pos": "RB",
+      "team": "DAL",
+      "age": 26,
+      "value": 19,
+      "current_value": 19
+    },
+    {
+      "name": "Calvin Austin III",
+      "sleeper_id": "8125",
+      "pos": "WR",
+      "team": "NYG",
+      "age": 27,
+      "value": 18,
+      "current_value": 18
+    },
+    {
+      "name": "Xavier Gipson",
+      "sleeper_id": "11306",
+      "pos": "WR",
+      "team": "NYG",
+      "age": 25,
+      "value": 18,
+      "current_value": 18
+    },
+    {
+      "name": "Laquon Treadwell",
+      "sleeper_id": "3155",
+      "pos": "WR",
+      "team": "IND",
+      "age": 31,
+      "value": 18,
+      "current_value": 18
+    },
+    {
+      "name": "Devontez Walker",
+      "sleeper_id": "11629",
+      "pos": "WR",
+      "team": "BAL",
+      "age": 25,
+      "value": 16,
+      "current_value": 16
+    },
+    {
+      "name": "KeAndre Lambert-Smith",
+      "sleeper_id": "12670",
+      "pos": "WR",
+      "team": "LAC",
+      "age": 25,
+      "value": 16,
+      "current_value": 16
+    },
+    {
+      "name": "J. Michael Sturdivant",
+      "sleeper_id": "13770",
+      "pos": "WR",
+      "team": "GB",
+      "age": 24,
+      "value": 15,
+      "current_value": 15
+    },
+    {
+      "name": "Trey Lance",
+      "sleeper_id": "7610",
+      "pos": "QB",
+      "team": "LAC",
+      "age": 26,
+      "value": 14,
+      "current_value": 14
+    },
+    {
+      "name": "Skyy Moore",
+      "sleeper_id": "8168",
+      "pos": "WR",
+      "team": "GB",
+      "age": 26,
+      "value": 14,
+      "current_value": 14
+    },
+    {
+      "name": "George Holani",
+      "sleeper_id": "12048",
+      "pos": "RB",
+      "team": "SEA",
+      "age": 27,
+      "value": 13,
+      "current_value": 13
+    },
+    {
+      "name": "J'Mari Taylor",
+      "sleeper_id": "13348",
+      "pos": "RB",
+      "team": "JAX",
+      "age": 24,
+      "value": 12,
+      "current_value": 12
+    },
+    {
+      "name": "Jahdae Walker",
+      "sleeper_id": "13079",
+      "pos": "WR",
+      "team": "CHI",
+      "age": 24,
+      "value": 12,
+      "current_value": 12
+    },
+    {
+      "name": "Greg Dortch",
+      "sleeper_id": "5970",
+      "pos": "WR",
+      "team": "BUF",
+      "age": 28,
+      "value": 12,
+      "current_value": 12
+    },
+    {
+      "name": "Jimmy Garoppolo",
+      "sleeper_id": "1837",
+      "pos": "QB",
+      "team": "FA",
+      "age": 34,
+      "value": 12,
+      "current_value": 12
+    },
+    {
+      "name": "Thomas Odukoya",
+      "sleeper_id": "8924",
+      "pos": "TE",
+      "team": "KC",
+      "age": 29,
+      "value": 12,
+      "current_value": 12
+    },
+    {
+      "name": "Salvon Ahmed",
+      "sleeper_id": "6918",
+      "pos": "RB",
+      "team": "CHI",
+      "age": 27,
+      "value": 11,
+      "current_value": 11
+    },
+    {
+      "name": "Odell Beckham Jr.",
+      "sleeper_id": "2078",
+      "pos": "WR",
+      "team": "MIN",
+      "age": 34,
+      "value": 11,
+      "current_value": 11
+    },
+    {
+      "name": "Mitchell Trubisky",
+      "sleeper_id": "3976",
+      "pos": "QB",
+      "team": "TEN",
+      "age": 32,
+      "value": 9,
+      "current_value": 9
+    },
+    {
+      "name": "Joshua Palmer",
+      "sleeper_id": "7670",
+      "pos": "WR",
+      "team": "BUF",
+      "age": 27,
+      "value": 9,
+      "current_value": 9
+    },
+    {
+      "name": "Jerome Ford",
+      "sleeper_id": "8143",
+      "pos": "RB",
+      "team": "ARI",
+      "age": 27,
+      "value": 9,
+      "current_value": 9
+    },
+    {
+      "name": "Olamide Zaccheaus",
+      "sleeper_id": "6271",
+      "pos": "WR",
+      "team": "ATL",
+      "age": 29,
+      "value": 8,
+      "current_value": 8
+    },
+    {
+      "name": "Kareem Hunt",
+      "sleeper_id": "4098",
+      "pos": "RB",
+      "team": "FA",
+      "age": 30,
+      "value": 8,
+      "current_value": 8
+    },
+    {
+      "name": "Carson Wentz",
+      "sleeper_id": "3161",
+      "pos": "QB",
+      "team": "MIN",
+      "age": 33,
+      "value": 7,
+      "current_value": 7
+    },
+    {
+      "name": "Jarrett Stidham",
+      "sleeper_id": "6136",
+      "pos": "QB",
+      "team": "DEN",
+      "age": 30,
+      "value": 7,
+      "current_value": 7
+    },
+    {
+      "name": "Malachi Corley",
+      "sleeper_id": "11617",
+      "pos": "WR",
+      "team": "CLE",
+      "age": 24,
+      "value": 7,
+      "current_value": 7
+    },
+    {
+      "name": "JuJu Smith-Schuster",
+      "sleeper_id": "4040",
+      "pos": "WR",
+      "team": "FA",
+      "age": 29,
+      "value": 7,
+      "current_value": 7
+    },
+    {
+      "name": "John Bates",
+      "sleeper_id": "7716",
+      "pos": "TE",
+      "team": "WAS",
+      "age": 29,
+      "value": 7,
+      "current_value": 7
+    },
+    {
+      "name": "Nathan Rourke",
+      "sleeper_id": "8938",
+      "pos": "QB",
+      "team": "FA",
+      "age": 26,
+      "value": 7,
+      "current_value": 7
+    },
+    {
+      "name": "Pierre Strong",
+      "sleeper_id": "8116",
+      "pos": "RB",
+      "team": "PIT",
+      "age": 28,
+      "value": 6,
+      "current_value": 6
+    },
+    {
+      "name": "Luke Altmyer",
+      "sleeper_id": "13314",
+      "pos": "QB",
+      "team": "DET",
+      "age": 24,
+      "value": 6,
+      "current_value": 6
+    },
+    {
+      "name": "Behren Morton",
+      "sleeper_id": "13295",
+      "pos": "QB",
+      "team": "NE",
+      "age": 24,
+      "value": 6,
+      "current_value": 6
+    },
+    {
+      "name": "Alex Smith",
+      "sleeper_id": "268",
+      "pos": "QB",
+      "team": "FA",
+      "age": 37,
+      "value": 5,
+      "current_value": 5
+    },
+    {
+      "name": "Jack Velling",
+      "sleeper_id": "13846",
+      "pos": "TE",
+      "team": "FA",
+      "age": 22,
+      "value": 5,
+      "current_value": 5
+    },
+    {
+      "name": "Brandin Cooks",
+      "sleeper_id": "2197",
+      "pos": "WR",
+      "team": "SF",
+      "age": 33,
+      "value": 5,
+      "current_value": 5
+    },
+    {
+      "name": "Terrell Jennings",
+      "sleeper_id": "12412",
+      "pos": "RB",
+      "team": "NE",
+      "age": 25,
+      "value": 5,
+      "current_value": 5
+    },
+    {
+      "name": "Josh Gordon",
+      "sleeper_id": "1244",
+      "pos": "WR",
+      "team": "FA",
+      "age": 31,
+      "value": 5,
+      "current_value": 5
+    },
+    {
+      "name": "Tyler Badie",
+      "sleeper_id": "8208",
+      "pos": "RB",
+      "team": "DEN",
+      "age": 26,
+      "value": 5,
+      "current_value": 5
+    },
+    {
+      "name": "Tyrod Taylor",
+      "sleeper_id": "827",
+      "pos": "QB",
+      "team": "GB",
+      "age": 37,
+      "value": 5,
+      "current_value": 5
+    },
+    {
+      "name": "Malik Davis",
+      "sleeper_id": "8800",
+      "pos": "RB",
+      "team": "DAL",
+      "age": 28,
+      "value": 5,
+      "current_value": 5
+    },
+    {
+      "name": "Israel Abanikanda",
+      "sleeper_id": "9227",
+      "pos": "RB",
+      "team": "DAL",
+      "age": 24,
+      "value": 5,
+      "current_value": 5
+    },
+    {
+      "name": "Randall Cobb",
+      "sleeper_id": "928",
+      "pos": "WR",
+      "team": "FA",
+      "age": 33,
+      "value": 5,
+      "current_value": 5
+    },
+    {
+      "name": "Kyle Rudolph",
+      "sleeper_id": "943",
+      "pos": "TE",
+      "team": "FA",
+      "age": 33,
+      "value": 5,
+      "current_value": 5
+    },
+    {
+      "name": "Khalil Herbert",
+      "sleeper_id": "7608",
+      "pos": "RB",
+      "team": "ATL",
+      "age": 28,
+      "value": 4,
+      "current_value": 4
+    },
+    {
+      "name": "Brock Wright",
+      "sleeper_id": "7891",
+      "pos": "TE",
+      "team": "DET",
+      "age": 28,
+      "value": 4,
+      "current_value": 4
+    },
+    {
+      "name": "Ethan Fernea",
+      "sleeper_id": "8831",
+      "pos": "WR",
+      "team": "FA",
+      "age": 26,
+      "value": 4,
+      "current_value": 4
+    },
+    {
+      "name": "Haynes King",
+      "sleeper_id": "13415",
+      "pos": "QB",
+      "team": "CAR",
+      "age": 25,
+      "value": 4,
+      "current_value": 4
+    },
+    {
+      "name": "Jarquez Hunter",
+      "sleeper_id": "11569",
+      "pos": "RB",
+      "team": "FA",
+      "age": 23,
+      "value": 4,
+      "current_value": 4
+    },
+    {
+      "name": "Peter Pujals",
+      "sleeper_id": "5403",
+      "pos": "QB",
+      "team": "FA",
+      "age": 26,
+      "value": 4,
+      "current_value": 4
+    },
+    {
+      "name": "Ricky White III",
+      "sleeper_id": "12475",
+      "pos": "WR",
+      "team": "SEA",
+      "age": 24,
+      "value": 4,
+      "current_value": 4
+    },
+    {
+      "name": "Jared Wayne",
+      "sleeper_id": "11056",
+      "pos": "WR",
+      "team": "FA",
+      "age": 26,
+      "value": 2,
+      "current_value": 2
+    },
+    {
+      "name": "T.Y. Hilton",
+      "sleeper_id": "1110",
+      "pos": "WR",
+      "team": "FA",
+      "age": 33,
+      "value": 2,
+      "current_value": 2
+    },
+    {
+      "name": "Rasheed Williams",
+      "sleeper_id": "2936",
+      "pos": "RB",
+      "team": "FA",
+      "age": 0,
+      "value": 2,
+      "current_value": 2
+    },
+    {
+      "name": "Brycen Tremayne",
+      "sleeper_id": "11157",
+      "pos": "WR",
+      "team": "CAR",
+      "age": 27,
+      "value": 2,
+      "current_value": 2
+    },
+    {
+      "name": "Julian Edelman",
+      "sleeper_id": "344",
+      "pos": "WR",
+      "team": "FA",
+      "age": 35,
+      "value": 2,
+      "current_value": 2
+    },
+    {
+      "name": "Jeff Foreman",
+      "sleeper_id": "11850",
+      "pos": "WR",
+      "team": "FA",
+      "age": 25,
+      "value": 2,
+      "current_value": 2
+    },
+    {
+      "name": "Lawrence Keys",
+      "sleeper_id": "12001",
+      "pos": "WR",
+      "team": "FA",
+      "age": 26,
+      "value": 2,
+      "current_value": 2
+    },
+    {
+      "name": "Derek Carr",
+      "sleeper_id": "2028",
+      "pos": "QB",
+      "team": "FA",
+      "age": 34,
+      "value": 2,
+      "current_value": 2
+    },
+    {
+      "name": "Marquise Brown",
+      "sleeper_id": "5848",
+      "pos": "WR",
+      "team": "FA",
+      "age": 29,
+      "value": 2,
+      "current_value": 2
+    },
+    {
+      "name": "Matt Schaub",
+      "sleeper_id": "178",
+      "pos": "QB",
+      "team": "FA",
+      "age": 40,
+      "value": 2,
+      "current_value": 2
+    },
+    {
+      "name": "Nick Nash",
+      "sleeper_id": "12478",
+      "pos": "WR",
+      "team": "FA",
+      "age": 26,
+      "value": 2,
+      "current_value": 2
+    },
+    {
+      "name": "Zach Wilson",
+      "sleeper_id": "7538",
+      "pos": "QB",
+      "team": "NO",
+      "age": 27,
+      "value": 2,
+      "current_value": 2
+    },
+    {
+      "name": "Brevin Jordan",
+      "sleeper_id": "7568",
+      "pos": "TE",
+      "team": "HOU",
+      "age": 26,
+      "value": 2,
+      "current_value": 2
+    },
+    {
+      "name": "Jashaun Corbin",
+      "sleeper_id": "8194",
+      "pos": "RB",
+      "team": "DAL",
+      "age": 26,
+      "value": 2,
+      "current_value": 2
+    },
+    {
+      "name": "Ronnie Rivers",
+      "sleeper_id": "8195",
+      "pos": "RB",
+      "team": "LAR",
+      "age": 27,
+      "value": 2,
+      "current_value": 2
+    },
+    {
+      "name": "Bo Melton",
+      "sleeper_id": "8204",
+      "pos": "WR",
+      "team": "GB",
+      "age": 27,
+      "value": 2,
+      "current_value": 2
+    },
+    {
+      "name": "Jalin Hyatt",
+      "sleeper_id": "9497",
+      "pos": "WR",
+      "team": "NYG",
+      "age": 25,
+      "value": 2,
+      "current_value": 2
+    },
+    {
+      "name": "Devin Duvernay",
+      "sleeper_id": "6847",
+      "pos": "WR",
+      "team": "BAL",
+      "age": 29,
+      "value": 1,
+      "current_value": 1
+    },
+    {
+      "name": "Nick Westbrook-Ikhine",
+      "sleeper_id": "7496",
+      "pos": "WR",
+      "team": "IND",
+      "age": 29,
+      "value": 1,
+      "current_value": 1
+    },
+    {
+      "name": "Dyami Brown",
+      "sleeper_id": "7587",
+      "pos": "WR",
+      "team": "WAS",
+      "age": 27,
+      "value": 1,
+      "current_value": 1
+    },
+    {
+      "name": "Jeremy Ruckert",
+      "sleeper_id": "8145",
+      "pos": "TE",
+      "team": "NYJ",
+      "age": 26,
+      "value": 1,
+      "current_value": 1
+    },
+    {
+      "name": "Will Levis",
+      "sleeper_id": "9999",
+      "pos": "QB",
+      "team": "NYJ",
+      "age": 27,
+      "value": 1,
+      "current_value": 1
+    },
+    {
+      "name": "Jaren Kanak",
+      "sleeper_id": "13422",
+      "pos": "TE",
+      "team": "TEN",
+      "age": 22,
+      "value": 1,
+      "current_value": 1
+    },
+    {
+      "name": "Athan Kaliakmanis",
+      "sleeper_id": "13557",
+      "pos": "QB",
+      "team": "WAS",
+      "age": 23,
+      "value": 1,
+      "current_value": 1
+    },
+    {
+      "name": "Jake Bobo",
+      "sleeper_id": "10867",
+      "pos": "WR",
+      "team": "SEA",
+      "age": 28,
+      "value": 1,
+      "current_value": 1
+    },
+    {
+      "name": "Ja'Mori Maclin",
+      "sleeper_id": "13696",
+      "pos": "WR",
+      "team": "BUF",
+      "age": 25,
+      "value": 1,
+      "current_value": 1
+    },
+    {
+      "name": "Kinkead Dent",
+      "sleeper_id": "13175",
+      "pos": "QB",
+      "team": "FA",
+      "age": 25,
+      "value": 1,
+      "current_value": 1
+    },
+    {
+      "name": "Jason Witten",
+      "sleeper_id": "23",
+      "pos": "TE",
+      "team": "FA",
+      "age": 39,
+      "value": 1,
+      "current_value": 1
+    },
+    {
+      "name": "Frank Gore Jr.",
+      "sleeper_id": "11573",
+      "pos": "RB",
+      "team": "BUF",
+      "age": 24,
+      "value": 1,
+      "current_value": 1
+    },
+    {
+      "name": "Quentin Moore",
+      "sleeper_id": "13870",
+      "pos": "TE",
+      "team": "WAS",
+      "age": 26,
+      "value": 1,
+      "current_value": 1
+    },
+    {
+      "name": "Cade Stover",
+      "sleeper_id": "11599",
+      "pos": "TE",
+      "team": "HOU",
+      "age": 26,
+      "value": 1,
+      "current_value": 1
+    },
+    {
+      "name": "Johnny Wilson",
+      "sleeper_id": "11636",
+      "pos": "WR",
+      "team": "PHI",
+      "age": 25,
+      "value": 1,
+      "current_value": 1
+    },
+    {
+      "name": "Damon Bankston",
+      "sleeper_id": "13949",
+      "pos": "RB",
+      "team": "MIN",
+      "age": 23,
+      "value": 1,
+      "current_value": 1
+    },
+    {
+      "name": "Foster Moreau",
+      "sleeper_id": "5985",
+      "pos": "TE",
+      "team": "HOU",
+      "age": 29,
+      "value": 1,
+      "current_value": 1
+    },
+    {
+      "name": "Xavier Weaver",
+      "sleeper_id": "11921",
+      "pos": "WR",
+      "team": "FA",
+      "age": 25,
+      "value": 1,
+      "current_value": 1
+    },
+    {
+      "name": "Jake Briningstool",
+      "sleeper_id": "12817",
+      "pos": "TE",
+      "team": "KC",
+      "age": 24,
+      "value": 1,
+      "current_value": 1
+    },
+    {
+      "name": "Case Keenum",
+      "sleeper_id": "1737",
+      "pos": "QB",
+      "team": "CHI",
+      "age": 38,
+      "value": 1,
+      "current_value": 1
+    },
+    {
+      "name": "Jadon Janke",
+      "sleeper_id": "12398",
+      "pos": "WR",
+      "team": "FA",
+      "age": 25,
+      "value": 1,
+      "current_value": 1
+    }
+  ],
+  "board": {
+    "n": 611,
+    "max": 10000,
+    "p50": 1909,
+    "min": 1
+  }
+}

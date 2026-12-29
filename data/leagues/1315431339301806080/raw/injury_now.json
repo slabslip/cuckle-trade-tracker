@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-29",
-  "n": 104,
+  "n": 105,
   "players": {
     "1373": {
       "name": "Geno Smith",
@@ -434,6 +434,13 @@
       "injury_status": "IR",
       "status": "Inactive",
       "team": "MIA",
+      "pos": "WR"
+    },
+    "11624": {
+      "name": "Xavier Worthy",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "KC",
       "pos": "WR"
     },
     "11626": {

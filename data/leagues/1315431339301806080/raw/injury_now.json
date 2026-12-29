@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-28",
-  "n": 100,
+  "as_of": "2026-12-29",
+  "n": 102,
   "players": {
     "1373": {
       "name": "Geno Smith",
@@ -49,6 +49,13 @@
       "injury_status": "IR",
       "status": "Inactive",
       "team": "ARI",
+      "pos": "RB"
+    },
+    "4147": {
+      "name": "Samaje Perine",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "CIN",
       "pos": "RB"
     },
     "4866": {
@@ -142,6 +149,13 @@
       "team": "CHI",
       "pos": "TE"
     },
+    "6865": {
+      "name": "Colby Parkinson",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "LAR",
+      "pos": "TE"
+    },
     "6904": {
       "name": "Jalen Hurts",
       "injury_status": "IR",
@@ -161,13 +175,6 @@
       "injury_status": "Out",
       "status": "Active",
       "team": "NYG",
-      "pos": "WR"
-    },
-    "7547": {
-      "name": "Amon-Ra St. Brown",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "DET",
       "pos": "WR"
     },
     "7567": {
@@ -242,8 +249,8 @@
     },
     "8161": {
       "name": "Malik Willis",
-      "injury_status": "Questionable",
-      "status": "Active",
+      "injury_status": "Out",
+      "status": "Inactive",
       "team": "MIA",
       "pos": "QB"
     },
@@ -256,7 +263,7 @@
     },
     "8205": {
       "name": "Isiah Pacheco",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "DET",
       "pos": "RB"
@@ -526,6 +533,13 @@
       "status": "Active",
       "team": "CHI",
       "pos": "RB"
+    },
+    "12535": {
+      "name": "Isaac TeSlaa",
+      "injury_status": "Out",
+      "status": "Active",
+      "team": "DET",
+      "pos": "WR"
     },
     "12536": {
       "name": "Jaylin Noel",

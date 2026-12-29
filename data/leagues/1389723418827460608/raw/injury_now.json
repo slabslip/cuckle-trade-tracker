@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "n": 31,
   "players": {
     "1373": {
@@ -29,6 +29,13 @@
       "status": "Active",
       "team": "CAR",
       "pos": "TE"
+    },
+    "4147": {
+      "name": "Samaje Perine",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "CIN",
+      "pos": "RB"
     },
     "4866": {
       "name": "Saquon Barkley",
@@ -70,13 +77,6 @@
       "injury_status": "Questionable",
       "status": "Active",
       "team": "DAL",
-      "pos": "WR"
-    },
-    "7547": {
-      "name": "Amon-Ra St. Brown",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "DET",
       "pos": "WR"
     },
     "7600": {

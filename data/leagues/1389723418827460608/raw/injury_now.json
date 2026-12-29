@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-29",
-  "n": 31,
+  "n": 32,
   "players": {
     "1373": {
       "name": "Geno Smith",
@@ -99,6 +99,13 @@
       "status": "Active",
       "team": "NYJ",
       "pos": "WR"
+    },
+    "9221": {
+      "name": "Jahmyr Gibbs",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "DET",
+      "pos": "RB"
     },
     "9224": {
       "name": "Chase Brown",

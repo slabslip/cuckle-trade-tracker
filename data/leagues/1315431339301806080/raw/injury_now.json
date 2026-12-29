@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-29",
-  "n": 102,
+  "n": 104,
   "players": {
     "1373": {
       "name": "Geno Smith",
@@ -275,6 +275,13 @@
       "team": "SF",
       "pos": "TE"
     },
+    "9221": {
+      "name": "Jahmyr Gibbs",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "DET",
+      "pos": "RB"
+    },
     "9224": {
       "name": "Chase Brown",
       "injury_status": "Out",
@@ -392,6 +399,13 @@
       "injury_status": "Out",
       "status": "Active",
       "team": "NE",
+      "pos": "QB"
+    },
+    "11565": {
+      "name": "J.J. McCarthy",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "NYG",
       "pos": "QB"
     },
     "11577": {

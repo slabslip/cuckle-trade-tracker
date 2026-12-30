@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-30",
-  "n": 91,
+  "n": 90,
   "players": {
     "1373": {
       "name": "Geno Smith",
@@ -140,13 +140,6 @@
       "injury_status": "Questionable",
       "status": "Active",
       "team": "DAL",
-      "pos": "WR"
-    },
-    "6803": {
-      "name": "Brandon Aiyuk",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "WAS",
       "pos": "WR"
     },
     "6826": {

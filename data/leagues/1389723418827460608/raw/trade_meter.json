@@ -108,7 +108,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TaylorJohnson16": 3960,
               "sbzy11": 2139
@@ -213,7 +213,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TaylorJohnson16": 3960,
               "sbzy11": 2139
@@ -304,7 +304,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TaylorJohnson16": 5280,
               "sbzy11": 4364
@@ -629,7 +629,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TrumanCooper": 5390,
               "kotula69": 4256
@@ -788,7 +788,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TrumanCooper": 5390,
               "kotula69": 4256
@@ -919,7 +919,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TrumanCooper": 8925,
               "kotula69": 8667
@@ -1049,7 +1049,7 @@
               "unpriced": 0,
               "sent_unpriced": 0,
               "incomplete": false,
-              "snaps": 14,
+              "snaps": 15,
               "legs": [
                 {
                   "label": "DeVonta Smith",
@@ -1101,7 +1101,7 @@
               "unpriced": 0,
               "sent_unpriced": 0,
               "incomplete": false,
-              "snaps": 14,
+              "snaps": 15,
               "legs": [
                 {
                   "label": "A.J. Brown",
@@ -1146,7 +1146,7 @@
               "value_adjust_sent": 0
             }
           },
-          "snaps": 14,
+          "snaps": 15,
           "incomplete": false
         }
       }
@@ -1316,7 +1316,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "ztrain123": 5081,
               "collinmccaskill": 4602
@@ -1475,7 +1475,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "ztrain123": 5081,
               "collinmccaskill": 4602
@@ -1606,7 +1606,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "ztrain123": 9012,
               "collinmccaskill": 8881
@@ -1736,7 +1736,7 @@
               "unpriced": 0,
               "sent_unpriced": 0,
               "incomplete": false,
-              "snaps": 13,
+              "snaps": 14,
               "legs": [
                 {
                   "label": "Terry McLaurin",
@@ -1788,7 +1788,7 @@
               "unpriced": 0,
               "sent_unpriced": 0,
               "incomplete": false,
-              "snaps": 13,
+              "snaps": 14,
               "legs": [
                 {
                   "label": "Saquon Barkley",
@@ -1833,7 +1833,7 @@
               "value_adjust_sent": 0
             }
           },
-          "snaps": 13,
+          "snaps": 14,
           "incomplete": false
         }
       }
@@ -2057,7 +2057,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TrumanCooper": 812,
               "fatassmexican": 2871
@@ -2270,7 +2270,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TrumanCooper": 812,
               "fatassmexican": 2871
@@ -2441,7 +2441,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TrumanCooper": 8543,
               "fatassmexican": 10119
@@ -2607,7 +2607,7 @@
               "unpriced": 0,
               "sent_unpriced": 0,
               "incomplete": false,
-              "snaps": 12,
+              "snaps": 13,
               "legs": [
                 {
                   "label": "Wan'Dale Robinson",
@@ -2677,7 +2677,7 @@
               "unpriced": 0,
               "sent_unpriced": 0,
               "incomplete": false,
-              "snaps": 12,
+              "snaps": 13,
               "legs": [
                 {
                   "label": "Aaron Jones Sr.",
@@ -2740,7 +2740,7 @@
               "value_adjust_sent": 0
             }
           },
-          "snaps": 12,
+          "snaps": 13,
           "incomplete": false
         }
       }
@@ -2856,7 +2856,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TrumanCooper": 2475,
               "TaylorJohnson16": 697
@@ -2961,7 +2961,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TrumanCooper": 2475,
               "TaylorJohnson16": 697
@@ -3052,7 +3052,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TrumanCooper": 4526,
               "TaylorJohnson16": 3488
@@ -3146,7 +3146,7 @@
               "unpriced": 0,
               "sent_unpriced": 0,
               "incomplete": false,
-              "snaps": 12,
+              "snaps": 13,
               "legs": [
                 {
                   "label": "Makai Lemon",
@@ -3180,7 +3180,7 @@
               "unpriced": 0,
               "sent_unpriced": 0,
               "incomplete": false,
-              "snaps": 12,
+              "snaps": 13,
               "legs": [
                 {
                   "label": "Khalil Shakir",
@@ -3207,7 +3207,7 @@
               "value_adjust_sent": 0
             }
           },
-          "snaps": 12,
+          "snaps": 13,
           "incomplete": false
         }
       }
@@ -3431,7 +3431,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "ztrain123": 9100,
               "kotula69": 8959
@@ -3644,7 +3644,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "ztrain123": 9100,
               "kotula69": 8959
@@ -3815,7 +3815,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "ztrain123": 14312,
               "kotula69": 14490
@@ -3981,7 +3981,7 @@
               "unpriced": 0,
               "sent_unpriced": 0,
               "incomplete": false,
-              "snaps": 12,
+              "snaps": 13,
               "legs": [
                 {
                   "label": "Trevor Lawrence",
@@ -4051,7 +4051,7 @@
               "unpriced": 0,
               "sent_unpriced": 0,
               "incomplete": false,
-              "snaps": 12,
+              "snaps": 13,
               "legs": [
                 {
                   "label": "Chase Brown",
@@ -4114,7 +4114,7 @@
               "value_adjust_sent": 0
             }
           },
-          "snaps": 12,
+          "snaps": 13,
           "incomplete": false
         }
       }
@@ -4230,7 +4230,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TrumanCooper": 115,
               "fatassmexican": 198
@@ -4335,7 +4335,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TrumanCooper": 115,
               "fatassmexican": 198
@@ -4426,7 +4426,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TrumanCooper": 2346,
               "fatassmexican": 2672
@@ -4520,7 +4520,7 @@
               "unpriced": 0,
               "sent_unpriced": 0,
               "incomplete": false,
-              "snaps": 9,
+              "snaps": 10,
               "legs": [
                 {
                   "label": "Kirk Cousins",
@@ -4554,7 +4554,7 @@
               "unpriced": 0,
               "sent_unpriced": 0,
               "incomplete": false,
-              "snaps": 9,
+              "snaps": 10,
               "legs": [
                 {
                   "label": "Woody Marks",
@@ -4581,7 +4581,7 @@
               "value_adjust_sent": 0
             }
           },
-          "snaps": 9,
+          "snaps": 10,
           "incomplete": false
         }
       }
@@ -4697,7 +4697,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TrumanCooper": 256,
               "Tbow00": 1452
@@ -4802,7 +4802,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TrumanCooper": 256,
               "Tbow00": 1452
@@ -4893,7 +4893,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TrumanCooper": 2833,
               "Tbow00": 4016
@@ -4987,7 +4987,7 @@
               "unpriced": 0,
               "sent_unpriced": 0,
               "incomplete": false,
-              "snaps": 9,
+              "snaps": 10,
               "legs": [
                 {
                   "label": "Tyler Allgeier",
@@ -5021,7 +5021,7 @@
               "unpriced": 0,
               "sent_unpriced": 0,
               "incomplete": false,
-              "snaps": 9,
+              "snaps": 10,
               "legs": [
                 {
                   "label": "Tucker Kraft",
@@ -5048,7 +5048,7 @@
               "value_adjust_sent": 0
             }
           },
-          "snaps": 9,
+          "snaps": 10,
           "incomplete": false
         }
       }
@@ -5218,7 +5218,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "ztrain123": 3900,
               "TrumanCooper": 5388
@@ -5377,7 +5377,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "ztrain123": 3900,
               "TrumanCooper": 5388
@@ -5508,7 +5508,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "ztrain123": 8439,
               "TrumanCooper": 9264
@@ -5851,7 +5851,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "kotula69": 6593,
               "Biff34": 1118
@@ -5956,7 +5956,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "kotula69": 6593,
               "Biff34": 1118
@@ -6047,7 +6047,7 @@
         },
         "year_ends": [
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "kotula69": 6969,
               "Biff34": 3817
@@ -6325,7 +6325,7 @@
             }
           },
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "ztrain123": 16,
               "Aballers": 178
@@ -6437,7 +6437,7 @@
             }
           },
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "ztrain123": 16,
               "Aballers": 178
@@ -6535,7 +6535,7 @@
             }
           },
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "ztrain123": 1389,
               "Aballers": 2606
@@ -6867,7 +6867,7 @@
             }
           },
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TrumanCooper": 108,
               "collinmccaskill": 1828
@@ -7033,7 +7033,7 @@
             }
           },
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TrumanCooper": 108,
               "collinmccaskill": 1828
@@ -7171,7 +7171,7 @@
             }
           },
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TrumanCooper": 3063,
               "collinmccaskill": 5206
@@ -7575,7 +7575,7 @@
             }
           },
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TrumanCooper": 4274,
               "TaylorJohnson16": 4491
@@ -7741,7 +7741,7 @@
             }
           },
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TrumanCooper": 4274,
               "TaylorJohnson16": 4491
@@ -7879,7 +7879,7 @@
             }
           },
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TrumanCooper": 8632,
               "TaylorJohnson16": 8832
@@ -8283,7 +8283,7 @@
             }
           },
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "kotula69": 11583,
               "fatassmexican": 10277
@@ -8449,7 +8449,7 @@
             }
           },
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "kotula69": 11583,
               "fatassmexican": 10277
@@ -8587,7 +8587,7 @@
             }
           },
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "kotula69": 13650,
               "fatassmexican": 11955
@@ -8937,7 +8937,7 @@
             }
           },
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "ztrain123": 256,
               "sbzy11": 5056
@@ -9049,7 +9049,7 @@
             }
           },
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "ztrain123": 256,
               "sbzy11": 5056
@@ -9147,7 +9147,7 @@
             }
           },
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "ztrain123": 2833,
               "sbzy11": 5922
@@ -9241,7 +9241,7 @@
               "unpriced": 0,
               "sent_unpriced": 0,
               "incomplete": false,
-              "snaps": 66,
+              "snaps": 67,
               "legs": [
                 {
                   "label": "Tyler Allgeier",
@@ -9275,7 +9275,7 @@
               "unpriced": 0,
               "sent_unpriced": 0,
               "incomplete": false,
-              "snaps": 66,
+              "snaps": 67,
               "legs": [
                 {
                   "label": "DeVonta Smith",
@@ -9302,7 +9302,7 @@
               "value_adjust_sent": 0
             }
           },
-          "snaps": 66,
+          "snaps": 67,
           "incomplete": false
         }
       }
@@ -9479,7 +9479,7 @@
             }
           },
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TrumanCooper": 6940,
               "Aballers": 2031
@@ -9645,7 +9645,7 @@
             }
           },
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TrumanCooper": 6940,
               "Aballers": 2031
@@ -9783,7 +9783,7 @@
             }
           },
           {
-            "as_of": "2026-12-29",
+            "as_of": "2026-12-30",
             "points": {
               "TrumanCooper": 9390,
               "Aballers": 7488

@@ -5943,8 +5943,8 @@
       "drafted_by": "kotula69",
       "startup": false,
       "pick_cost": 1051,
-      "player_today": 764,
-      "surplus": -287,
+      "player_today": 0,
+      "surplus": -1051,
       "flag": "priced_as_2027r5"
     },
     {
@@ -7045,8 +7045,8 @@
       "name": "kotula69",
       "used": 30,
       "graded": 28,
-      "surplus": 56859,
-      "per_pick": 2030.6785714285713,
+      "surplus": 56095,
+      "per_pick": 2003.392857142857,
       "best": {
         "player": "Garrett Wilson",
         "season": "2026",

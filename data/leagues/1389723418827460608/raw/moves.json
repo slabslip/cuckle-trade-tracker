@@ -12673,6 +12673,56 @@
     }
   },
   {
+    "transaction_id": "1443659235144519680",
+    "type": "waiver",
+    "league_id": "1389723418827460608",
+    "season": "2026",
+    "week": 16,
+    "created": 1798557692852,
+    "date": "2026-12-29",
+    "roster_ids": [
+      5
+    ],
+    "adds": {
+      "11603": 5
+    },
+    "drops": {
+      "7694": 5
+    }
+  },
+  {
+    "transaction_id": "1443659185634951168",
+    "type": "waiver",
+    "league_id": "1389723418827460608",
+    "season": "2026",
+    "week": 16,
+    "created": 1798557681048,
+    "date": "2026-12-29",
+    "roster_ids": [
+      5
+    ],
+    "adds": {
+      "7002": 5
+    },
+    "drops": {}
+  },
+  {
+    "transaction_id": "1443658361605214208",
+    "type": "waiver",
+    "league_id": "1389723418827460608",
+    "season": "2026",
+    "week": 16,
+    "created": 1798557484583,
+    "date": "2026-12-29",
+    "roster_ids": [
+      5
+    ],
+    "adds": {
+      "LV": 5
+    },
+    "drops": {}
+  },
+  {
     "transaction_id": "1443657212936359936",
     "type": "free_agent",
     "league_id": "1389723418827460608",
@@ -12703,6 +12753,22 @@
     "drops": {
       "TB": 5
     }
+  },
+  {
+    "transaction_id": "1443657025568395264",
+    "type": "waiver",
+    "league_id": "1389723418827460608",
+    "season": "2026",
+    "week": 16,
+    "created": 1798557166048,
+    "date": "2026-12-29",
+    "roster_ids": [
+      5
+    ],
+    "adds": {
+      "KC": 5
+    },
+    "drops": {}
   },
   {
     "transaction_id": "1443656709326262272",

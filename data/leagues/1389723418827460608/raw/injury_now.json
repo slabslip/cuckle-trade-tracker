@@ -1,10 +1,10 @@
 {
   "as_of": "2026-12-30",
-  "n": 34,
+  "n": 29,
   "players": {
     "1373": {
       "name": "Geno Smith",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "status": "Active",
       "team": "NYJ",
       "pos": "QB"
@@ -18,7 +18,7 @@
     },
     "2216": {
       "name": "Mike Evans",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "status": "Active",
       "team": "SF",
       "pos": "WR"
@@ -32,7 +32,7 @@
     },
     "2505": {
       "name": "Darren Waller",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "status": "Active",
       "team": "CAR",
       "pos": "TE"
@@ -74,7 +74,7 @@
     },
     "5872": {
       "name": "Deebo Samuel Sr.",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "status": "Active",
       "team": "SF",
       "pos": "WR"
@@ -88,23 +88,16 @@
     },
     "7600": {
       "name": "Pat Freiermuth",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "status": "Active",
       "team": "PIT",
       "pos": "TE"
     },
     "8112": {
       "name": "Drake London",
-      "injury_status": "Out",
-      "status": "Active",
-      "team": "ATL",
-      "pos": "WR"
-    },
-    "8146": {
-      "name": "Garrett Wilson",
       "injury_status": "Questionable",
       "status": "Active",
-      "team": "NYJ",
+      "team": "ATL",
       "pos": "WR"
     },
     "9221": {
@@ -113,20 +106,6 @@
       "status": "Active",
       "team": "DET",
       "pos": "RB"
-    },
-    "9224": {
-      "name": "Chase Brown",
-      "injury_status": "Out",
-      "status": "Active",
-      "team": "CIN",
-      "pos": "RB"
-    },
-    "9229": {
-      "name": "Anthony Richardson Sr.",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "IND",
-      "pos": "QB"
     },
     "9482": {
       "name": "Michael Mayer",
@@ -151,21 +130,21 @@
     },
     "9502": {
       "name": "Tank Dell",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "status": "Active",
       "team": "HOU",
       "pos": "WR"
     },
     "9509": {
       "name": "Bijan Robinson",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "status": "Active",
       "team": "ATL",
       "pos": "RB"
     },
     "9753": {
       "name": "Zach Charbonnet",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "status": "Active",
       "team": "SEA",
       "pos": "RB"
@@ -198,13 +177,6 @@
       "team": "TB",
       "pos": "RB"
     },
-    "12474": {
-      "name": "Woody Marks",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "HOU",
-      "pos": "RB"
-    },
     "12534": {
       "name": "Kyle Monangai",
       "injury_status": "Out",
@@ -214,24 +186,17 @@
     },
     "13279": {
       "name": "Carnell Tate",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "status": "Active",
       "team": "TEN",
       "pos": "WR"
     },
     "13305": {
       "name": "Mike Washington Jr.",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "status": "Active",
       "team": "LV",
       "pos": "RB"
-    },
-    "13346": {
-      "name": "Denzel Boston",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CLE",
-      "pos": "WR"
     },
     "13968": {
       "name": "Drew Stevens",

@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-29",
-  "n": 32,
+  "as_of": "2026-12-30",
+  "n": 34,
   "players": {
     "1373": {
       "name": "Geno Smith",
@@ -21,6 +21,13 @@
       "injury_status": "Out",
       "status": "Active",
       "team": "SF",
+      "pos": "WR"
+    },
+    "2449": {
+      "name": "Stefon Diggs",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "WAS",
       "pos": "WR"
     },
     "2505": {
@@ -123,8 +130,8 @@
     },
     "9482": {
       "name": "Michael Mayer",
-      "injury_status": "Out",
-      "status": "Active",
+      "injury_status": "IR",
+      "status": "Inactive",
       "team": "LV",
       "pos": "TE"
     },
@@ -161,6 +168,13 @@
       "injury_status": "Out",
       "status": "Active",
       "team": "SEA",
+      "pos": "RB"
+    },
+    "10219": {
+      "name": "Chris Rodriguez Jr.",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "JAX",
       "pos": "RB"
     },
     "10236": {

@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-30",
-  "n": 29,
+  "as_of": "2026-12-31",
+  "n": 31,
   "players": {
     "1373": {
       "name": "Geno Smith",
@@ -36,13 +36,6 @@
       "status": "Active",
       "team": "CAR",
       "pos": "TE"
-    },
-    "4147": {
-      "name": "Samaje Perine",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CIN",
-      "pos": "RB"
     },
     "4866": {
       "name": "Saquon Barkley",
@@ -86,12 +79,33 @@
       "team": "DAL",
       "pos": "WR"
     },
+    "7525": {
+      "name": "DeVonta Smith",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "PHI",
+      "pos": "WR"
+    },
+    "7553": {
+      "name": "Kyle Pitts Sr.",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "ATL",
+      "pos": "TE"
+    },
     "7600": {
       "name": "Pat Freiermuth",
       "injury_status": "Questionable",
       "status": "Active",
       "team": "PIT",
       "pos": "TE"
+    },
+    "7611": {
+      "name": "Rhamondre Stevenson",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "NE",
+      "pos": "RB"
     },
     "8112": {
       "name": "Drake London",
@@ -100,12 +114,12 @@
       "team": "ATL",
       "pos": "WR"
     },
-    "9221": {
-      "name": "Jahmyr Gibbs",
+    "8130": {
+      "name": "Trey McBride",
       "injury_status": "Questionable",
       "status": "Active",
-      "team": "DET",
-      "pos": "RB"
+      "team": "ARI",
+      "pos": "TE"
     },
     "9482": {
       "name": "Michael Mayer",
@@ -135,25 +149,11 @@
       "team": "HOU",
       "pos": "WR"
     },
-    "9509": {
-      "name": "Bijan Robinson",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "ATL",
-      "pos": "RB"
-    },
     "9753": {
       "name": "Zach Charbonnet",
       "injury_status": "Questionable",
       "status": "Active",
       "team": "SEA",
-      "pos": "RB"
-    },
-    "10219": {
-      "name": "Chris Rodriguez Jr.",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "JAX",
       "pos": "RB"
     },
     "10236": {
@@ -162,6 +162,13 @@
       "status": "Active",
       "team": "BUF",
       "pos": "TE"
+    },
+    "11435": {
+      "name": "Emanuel Wilson",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "SEA",
+      "pos": "RB"
     },
     "11564": {
       "name": "Drake Maye",
@@ -175,6 +182,13 @@
       "injury_status": "Out",
       "status": "Active",
       "team": "TB",
+      "pos": "RB"
+    },
+    "12495": {
+      "name": "Ollie Gordon II",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "MIA",
       "pos": "RB"
     },
     "12534": {

@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-31",
-  "n": 31,
+  "n": 30,
   "players": {
     "1373": {
       "name": "Geno Smith",
@@ -43,13 +43,6 @@
       "status": "Inactive",
       "team": "PHI",
       "pos": "RB"
-    },
-    "4881": {
-      "name": "Lamar Jackson",
-      "injury_status": "IR",
-      "status": "Inactive",
-      "team": "BAL",
-      "pos": "QB"
     },
     "4983": {
       "name": "DJ Moore",
@@ -121,13 +114,6 @@
       "team": "ARI",
       "pos": "TE"
     },
-    "9482": {
-      "name": "Michael Mayer",
-      "injury_status": "IR",
-      "status": "Inactive",
-      "team": "LV",
-      "pos": "TE"
-    },
     "9484": {
       "name": "Tucker Kraft",
       "injury_status": "IR",
@@ -176,6 +162,13 @@
       "status": "Active",
       "team": "NE",
       "pos": "QB"
+    },
+    "11579": {
+      "name": "Audric Estime",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "NO",
+      "pos": "RB"
     },
     "11584": {
       "name": "Bucky Irving",

@@ -6,8 +6,8 @@
     "incomplete": 0,
     "pick_total": 8287,
     "pick_per_trade": 243.73529411764707,
-    "even_total": 29196.497998273473,
-    "even_per_trade": 858.7205293609845,
+    "even_total": 29151.59826188007,
+    "even_per_trade": 857.3999488788256,
     "style": {
       "label": "Balanced",
       "now_share": 0.5151952645636324,
@@ -23,8 +23,8 @@
     "incomplete": 0,
     "pick_total": 7790,
     "pick_per_trade": 288.51851851851853,
-    "even_total": 11385.95685664359,
-    "even_per_trade": 421.70210580161444,
+    "even_total": 11910.502839136238,
+    "even_per_trade": 441.1297347828236,
     "style": {
       "label": "Balanced",
       "now_share": 0.8325004892687063,
@@ -34,31 +34,14 @@
     }
   },
   {
-    "user_id": "457779824002330624",
-    "name": "SF69erss",
-    "two_way": 133,
-    "incomplete": 1,
-    "pick_total": -7052,
-    "pick_per_trade": -53.02255639097744,
-    "even_total": 38263.559140908954,
-    "even_per_trade": 287.6959333902929,
-    "style": {
-      "label": "Balanced",
-      "now_share": 0.8065337255007781,
-      "horizon": 3.3106060606060606,
-      "sold_picks_for_players": 31,
-      "sold_players_for_picks": 39
-    }
-  },
-  {
     "user_id": "457945712932417536",
     "name": "ChiefGumby",
     "two_way": 42,
     "incomplete": 0,
     "pick_total": 3660,
     "pick_per_trade": 87.14285714285714,
-    "even_total": 11947.225617851076,
-    "even_per_trade": 284.457752805978,
+    "even_total": 12686.55850322749,
+    "even_per_trade": 302.06091674351165,
     "style": {
       "label": "Balanced",
       "now_share": 0.7613887952142867,
@@ -68,14 +51,31 @@
     }
   },
   {
+    "user_id": "457779824002330624",
+    "name": "SF69erss",
+    "two_way": 133,
+    "incomplete": 1,
+    "pick_total": -7052,
+    "pick_per_trade": -53.02255639097744,
+    "even_total": 36702.06192544532,
+    "even_per_trade": 275.9553528228971,
+    "style": {
+      "label": "Balanced",
+      "now_share": 0.8065337255007781,
+      "horizon": 3.3106060606060606,
+      "sold_picks_for_players": 31,
+      "sold_players_for_picks": 39
+    }
+  },
+  {
     "user_id": "458766127967760384",
     "name": "DarkWingDucks2023",
     "two_way": 62,
     "incomplete": 0,
     "pick_total": 13283,
     "pick_per_trade": 214.24193548387098,
-    "even_total": 2039.3995396649834,
-    "even_per_trade": 32.89354096233844,
+    "even_total": 1935.1678261895377,
+    "even_per_trade": 31.21238429337964,
     "style": {
       "label": "Win-now",
       "now_share": 0.6804095736020407,
@@ -91,8 +91,8 @@
     "incomplete": 0,
     "pick_total": 1008,
     "pick_per_trade": 19.384615384615383,
-    "even_total": -896.3286297977006,
-    "even_per_trade": -17.237089034571166,
+    "even_total": -230.92890228042097,
+    "even_per_trade": -4.440940428469634,
     "style": {
       "label": "Balanced",
       "now_share": 0.7864743059814928,
@@ -108,8 +108,8 @@
     "incomplete": 0,
     "pick_total": 2957,
     "pick_per_trade": 79.91891891891892,
-    "even_total": -3607.904577673582,
-    "even_per_trade": -97.51093453171843,
+    "even_total": -3304.648334260268,
+    "even_per_trade": -89.3148198448721,
     "style": {
       "label": "Balanced",
       "now_share": 0.8614194657308601,
@@ -125,8 +125,8 @@
     "incomplete": 1,
     "pick_total": -21786,
     "pick_per_trade": -215.7029702970297,
-    "even_total": -30249.517185237026,
-    "even_per_trade": -302.4951718523703,
+    "even_total": -30415.378243950923,
+    "even_per_trade": -304.15378243950926,
     "style": {
       "label": "Win-now",
       "now_share": 0.7712711276865333,
@@ -142,8 +142,8 @@
     "incomplete": 1,
     "pick_total": -3997,
     "pick_per_trade": -57.927536231884055,
-    "even_total": -21266.97944571994,
-    "even_per_trade": -308.217093416231,
+    "even_total": -21570.758571510294,
+    "even_per_trade": -312.6196894421782,
     "style": {
       "label": "Win-now",
       "now_share": 0.577470835077326,
@@ -159,8 +159,8 @@
     "incomplete": 1,
     "pick_total": -4150,
     "pick_per_trade": -55.333333333333336,
-    "even_total": -35519.682300040084,
-    "even_per_trade": -479.9957067572984,
+    "even_total": -35566.966548675606,
+    "even_per_trade": -480.6346830902109,
     "style": {
       "label": "Win-now",
       "now_share": 0.9098360655737705,

@@ -1,6 +1,6 @@
 {
   "as_of": "2027-01-01",
-  "n": 99,
+  "n": 97,
   "players": {
     "1373": {
       "name": "Geno Smith",
@@ -144,7 +144,7 @@
     },
     "6786": {
       "name": "CeeDee Lamb",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "status": "Active",
       "team": "DAL",
       "pos": "WR"
@@ -198,13 +198,6 @@
       "team": "PHI",
       "pos": "WR"
     },
-    "7553": {
-      "name": "Kyle Pitts Sr.",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "ATL",
-      "pos": "TE"
-    },
     "7567": {
       "name": "Kenny Gainwell",
       "injury_status": "IR",
@@ -239,13 +232,6 @@
       "status": "Inactive",
       "team": "DAL",
       "pos": "TE"
-    },
-    "8112": {
-      "name": "Drake London",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "ATL",
-      "pos": "WR"
     },
     "8125": {
       "name": "Calvin Austin III",
@@ -613,7 +599,7 @@
     },
     "13279": {
       "name": "Carnell Tate",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "TEN",
       "pos": "WR"
@@ -641,7 +627,7 @@
     },
     "13322": {
       "name": "Sam Roush",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "CHI",
       "pos": "TE"

@@ -1,6 +1,6 @@
 {
   "as_of": "2027-01-01",
-  "n": 33,
+  "n": 31,
   "players": {
     "1373": {
       "name": "Geno Smith",
@@ -81,7 +81,7 @@
     },
     "6786": {
       "name": "CeeDee Lamb",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "status": "Active",
       "team": "DAL",
       "pos": "WR"
@@ -92,13 +92,6 @@
       "status": "Active",
       "team": "PHI",
       "pos": "WR"
-    },
-    "7553": {
-      "name": "Kyle Pitts Sr.",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "ATL",
-      "pos": "TE"
     },
     "7600": {
       "name": "Pat Freiermuth",
@@ -113,13 +106,6 @@
       "status": "Active",
       "team": "NE",
       "pos": "RB"
-    },
-    "8112": {
-      "name": "Drake London",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "ATL",
-      "pos": "WR"
     },
     "8130": {
       "name": "Trey McBride",
@@ -207,7 +193,7 @@
     },
     "13279": {
       "name": "Carnell Tate",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "TEN",
       "pos": "WR"

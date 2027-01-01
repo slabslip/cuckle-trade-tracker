@@ -113,6 +113,13 @@
               "TaylorJohnson16": 3960,
               "sbzy11": 2139
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "TaylorJohnson16": 3960,
+              "sbzy11": 2139
+            }
           }
         ],
         "t0_priced": true,
@@ -218,6 +225,13 @@
               "TaylorJohnson16": 3960,
               "sbzy11": 2139
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "TaylorJohnson16": 3960,
+              "sbzy11": 2139
+            }
           }
         ],
         "t0_priced": true,
@@ -305,6 +319,13 @@
         "year_ends": [
           {
             "as_of": "2026-12-31",
+            "points": {
+              "TaylorJohnson16": 5280,
+              "sbzy11": 4364
+            }
+          },
+          {
+            "as_of": "2027-01-01",
             "points": {
               "TaylorJohnson16": 5280,
               "sbzy11": 4364
@@ -634,6 +655,13 @@
               "TrumanCooper": 5390,
               "kotula69": 4256
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "TrumanCooper": 5390,
+              "kotula69": 4256
+            }
           }
         ],
         "t0_priced": true,
@@ -793,6 +821,13 @@
               "TrumanCooper": 5390,
               "kotula69": 4256
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "TrumanCooper": 5390,
+              "kotula69": 4256
+            }
           }
         ],
         "t0_priced": true,
@@ -920,6 +955,13 @@
         "year_ends": [
           {
             "as_of": "2026-12-31",
+            "points": {
+              "TrumanCooper": 8925,
+              "kotula69": 8667
+            }
+          },
+          {
+            "as_of": "2027-01-01",
             "points": {
               "TrumanCooper": 8925,
               "kotula69": 8667
@@ -1321,6 +1363,13 @@
               "ztrain123": 5081,
               "collinmccaskill": 4602
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "ztrain123": 5081,
+              "collinmccaskill": 4602
+            }
           }
         ],
         "t0_priced": true,
@@ -1480,6 +1529,13 @@
               "ztrain123": 5081,
               "collinmccaskill": 4602
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "ztrain123": 5081,
+              "collinmccaskill": 4602
+            }
           }
         ],
         "t0_priced": true,
@@ -1607,6 +1663,13 @@
         "year_ends": [
           {
             "as_of": "2026-12-31",
+            "points": {
+              "ztrain123": 9012,
+              "collinmccaskill": 8881
+            }
+          },
+          {
+            "as_of": "2027-01-01",
             "points": {
               "ztrain123": 9012,
               "collinmccaskill": 8881
@@ -2062,6 +2125,13 @@
               "TrumanCooper": 812,
               "fatassmexican": 2871
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "TrumanCooper": 812,
+              "fatassmexican": 2871
+            }
           }
         ],
         "t0_priced": true,
@@ -2275,6 +2345,13 @@
               "TrumanCooper": 812,
               "fatassmexican": 2871
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "TrumanCooper": 812,
+              "fatassmexican": 2871
+            }
           }
         ],
         "t0_priced": true,
@@ -2442,6 +2519,13 @@
         "year_ends": [
           {
             "as_of": "2026-12-31",
+            "points": {
+              "TrumanCooper": 8543,
+              "fatassmexican": 10119
+            }
+          },
+          {
+            "as_of": "2027-01-01",
             "points": {
               "TrumanCooper": 8543,
               "fatassmexican": 10119
@@ -2861,6 +2945,13 @@
               "TrumanCooper": 2475,
               "TaylorJohnson16": 697
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "TrumanCooper": 2475,
+              "TaylorJohnson16": 697
+            }
           }
         ],
         "t0_priced": true,
@@ -2966,6 +3057,13 @@
               "TrumanCooper": 2475,
               "TaylorJohnson16": 697
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "TrumanCooper": 2475,
+              "TaylorJohnson16": 697
+            }
           }
         ],
         "t0_priced": true,
@@ -3053,6 +3151,13 @@
         "year_ends": [
           {
             "as_of": "2026-12-31",
+            "points": {
+              "TrumanCooper": 4526,
+              "TaylorJohnson16": 3488
+            }
+          },
+          {
+            "as_of": "2027-01-01",
             "points": {
               "TrumanCooper": 4526,
               "TaylorJohnson16": 3488
@@ -3436,6 +3541,13 @@
               "ztrain123": 9100,
               "kotula69": 8959
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "ztrain123": 9100,
+              "kotula69": 8959
+            }
           }
         ],
         "t0_priced": true,
@@ -3649,6 +3761,13 @@
               "ztrain123": 9100,
               "kotula69": 8959
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "ztrain123": 9100,
+              "kotula69": 8959
+            }
           }
         ],
         "t0_priced": true,
@@ -3816,6 +3935,13 @@
         "year_ends": [
           {
             "as_of": "2026-12-31",
+            "points": {
+              "ztrain123": 14312,
+              "kotula69": 14490
+            }
+          },
+          {
+            "as_of": "2027-01-01",
             "points": {
               "ztrain123": 14312,
               "kotula69": 14490
@@ -4235,6 +4361,13 @@
               "TrumanCooper": 115,
               "fatassmexican": 198
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "TrumanCooper": 115,
+              "fatassmexican": 198
+            }
           }
         ],
         "t0_priced": true,
@@ -4340,6 +4473,13 @@
               "TrumanCooper": 115,
               "fatassmexican": 198
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "TrumanCooper": 115,
+              "fatassmexican": 198
+            }
           }
         ],
         "t0_priced": true,
@@ -4427,6 +4567,13 @@
         "year_ends": [
           {
             "as_of": "2026-12-31",
+            "points": {
+              "TrumanCooper": 2346,
+              "fatassmexican": 2672
+            }
+          },
+          {
+            "as_of": "2027-01-01",
             "points": {
               "TrumanCooper": 2346,
               "fatassmexican": 2672
@@ -4702,6 +4849,13 @@
               "TrumanCooper": 256,
               "Tbow00": 1452
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "TrumanCooper": 256,
+              "Tbow00": 1452
+            }
           }
         ],
         "t0_priced": true,
@@ -4807,6 +4961,13 @@
               "TrumanCooper": 256,
               "Tbow00": 1452
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "TrumanCooper": 256,
+              "Tbow00": 1452
+            }
           }
         ],
         "t0_priced": true,
@@ -4894,6 +5055,13 @@
         "year_ends": [
           {
             "as_of": "2026-12-31",
+            "points": {
+              "TrumanCooper": 2833,
+              "Tbow00": 4016
+            }
+          },
+          {
+            "as_of": "2027-01-01",
             "points": {
               "TrumanCooper": 2833,
               "Tbow00": 4016
@@ -5223,6 +5391,13 @@
               "ztrain123": 3900,
               "TrumanCooper": 5388
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "ztrain123": 3900,
+              "TrumanCooper": 5388
+            }
           }
         ],
         "t0_priced": true,
@@ -5382,6 +5557,13 @@
               "ztrain123": 3900,
               "TrumanCooper": 5388
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "ztrain123": 3900,
+              "TrumanCooper": 5388
+            }
           }
         ],
         "t0_priced": true,
@@ -5509,6 +5691,13 @@
         "year_ends": [
           {
             "as_of": "2026-12-31",
+            "points": {
+              "ztrain123": 8439,
+              "TrumanCooper": 9264
+            }
+          },
+          {
+            "as_of": "2027-01-01",
             "points": {
               "ztrain123": 8439,
               "TrumanCooper": 9264
@@ -5856,6 +6045,13 @@
               "kotula69": 6593,
               "Biff34": 1118
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "kotula69": 6593,
+              "Biff34": 1118
+            }
           }
         ],
         "t0_priced": true,
@@ -5961,6 +6157,13 @@
               "kotula69": 6593,
               "Biff34": 1118
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "kotula69": 6593,
+              "Biff34": 1118
+            }
           }
         ],
         "t0_priced": true,
@@ -6048,6 +6251,13 @@
         "year_ends": [
           {
             "as_of": "2026-12-31",
+            "points": {
+              "kotula69": 6969,
+              "Biff34": 3817
+            }
+          },
+          {
+            "as_of": "2027-01-01",
             "points": {
               "kotula69": 6969,
               "Biff34": 3817
@@ -6330,6 +6540,13 @@
               "ztrain123": 16,
               "Aballers": 178
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "ztrain123": 16,
+              "Aballers": 178
+            }
           }
         ],
         "t0_priced": true,
@@ -6442,6 +6659,13 @@
               "ztrain123": 16,
               "Aballers": 178
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "ztrain123": 16,
+              "Aballers": 178
+            }
           }
         ],
         "t0_priced": true,
@@ -6540,6 +6764,13 @@
               "ztrain123": 1389,
               "Aballers": 2606
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "ztrain123": 1389,
+              "Aballers": 2606
+            }
           }
         ],
         "incomplete": false
@@ -6629,7 +6860,7 @@
               "unpriced": 0,
               "sent_unpriced": 0,
               "incomplete": false,
-              "snaps": 69,
+              "snaps": 70,
               "legs": [
                 {
                   "label": "Calvin Ridley",
@@ -6663,7 +6894,7 @@
               "unpriced": 0,
               "sent_unpriced": 0,
               "incomplete": false,
-              "snaps": 69,
+              "snaps": 70,
               "legs": [
                 {
                   "label": "Keon Coleman",
@@ -6690,7 +6921,7 @@
               "value_adjust_sent": 0
             }
           },
-          "snaps": 69,
+          "snaps": 70,
           "incomplete": false
         }
       }
@@ -6872,6 +7103,13 @@
               "TrumanCooper": 108,
               "collinmccaskill": 1828
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "TrumanCooper": 108,
+              "collinmccaskill": 1828
+            }
           }
         ],
         "t0_priced": true,
@@ -7038,6 +7276,13 @@
               "TrumanCooper": 108,
               "collinmccaskill": 1828
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "TrumanCooper": 108,
+              "collinmccaskill": 1828
+            }
           }
         ],
         "t0_priced": true,
@@ -7172,6 +7417,13 @@
           },
           {
             "as_of": "2026-12-31",
+            "points": {
+              "TrumanCooper": 3063,
+              "collinmccaskill": 5206
+            }
+          },
+          {
+            "as_of": "2027-01-01",
             "points": {
               "TrumanCooper": 3063,
               "collinmccaskill": 5206
@@ -7580,6 +7832,13 @@
               "TrumanCooper": 4274,
               "TaylorJohnson16": 4491
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "TrumanCooper": 4274,
+              "TaylorJohnson16": 4491
+            }
           }
         ],
         "t0_priced": true,
@@ -7746,6 +8005,13 @@
               "TrumanCooper": 4274,
               "TaylorJohnson16": 4491
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "TrumanCooper": 4274,
+              "TaylorJohnson16": 4491
+            }
           }
         ],
         "t0_priced": true,
@@ -7880,6 +8146,13 @@
           },
           {
             "as_of": "2026-12-31",
+            "points": {
+              "TrumanCooper": 8632,
+              "TaylorJohnson16": 8832
+            }
+          },
+          {
+            "as_of": "2027-01-01",
             "points": {
               "TrumanCooper": 8632,
               "TaylorJohnson16": 8832
@@ -8288,6 +8561,13 @@
               "kotula69": 11583,
               "fatassmexican": 10277
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "kotula69": 11583,
+              "fatassmexican": 10277
+            }
           }
         ],
         "t0_priced": true,
@@ -8454,6 +8734,13 @@
               "kotula69": 11583,
               "fatassmexican": 10277
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "kotula69": 11583,
+              "fatassmexican": 10277
+            }
           }
         ],
         "t0_priced": true,
@@ -8588,6 +8875,13 @@
           },
           {
             "as_of": "2026-12-31",
+            "points": {
+              "kotula69": 13650,
+              "fatassmexican": 11955
+            }
+          },
+          {
+            "as_of": "2027-01-01",
             "points": {
               "kotula69": 13650,
               "fatassmexican": 11955
@@ -8942,6 +9236,13 @@
               "ztrain123": 256,
               "sbzy11": 5056
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "ztrain123": 256,
+              "sbzy11": 5056
+            }
           }
         ],
         "t0_priced": true,
@@ -9054,6 +9355,13 @@
               "ztrain123": 256,
               "sbzy11": 5056
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "ztrain123": 256,
+              "sbzy11": 5056
+            }
           }
         ],
         "t0_priced": true,
@@ -9148,6 +9456,13 @@
           },
           {
             "as_of": "2026-12-31",
+            "points": {
+              "ztrain123": 2833,
+              "sbzy11": 5922
+            }
+          },
+          {
+            "as_of": "2027-01-01",
             "points": {
               "ztrain123": 2833,
               "sbzy11": 5922
@@ -9484,6 +9799,13 @@
               "TrumanCooper": 6940,
               "Aballers": 2031
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "TrumanCooper": 6940,
+              "Aballers": 2031
+            }
           }
         ],
         "t0_priced": true,
@@ -9650,6 +9972,13 @@
               "TrumanCooper": 6940,
               "Aballers": 2031
             }
+          },
+          {
+            "as_of": "2027-01-01",
+            "points": {
+              "TrumanCooper": 6940,
+              "Aballers": 2031
+            }
           }
         ],
         "t0_priced": true,
@@ -9784,6 +10113,13 @@
           },
           {
             "as_of": "2026-12-31",
+            "points": {
+              "TrumanCooper": 9390,
+              "Aballers": 7488
+            }
+          },
+          {
+            "as_of": "2027-01-01",
             "points": {
               "TrumanCooper": 9390,
               "Aballers": 7488

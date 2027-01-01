@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-31",
-  "n": 96,
+  "as_of": "2027-01-01",
+  "n": 99,
   "players": {
     "1373": {
       "name": "Geno Smith",
@@ -51,6 +51,13 @@
       "team": "CLE",
       "pos": "QB"
     },
+    "4034": {
+      "name": "Christian McCaffrey",
+      "injury_status": "Doubtful",
+      "status": "Active",
+      "team": "SF",
+      "pos": "RB"
+    },
     "4137": {
       "name": "James Conner",
       "injury_status": "IR",
@@ -92,6 +99,13 @@
       "status": "Active",
       "team": "BUF",
       "pos": "WR"
+    },
+    "5850": {
+      "name": "Josh Jacobs",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "GB",
+      "pos": "RB"
     },
     "5854": {
       "name": "Drew Lock",
@@ -169,6 +183,13 @@
       "status": "Inactive",
       "team": "BAL",
       "pos": "QB"
+    },
+    "7090": {
+      "name": "Darnell Mooney",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "NYG",
+      "pos": "WR"
     },
     "7525": {
       "name": "DeVonta Smith",
@@ -282,6 +303,13 @@
       "team": "SF",
       "pos": "TE"
     },
+    "9221": {
+      "name": "Jahmyr Gibbs",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "DET",
+      "pos": "RB"
+    },
     "9226": {
       "name": "De'Von Achane",
       "injury_status": "IR",
@@ -366,13 +394,6 @@
       "team": "NE",
       "pos": "QB"
     },
-    "11435": {
-      "name": "Emanuel Wilson",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "SEA",
-      "pos": "RB"
-    },
     "11557": {
       "name": "Joe Milton",
       "injury_status": "IR",
@@ -438,7 +459,7 @@
     },
     "11624": {
       "name": "Xavier Worthy",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "KC",
       "pos": "WR"
@@ -452,7 +473,7 @@
     },
     "11631": {
       "name": "Brian Thomas Jr.",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "JAX",
       "pos": "WR"
@@ -485,6 +506,13 @@
       "team": "SEA",
       "pos": "RB"
     },
+    "12474": {
+      "name": "Woody Marks",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "HOU",
+      "pos": "RB"
+    },
     "12484": {
       "name": "Jayden Higgins",
       "injury_status": "IR",
@@ -498,13 +526,6 @@
       "status": "Inactive",
       "team": "LAR",
       "pos": "TE"
-    },
-    "12495": {
-      "name": "Ollie Gordon II",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "MIA",
-      "pos": "RB"
     },
     "12505": {
       "name": "Jalen Royals",
@@ -583,6 +604,13 @@
       "team": "NO",
       "pos": "QB"
     },
+    "12547": {
+      "name": "Kyle Williams",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "NE",
+      "pos": "WR"
+    },
     "13279": {
       "name": "Carnell Tate",
       "injury_status": "Questionable",
@@ -596,13 +624,6 @@
       "status": "Inactive",
       "team": "SEA",
       "pos": "RB"
-    },
-    "13299": {
-      "name": "Nate Boerkircher",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "JAX",
-      "pos": "TE"
     },
     "13305": {
       "name": "Mike Washington Jr.",
@@ -625,6 +646,13 @@
       "team": "CHI",
       "pos": "TE"
     },
+    "13346": {
+      "name": "Denzel Boston",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "CLE",
+      "pos": "WR"
+    },
     "13347": {
       "name": "Demond Claiborne",
       "injury_status": "IR",
@@ -644,13 +672,6 @@
       "injury_status": "IR",
       "status": "Inactive",
       "team": "LAC",
-      "pos": "WR"
-    },
-    "13394": {
-      "name": "Josh Cameron",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "JAX",
       "pos": "WR"
     },
     "13417": {

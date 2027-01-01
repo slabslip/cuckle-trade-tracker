@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-31",
-  "n": 30,
+  "as_of": "2027-01-01",
+  "n": 33,
   "players": {
     "1373": {
       "name": "Geno Smith",
@@ -37,6 +37,13 @@
       "team": "CAR",
       "pos": "TE"
     },
+    "4034": {
+      "name": "Christian McCaffrey",
+      "injury_status": "Doubtful",
+      "status": "Active",
+      "team": "SF",
+      "pos": "RB"
+    },
     "4866": {
       "name": "Saquon Barkley",
       "injury_status": "IR",
@@ -50,6 +57,13 @@
       "status": "Active",
       "team": "BUF",
       "pos": "WR"
+    },
+    "5850": {
+      "name": "Josh Jacobs",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "GB",
+      "pos": "RB"
     },
     "5859": {
       "name": "A.J. Brown",
@@ -114,6 +128,13 @@
       "team": "ARI",
       "pos": "TE"
     },
+    "9221": {
+      "name": "Jahmyr Gibbs",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "DET",
+      "pos": "RB"
+    },
     "9484": {
       "name": "Tucker Kraft",
       "injury_status": "IR",
@@ -149,13 +170,6 @@
       "team": "BUF",
       "pos": "TE"
     },
-    "11435": {
-      "name": "Emanuel Wilson",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "SEA",
-      "pos": "RB"
-    },
     "11564": {
       "name": "Drake Maye",
       "injury_status": "Out",
@@ -177,11 +191,11 @@
       "team": "TB",
       "pos": "RB"
     },
-    "12495": {
-      "name": "Ollie Gordon II",
+    "12474": {
+      "name": "Woody Marks",
       "injury_status": "Questionable",
       "status": "Active",
-      "team": "MIA",
+      "team": "HOU",
       "pos": "RB"
     },
     "12534": {
@@ -204,6 +218,13 @@
       "status": "Active",
       "team": "LV",
       "pos": "RB"
+    },
+    "13346": {
+      "name": "Denzel Boston",
+      "injury_status": "Questionable",
+      "status": "Active",
+      "team": "CLE",
+      "pos": "WR"
     },
     "13968": {
       "name": "Drew Stevens",

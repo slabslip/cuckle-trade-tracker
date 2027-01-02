@@ -6285,8 +6285,8 @@
       "drafted_by": "ChiefGumby",
       "startup": true,
       "pick_cost": 1548,
-      "player_today": 0,
-      "surplus": -1548,
+      "player_today": 426,
+      "surplus": -1122,
       "flag": "priced_as_2021r5"
     },
     {
@@ -10801,8 +10801,8 @@
       "name": "ChiefGumby",
       "used": 28,
       "graded": 28,
-      "player_today": 6813,
-      "per_pick": 243.32142857142858,
+      "player_today": 7239,
+      "per_pick": 258.5357142857143,
       "best": {
         "player": "Travis Kelce",
         "season": "2019",

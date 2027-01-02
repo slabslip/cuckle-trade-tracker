@@ -1,6 +1,6 @@
 {
-  "as_of": "2027-01-01",
-  "n": 31,
+  "as_of": "2027-01-02",
+  "n": 27,
   "players": {
     "1373": {
       "name": "Geno Smith",
@@ -18,7 +18,7 @@
     },
     "2216": {
       "name": "Mike Evans",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "SF",
       "pos": "WR"
@@ -32,14 +32,14 @@
     },
     "2505": {
       "name": "Darren Waller",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "CAR",
       "pos": "TE"
     },
     "4034": {
       "name": "Christian McCaffrey",
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "status": "Active",
       "team": "SF",
       "pos": "RB"
@@ -53,7 +53,7 @@
     },
     "4983": {
       "name": "DJ Moore",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "BUF",
       "pos": "WR"
@@ -74,7 +74,7 @@
     },
     "5872": {
       "name": "Deebo Samuel Sr.",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "SF",
       "pos": "WR"
@@ -88,17 +88,10 @@
     },
     "7525": {
       "name": "DeVonta Smith",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "PHI",
       "pos": "WR"
-    },
-    "7600": {
-      "name": "Pat Freiermuth",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "PIT",
-      "pos": "TE"
     },
     "7611": {
       "name": "Rhamondre Stevenson",
@@ -106,13 +99,6 @@
       "status": "Active",
       "team": "NE",
       "pos": "RB"
-    },
-    "8130": {
-      "name": "Trey McBride",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "ARI",
-      "pos": "TE"
     },
     "9221": {
       "name": "Jahmyr Gibbs",
@@ -141,13 +127,6 @@
       "status": "Active",
       "team": "HOU",
       "pos": "WR"
-    },
-    "9753": {
-      "name": "Zach Charbonnet",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "SEA",
-      "pos": "RB"
     },
     "10236": {
       "name": "Dalton Kincaid",
@@ -200,17 +179,10 @@
     },
     "13305": {
       "name": "Mike Washington Jr.",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "status": "Active",
       "team": "LV",
       "pos": "RB"
-    },
-    "13346": {
-      "name": "Denzel Boston",
-      "injury_status": "Questionable",
-      "status": "Active",
-      "team": "CLE",
-      "pos": "WR"
     },
     "13968": {
       "name": "Drew Stevens",
